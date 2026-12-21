@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:00:00+09:00",
+  "updatedAt": "2026-12-22T09:30:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -560,6 +560,30 @@
       "web": "https://www.mohw.go.kr",
       "kind": "web",
       "region": null
+    },
+    {
+      "id": "icpa",
+      "name": "인천항만공사",
+      "group": "공공 설문·투표",
+      "web": "https://www.icpa.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "incheon-city",
+      "name": "인천광역시",
+      "group": "공공 설문·투표",
+      "web": "https://www.incheon.go.kr",
+      "kind": "web",
+      "region": "인천"
+    },
+    {
+      "id": "gwangmyeong",
+      "name": "광명시",
+      "group": "공공 설문·투표",
+      "web": "https://www.gm.go.kr",
+      "kind": "web",
+      "region": "경기"
     }
   ],
   "events": [
@@ -571,7 +595,7 @@
       "kind": "daily",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "howTo": "하나원큐 > 놀이터 > 오늘의 도장 찍기 (3초 누르기, 놀이터 구독 필요)",
+      "howTo": "하나원큐 > 놀이터 > 오늘의 도장 찍기 (3초 누르기, 놀이터 구독 필요, 11·21일 별도장 추가)",
       "url": "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp",
       "verifiedAt": "2026-12-22"
     },
@@ -579,11 +603,11 @@
       "id": "hana-2026-12-gift-draw",
       "appId": "hana",
       "title": "[놀이터] 100% 당첨 연말 선물 뽑기",
-      "reward": "투썸플레이스 떠먹는 스초생(매주 300명), 포스텔러 운세 쿠폰, 하나원큐 랜덤 캐시",
+      "reward": "투썸플레이스 떠먹는 스초생(매주 300명), 포스텔러 2027 재정 운세 쿠폰(총 1,000명), 하나원큐 랜덤 캐시",
       "kind": "once",
       "start": "2026-12-07",
       "end": "2026-12-27",
-      "howTo": "하나원큐 > 이벤트 > 연말 선물 뽑기 (매주 1회, 돈통 보유 필요)",
+      "howTo": "하나원큐 > 이벤트 > 연말 선물 뽑기 (매주 1회, 최대 3회, 놀이터 구독·돈통 보유 필요)",
       "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
       "verifiedAt": "2026-12-22"
     },
@@ -921,6 +945,90 @@
       "end": null,
       "howTo": "공지 속 네이버폼 설문 링크로 응답. 설문 기간은 공지 첨부 이미지에만 있어 확인 못 함(공지 등록 2026-12-09), 마감 여부 확인 필요",
       "url": "https://www.ggc.go.kr/site/main/board/pblcntc/95517",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "toss-lucky-quiz-daily",
+      "appId": "toss",
+      "title": "행운퀴즈 (매일 퀴즈)",
+      "reward": "정답 시 랜덤 토스포인트 (상금 소진 시 종료)",
+      "kind": "daily",
+      "start": null,
+      "end": null,
+      "howTo": "토스 앱에서 행운퀴즈 열고 정답 입력 (모르면 '힌트보기'로 제휴사 화면 이동). 만 14세 이상",
+      "url": "https://support.toss.im/faq/5389",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "seoul-mediahub-2026-12-seoullove-gift",
+      "appId": "seoul-mediahub",
+      "title": "서울사랑 송년이벤트 '서울을 선물하세요'",
+      "reward": "추첨 모바일 커피 쿠폰 (이벤트별 각각 추첨, 인원 미표기)",
+      "kind": "once",
+      "start": "2026-12-14",
+      "end": "2026-12-25",
+      "howTo": "서울사랑 이벤트 페이지에서 추천하고 싶은 서울 명소 3곳 선택 등 응모 (최초 1회 휴대폰·간편 본인인증, 1인 1회). 당첨 발표 12/29",
+      "url": "https://love.seoul.go.kr/event/evt26yearEnd.do",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "mohw-2026-12-osong-wish",
+      "appId": "mohw",
+      "title": "오송첨단의료산업진흥재단 2027 소원 댓글 이벤트",
+      "reward": "추첨 메가MGC커피 더블 아이스 아메리카노 세트 쿠폰(50명)",
+      "kind": "once",
+      "start": "2026-12-11",
+      "end": "2026-12-27",
+      "howTo": "재단 SNS 팔로우 후 이벤트 게시물에 2027년 소원 댓글, 댓글 캡처를 구글폼으로 제출",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380780",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "seoul-culture-2026-12-sejong-season",
+      "appId": "seoul-culture",
+      "title": "[세종문화회관] 2027 세종시즌 구독 알리기 이벤트",
+      "reward": "추첨 올리브영 2만원권 기프트카드(30명)",
+      "kind": "once",
+      "start": "2026-12-15",
+      "end": "2026-12-22",
+      "howTo": "세종문화회관 인스타그램 팔로우, 게시물 좋아요·스토리 공유 후 댓글에 퀴즈 정답 작성(비공개 계정 불가)",
+      "url": "https://culture.seoul.go.kr/culture/event/event/view.do?eventId=1400&menuNo=200040",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "icpa-2026-12-sns-survey",
+      "appId": "icpa",
+      "title": "2026 대국민 SNS 만족도 설문조사",
+      "reward": "추첨 100명 모바일 기프티콘",
+      "kind": "once",
+      "start": "2026-12-14",
+      "end": "2026-12-27",
+      "howTo": "인천항만공사 공식 SNS 채널의 설문 이벤트 게시물 링크로 참여",
+      "url": "https://www.icpa.or.kr/article/view.do?menuKey=3996&boardKey=217&articleKey=33413",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "incheon-2026-12-design-survey",
+      "appId": "incheon-city",
+      "title": "공공디자인 진흥계획 재정비 시민 설문조사",
+      "reward": "추첨 100명 커피 쿠폰",
+      "kind": "once",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "howTo": "온라인(네이버폼) 설문 참여, 마지막에 연락처 입력(경품 수령용)",
+      "url": "https://naver.me/F3EywmRs",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "gwangmyeong-2026-12-citizen-survey",
+      "appId": "gwangmyeong",
+      "title": "2027 시민과의 대화 사전 설문조사",
+      "reward": "추첨 50명 커피 쿠폰",
+      "kind": "once",
+      "start": "2026-12-21",
+      "end": "2027-01-08",
+      "howTo": "블로그 글의 네이버폼 링크로 온라인 설문 참여",
+      "url": "https://blog.naver.com/gmcityhall/224520389057",
       "verifiedAt": "2026-12-22"
     }
   ]
