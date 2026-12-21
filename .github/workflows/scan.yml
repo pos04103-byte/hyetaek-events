@@ -1,0 +1,23 @@
+name: 설문·퀴즈 넓게 훑기
+on:
+  schedule:
+    - cron: "40 20 * * *"   # 매일 05:40 (한국 시간) — 06:30 수집 작업보다 먼저
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: events-repo
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/scan_boards.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add candidates.json sources/boards.json
+          git diff --cached --quiet || (git commit -m "설문·퀴즈 후보 갱신" && git pull --rebase -q && git push)
