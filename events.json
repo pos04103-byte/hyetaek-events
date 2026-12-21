@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:10:00+09:00",
+  "updatedAt": "2026-12-21T15:25:32+09:00",
   "apps": [
     {
       "id": "toss",
@@ -761,6 +761,18 @@
       "end": null,
       "howTo": "네이버폼 설문에 양극화 해법 의견 작성, 1인 1회. 기간은 소통24 목록에서 확인",
       "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=1151d62f47f6435093f8bf4f2b5beff2",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "shinhancard-2026-solpay-quiz",
+      "appId": "shinhancard",
+      "title": "SOL페이 퀴즈팡팡 (매일 퀴즈)",
+      "reward": "정답 제출 시 마이신한포인트 즉시 적립(힌트만 봐도 1P), 월 정답 10/20/30회 달성 시 랜덤 포인트 최대 1,000/5,000/10,000P",
+      "kind": "daily",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "howTo": "신한 SOL페이 앱 > 혜택 탭 > 아래로 스크롤 > 퀴즈팡팡 (SOL페이 회원)",
+      "url": "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
       "verifiedAt": "2026-12-21"
     }
   ]
