@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:25:32+09:00",
+  "updatedAt": "2026-12-21T16:40:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -773,6 +773,18 @@
       "end": "2026-12-31",
       "howTo": "신한 SOL페이 앱 > 혜택 탭 > 아래로 스크롤 > 퀴즈팡팡 (SOL페이 회원)",
       "url": "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "kb-arcade-daily",
+      "appId": "kb",
+      "title": "국민오락실 출석체크·행운의 룰렛",
+      "reward": "P포인트·N캐시·룰렛 티켓 (모아서 쿠폰 교환)",
+      "kind": "daily",
+      "start": null,
+      "end": null,
+      "howTo": "KB스타뱅킹 > 국민오락실: 출석체크, 게임별 오늘의 미션 달성 후 룰렛 티켓으로 행운의 룰렛. 시티마블은 매일 참여만 해도 P포인트. 만 14세 이상, KB 계좌 없어도 가능",
+      "url": "https://kbthink.com/life/daily/kb-arcade.html",
       "verifiedAt": "2026-12-21"
     }
   ]
