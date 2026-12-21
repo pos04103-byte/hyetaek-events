@@ -2,22 +2,26 @@
  "updatedAt": "2026-12-22",
  "stats": {
   "orgs": 392,
-  "reached": 301,
-  "robots": 76,
-  "failed": 15
+  "reached": 299,
+  "robots": 74,
+  "failed": 19
  },
  "failedOrgs": [
-  "강원|강릉시|https://www.gangneung.go.kr (URLError)",
-  "강원|철원군|https://www.cwg.go.kr (URLError)",
+  "강원|동해시|https://www.dh.go.kr (URLError)",
+  "강원|원주시|https://www.wonju.go.kr (URLError)",
+  "강원|홍천군|https://www.hongcheon.go.kr (TimeoutError)",
   "경기|시흥시|https://www.siheung.go.kr (URLError)",
-  "경남|하동군|https://www.hadong.go.kr (TimeoutError)",
   "부산|해운대구|https://www.haeundae.go.kr (HTTPError)",
   "인천|남동구|https://www.namdong.go.kr (HTTPError)",
   "전국|고용노동부|https://www.moel.go.kr (HTTPError)",
   "전국|국립중앙과학관|https://www.science.go.kr (HTTPError)",
   "전국|국민건강보험공단|https://www.nhis.or.kr (RemoteDisconnected)",
   "전국|한국전력공사|https://home.kepco.co.kr (URLError)",
+  "전남|강진군|https://www.gangjin.go.kr (URLError)",
+  "전남|구례군|https://www.gurye.go.kr (URLError)",
   "전남|무안군|https://www.muan.go.kr (URLError)",
+  "전남|보성군|https://www.boseong.go.kr (URLError)",
+  "전남|여수시|https://www.yeosu.go.kr (URLError)",
   "전남|완도군|https://www.wando.go.kr (HTTPError)",
   "전남|해남군|https://www.haenam.go.kr (HTTPError)",
   "전남광주|전남광주통합특별시교육청|https://www.jge.go.kr (HTTPError)",
@@ -805,6 +809,16 @@
    "status": "new"
   },
   {
+   "id": "7ac942086937",
+   "org": "영등포구",
+   "region": "서울",
+   "title": "png 파일 겨울호 퀴즈 정답 이미지.png",
+   "url": "https://www.ydp.go.kr/www/downloadBbsFileStr.do?bbsNo=40&atchmnflStr=ZLQWRSZAUWNXVVKYB4XJ2EG3G7FXVWFJZEPWQSFPXN6CYVZECXPQ_AILO",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
+  },
+  {
    "id": "1152eec74573",
    "org": "영등포구",
    "region": "서울",
@@ -935,11 +949,11 @@
    "status": "rejected"
   },
   {
-   "id": "fca6218d0af9",
+   "id": "0d19831bc7a4",
    "org": "사천시",
    "region": "경남",
    "title": "2026년 시민 정보화 교육 설문조사 설문기간 : 2026.03.10 ~ 2026.12.31",
-   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=1003F0D1D9E357A4DFA53632FA09EF64?amode=view&cfgCode=52&timeState=now",
+   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=26BF1B8F96C8B3EBB31819D597DA9B82?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
    "status": "new"
@@ -953,6 +967,16 @@
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
    "status": "rejected"
+  },
+  {
+   "id": "fca6218d0af9",
+   "org": "사천시",
+   "region": "경남",
+   "title": "2026년 시민 정보화 교육 설문조사 설문기간 : 2026.03.10 ~ 2026.12.31",
+   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=1003F0D1D9E357A4DFA53632FA09EF64?amode=view&cfgCode=52&timeState=now",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
   },
   {
    "id": "1946daed602b",
