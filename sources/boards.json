@@ -22,6 +22,14 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://main.kotsa.or.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://mods.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://state.gwd.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -48,6 +56,13 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.archives.go.kr": {
+  "boards": [
+   "https://www.archives.go.kr/next/newnews/wordsDetail1.do?board_seq=103346",
+   "https://www.archives.go.kr/next/newnews/detailCardNews.do?page=1&bbstype=&keytype=&keyword=&pds_no=103345"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.arko.or.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -61,6 +76,10 @@
   "checked": "2026-12-22"
  },
  "https://www.boeun.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.bokjiro.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -135,6 +154,14 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.busan.go.kr/index": {
+  "boards": [
+   "https://www.busan.go.kr/minwon/survey",
+   "https://www.busan.go.kr/minwon/eventresult",
+   "http://www.busan.go.kr/yesan/index"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.busanjin.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -176,6 +203,13 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.chilgok.go.kr": {
+  "boards": [
+   "https://www.chilgok.go.kr/portal/contents.do?mId=0112000000",
+   "https://www.chilgok.go.kr/portal/contents.do?mId=0114010000"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.chuncheon.go.kr": {
   "boards": [
    "https://www.chuncheon.go.kr/cityhall/administrative-info/housekeeping/resident-participation-budget/"
@@ -205,6 +239,13 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.copyright.or.kr": {
+  "boards": [
+   "https://www.copyright.or.kr/customer-center/survey/list.do",
+   "https://www.copyright.or.kr/open/public-data/survey/applySurvey.do?surveyno=35"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.cs.go.kr": {
   "boards": [
    "https://www.cs.go.kr/news/00002684/00007523.web",
@@ -213,7 +254,20 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.culture.go.kr": {
+  "boards": [
+   "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
+   "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2510",
+   "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2507",
+   "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2497"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.customs.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.cwg.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -331,6 +385,10 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.foodsafetykorea.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.forest.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -339,6 +397,13 @@
   "boards": [
    "https://www.fsc.go.kr/pa030101",
    "https://www.fsc.go.kr/ad020101"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.fss.or.kr": {
+  "boards": [
+   "https://www.fss.or.kr/fss/bbs/B0000306/list.do?menuNo=200368",
+   "https://www.fss.or.kr/fss/partcptn/mntrDclr/forInsert.do?menuNo=200382"
   ],
   "checked": "2026-12-22"
  },
@@ -358,6 +423,10 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.gangneung.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.gb.go.kr": {
   "boards": [
    "https://www.gb.go.kr/page/link.do?mn=12130&pageNo=11300",
@@ -373,6 +442,15 @@
  },
  "https://www.gbgs.go.kr": {
   "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.gbmg.go.kr": {
+  "boards": [
+   "https://www.gbmg.go.kr/portal/contents.do?mId=0203000000",
+   "https://www.gbmg.go.kr/portal/contents.do?mId=0203010000",
+   "https://www.gbmg.go.kr/portal/contents.do?mId=0304000000",
+   "https://www.gbmg.go.kr/portal/contents.do?mId=0304060000"
+  ],
   "checked": "2026-12-22"
  },
  "https://www.gc.go.kr": {
@@ -397,6 +475,13 @@
  },
  "https://www.geoje.go.kr": {
   "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.geomdan.go.kr": {
+  "boards": [
+   "https://www.geomdan.go.kr/main/community/survey.jsp",
+   "https://www.geomdan.go.kr/main/open_info/finance/participate.jsp"
+  ],
   "checked": "2026-12-22"
  },
  "https://www.geumcheon.go.kr": {
@@ -452,6 +537,10 @@
   "checked": "2026-12-22"
  },
  "https://www.gm.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.gn.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -564,6 +653,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.gwgs.go.kr": {
+  "boards": [
+   "https://www.gwgs.go.kr/prog/infoedu/info/sub03_060101/list.do",
+   "https://www.gwgs.go.kr/kor/sub04_0201.do",
+   "https://www.gwgs.go.kr/kor/sub04_020201.do",
+   "https://www.gwgs.go.kr/prog/poll/kor/sub04_0204/list.do"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.gyeongju.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -577,6 +675,13 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.hadong.go.kr": {
+  "boards": [
+   "https://www.hadong.go.kr/04606/04636.web",
+   "https://www.hadong.go.kr/05194/01071.web"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.haenam.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -585,11 +690,21 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.haman.go.kr": {
+  "boards": [
+   "https://www.haman.go.kr/00099/00100/06847.web"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.hampyeong.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
  "https://www.hanam.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.hangeul.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -642,6 +757,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.icdonggu.go.kr": {
+  "boards": [
+   "https://www.jemulpo.go.kr/main/community/budget/guide.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/plan.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/committee.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/result.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.ice.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -652,6 +776,13 @@
    "https://www.icheon.go.kr/portal/contents.do?mid=0203000000",
    "https://www.icheon.go.kr/portal/contents.do?mid=0203070000",
    "https://www.icheon.go.kr/portal/contents.do?mid=0203040000"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.icpa.or.kr": {
+  "boards": [
+   "https://www.icpa.or.kr/main.do?menuKey=66",
+   "https://www.icpa.or.kr/article/view.do?menuKey=3996&boardKey=217&articleKey=33413"
   ],
   "checked": "2026-12-22"
  },
@@ -674,6 +805,10 @@
    "https://www.incheon.go.kr/cool/COOL070002",
    "https://www.incheon.go.kr/cool/COOL070003"
   ],
+  "checked": "2026-12-22"
+ },
+ "https://www.inje.go.kr": {
+  "boards": [],
   "checked": "2026-12-22"
  },
  "https://www.jangheung.go.kr": {
@@ -714,6 +849,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.jemulpo.go.kr": {
+  "boards": [
+   "https://www.jemulpo.go.kr/main/community/budget/guide.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/plan.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/committee.jsp",
+   "https://www.jemulpo.go.kr/main/community/budget/result.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.jeonbuk.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -732,12 +876,23 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.jeonnam-gwangju.go.kr": {
+  "boards": [
+   "https://www.jeonnam-gwangju.go.kr/boardList.do?boardId=JG_0000000016&pageId=jngj40",
+   "https://www.jeonnam-gwangju.go.kr/boardView.do?pageId=jngj21&boardId=JG_0000000001&seq=207"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.jeonnam.go.kr": {
   "boards": [
    "https://www.jeonnam.go.kr/pj/pollMaster_set_SelectAllAction_Home.do?menuId=jeonnam0103020000",
    "http://www.jeonnam.go.kr/contentsView.do?menuId=jeonnam0305120100",
    "http://map.jeonnam.go.kr"
   ],
+  "checked": "2026-12-22"
+ },
+ "https://www.jinan.go.kr": {
+  "boards": [],
   "checked": "2026-12-22"
  },
  "https://www.jincheon.go.kr": {
@@ -793,6 +948,13 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.kasa.go.kr": {
+  "boards": [
+   "https://www.kasa.go.kr/prog/qustnr/kor/sub04_04/list.do;jsessionid=RlLlsosWyzs4fpD7tczAj5DzNTN7UP_Q8jHlZyB3.homepage20",
+   "https://www.kasa.go.kr/kor/sub04_01.do;jsessionid=RlLlsosWyzs4fpD7tczAj5DzNTN7UP_Q8jHlZyB3.homepage20"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.kcc.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -816,6 +978,12 @@
   "boards": [
    "https://www.kdic.or.kr/di/innovbz/selectMbntInvlList.do",
    "https://www.kdic.or.kr/di/innovbz/selectMbntInvlCommList.do"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.kead.or.kr": {
+  "boards": [
+   "https://www.kead.or.kr/qustnr/qustnrPage.do?menuId=MENU0756"
   ],
   "checked": "2026-12-22"
  },
@@ -880,7 +1048,19 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.kmcc.go.kr": {
+  "boards": [
+   "https://www.kmcc.go.kr/user.do?page=A09040000&dc=K09040000",
+   "https://www.kmcc.go.kr/user.do?page=A09040400&dc=K09040400",
+   "https://www.kmcc.go.kr/user/survey.do?page=A06100000&dc=K06100000"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.kocca.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.kofic.or.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -896,6 +1076,10 @@
   "checked": "2026-12-22"
  },
  "https://www.komsco.com": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.korean.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -915,7 +1099,19 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.kosmes.or.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.kpf.or.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.ksd.or.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.ktv.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -927,6 +1123,14 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.kywa.or.kr": {
+  "boards": [
+   "https://www.kywa.or.kr/community/actively_01_list.jsp",
+   "https://www.kywa.or.kr/community/research_list.jsp",
+   "https://www.kywa.or.kr/community/actively_02.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.lh.or.kr": {
   "boards": [
    "https://www.lh.or.kr/menu.es?mid=a10303020000",
@@ -936,6 +1140,13 @@
  },
  "https://www.mafra.go.kr": {
   "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.mcee.go.kr/home/web/main.do": {
+  "boards": [
+   "https://www.mcee.go.kr/home/web/index.do?menuId=29",
+   "https://www.mcee.go.kr/home/web/index.do?menuId=644"
+  ],
   "checked": "2026-12-22"
  },
  "https://www.mcst.go.kr": {
@@ -962,6 +1173,12 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.mmca.go.kr": {
+  "boards": [
+   "https://www.mmca.go.kr/events/eventsList.do"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.moe.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -975,6 +1192,10 @@
   "checked": "2026-12-22"
  },
  "https://www.mof.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.mofa.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -993,8 +1214,23 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.moip.go.kr": {
+  "boards": [
+   "https://www.moip.go.kr/ko/kpoContentView.do?menuCd=SCD0201260",
+   "https://www.moip.go.kr/ko/kpoIframe.do?menuCd=SCD0201110"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.mois.go.kr": {
   "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.moj.go.kr": {
+  "boards": [
+   "https://www.moj.go.kr/moj/464/subview.do",
+   "https://www.moj.go.kr/moj/439/subview.do",
+   "https://www.moj.go.kr/moj/2531/subview.do"
+  ],
   "checked": "2026-12-22"
  },
  "https://www.mokpo.go.kr": {
@@ -1012,9 +1248,25 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.molit.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.motie.go.kr": {
   "boards": [
    "https://www.motir.go.kr/kor/contents/101"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.motir.go.kr": {
+  "boards": [
+   "https://www.motir.go.kr/kor/contents/101"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.mpb.go.kr": {
+  "boards": [
+   "https://www.mpb.go.kr/content.do?key=2608100013"
   ],
   "checked": "2026-12-22"
  },
@@ -1039,6 +1291,10 @@
   "boards": [
    "https://www.mss.go.kr/site/smba/contents/view.do?menuCd=20404010100002024122910&siteCd=smba"
   ],
+  "checked": "2026-12-22"
+ },
+ "https://www.much.go.kr": {
+  "boards": [],
   "checked": "2026-12-22"
  },
  "https://www.museum.go.kr": {
@@ -1081,6 +1337,13 @@
    "https://www.namhae.go.kr/portal/Index.do?c=WW0201070000",
    "https://www.namhae.go.kr/portal/Index.do?c=WW0201040000",
    "https://www.namhae.go.kr/portal/Index.do?c=WW0206200000"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.ne.go.kr": {
+  "boards": [
+   "https://www.ne.go.kr/user/contents/BD_selectContents.do?q_userMenuEngNm=040500",
+   "https://www.ne.go.kr/platform/user/pblcComm/BD_pblcCommMain.do"
   ],
   "checked": "2026-12-22"
  },
@@ -1131,12 +1394,25 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.oka.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.ongjin.go.kr": {
   "boards": [
    "https://www.ongjin.go.kr/open_content/main/administration/budget/share.jsp",
    "https://www.ongjin.go.kr/open_content/main/community/education/school.jsp",
    "https://www.ongjin.go.kr/open_content/main/community/opinion/question.jsp",
    "https://www.ongjin.go.kr/open_content/main/administration/budget/share_school.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.opm.go.kr": {
+  "boards": [
+   "https://www.opm.go.kr/opm/info/prime01.do",
+   "https://www.opm.go.kr/opm/prime/speech.do",
+   "https://www.opm.go.kr/opm/prime/past-speech.do",
+   "https://www.opm.go.kr/opm/prime/speech.do?mode=view&articleNo=164585"
   ],
   "checked": "2026-12-22"
  },
@@ -1167,11 +1443,27 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.police.go.kr": {
+  "boards": [
+   "https://www.police.go.kr/www/comm/agresivAdmin/partcptn.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.pps.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.president.go.kr": {
+  "boards": [
+   "https://www.president.go.kr/speeches"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.rda.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.reb.or.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -1188,6 +1480,10 @@
   "boards": [
    "https://www.saemangeum.go.kr/sda/sub.do?key=2009074365365"
   ],
+  "checked": "2026-12-22"
+ },
+ "https://www.safetyreport.go.kr": {
+  "boards": [],
   "checked": "2026-12-22"
  },
  "https://www.saha.go.kr": {
@@ -1214,6 +1510,10 @@
   "checked": "2026-12-22"
  },
  "https://www.sb.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.sciencecenter.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -1274,6 +1574,17 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.seohae.go.kr": {
+  "boards": [
+   "https://www.seohae.go.kr/open_content/budget/",
+   "https://www.seohae.go.kr/open_content/survey/main.jsp"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.seongnam.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.shinan.go.kr": {
   "boards": [
    "https://www.shinan.go.kr/home/mayor/sotong/sotong_07/page.wscms"
@@ -1281,6 +1592,10 @@
   "checked": "2026-12-22"
  },
  "https://www.sj.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.sje.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
@@ -1297,6 +1612,15 @@
    "https://www.sunchang.go.kr/index.do?menuUid=ff8080819a2f0e3b019a5d1d28711686",
    "https://www.sunchang.go.kr/index.do?menuUid=ff8080819a2f0e3b019ac96a5e514d07",
    "https://www.sunchang.go.kr/index.do?menuUid=ff8080819b0ab197019b1f9d58910c62"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.suncheon.go.kr": {
+  "boards": [
+   "https://www.suncheon.go.kr/kr/open/0006/0017",
+   "https://www.suncheon.go.kr/kr/talk/",
+   "https://www.suncheon.go.kr/kr/talk",
+   "https://www.suncheon.go.kr/minju/0002/0002/"
   ],
   "checked": "2026-12-22"
  },
@@ -1329,6 +1653,15 @@
    "https://www.tongyeong.go.kr/00681/00682/04041.web",
    "https://www.tongyeong.go.kr/00681/00682/04043.web",
    "https://www.tongyeong.go.kr/00681/00682/05365.web"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.ui4u.go.kr": {
+  "boards": [
+   "https://www.ui4u.go.kr/portal/contents.do?mId=0400000000",
+   "https://www.ui4u.go.kr/portal/contents.do?mId=0402000000",
+   "https://www.ui4u.go.kr/portal/contents.do?mId=0402030000",
+   "https://www.ui4u.go.kr/portal/contents.do?mId=0412000000"
   ],
   "checked": "2026-12-22"
  },
@@ -1379,6 +1712,13 @@
  },
  "https://www.usc.go.kr": {
   "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.use.go.kr": {
+  "boards": [
+   "https://use.go.kr/user/qestnar/BD_selectQestnarList.do",
+   "https://use.go.kr/jaejung/budget/budget1/budget1_1.jsp"
+  ],
   "checked": "2026-12-22"
  },
  "https://www.wando.go.kr": {
@@ -1453,6 +1793,10 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.yeongjong.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.yeongju.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -1472,6 +1816,13 @@
    "https://www.yeonsu.go.kr/main/community/budget/participate.asp",
    "https://www.yeonsu.go.kr/main/community/budget/result.asp",
    "https://www.yeonsu.go.kr/main/community/budget/gallery.asp"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.yongin.go.kr": {
+  "boards": [
+   "https://www.yongin.go.kr/citizen/index.do",
+   "https://www.yongin.go.kr/citizen/qestnar/BD_selectQestnarList.do?q_domnCode=114"
   ],
   "checked": "2026-12-22"
  },

@@ -9,6 +9,8 @@
 """
 import concurrent.futures as cf
 import hashlib
+import http.cookiejar
+import ssl
 import html
 import json
 import os
@@ -19,7 +21,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 
-UA = "Mozilla/5.0 (compatible; eungmo-scan/1.0; +https://github.com/pos04103-byte/hyetaek-events)"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 eungmo-scan/1.0 (+https://github.com/pos04103-byte/hyetaek-events)"
 TODAY = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
 MAX_BOARDS = 4
 KEEP_DAYS = 30
@@ -33,9 +35,34 @@ DROP_RE = re.compile(
 )
 
 
-def fetch(url, timeout=15):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+# 공공기관 누리집은 중간 인증서 누락·옛 TLS 설정이 흔하다. 공개 페이지를 읽기만 하므로(로그인·전송 없음) 인증서 검사를 끄고
+# 옛 서버와의 연결을 허용한다.
+_CTX = ssl.create_default_context()
+_CTX.check_hostname = False
+_CTX.verify_mode = ssl.CERT_NONE
+_CTX.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+try:
+    _CTX.set_ciphers("DEFAULT:@SECLEVEL=0")
+except ssl.SSLError:
+    pass
+
+
+class _Redirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if code == 308:
+            code = 307
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+    http_error_308 = urllib.request.HTTPRedirectHandler.http_error_302
+
+
+# 첫 화면이 '자바스크립트로 이동'만 하는 짧은 페이지일 때 따라간다
+JS_GO = re.compile(r"""(?:location(?:\.href)?\s*=\s*|location\.replace\(\s*|http-equiv=["']?refresh["']?[^>]*url=)["']?([^"'>\s)]+)""", re.I)
+
+
+def _get(opener, url, timeout):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*", "Accept-Language": "ko-KR,ko;q=0.9"})
+    with opener.open(req, timeout=timeout) as r:
         raw = r.read(1_500_000)
         final = r.geturl()
         cs = r.headers.get_content_charset()
@@ -47,6 +74,24 @@ def fetch(url, timeout=15):
         text = raw.decode(cs, errors="replace")
     except LookupError:
         text = raw.decode("utf-8", errors="replace")
+    return final, text
+
+
+def fetch(url, timeout=15):
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
+        urllib.request.HTTPSHandler(context=_CTX),
+        _Redirect,
+    )
+    final, text = _get(opener, url, timeout)
+    for _ in range(2):
+        m = JS_GO.search(text) if len(text) < 4000 else None
+        if not m:
+            break
+        nxt = urllib.parse.urljoin(final, html.unescape(m.group(1)))
+        if not nxt.startswith("http") or nxt == final:
+            break
+        final, text = _get(opener, nxt, timeout)
     return final, text
 
 
@@ -177,6 +222,7 @@ def main():
 
     stats = {"orgs": len(orgs), "reached": 0, "robots": 0, "failed": 0}
     found = {}
+    failed = []
     with cf.ThreadPoolExecutor(max_workers=16) as pool:
         futs = {pool.submit(scan_org, o, boards_cache): o for o in orgs}
         for fut in cf.as_completed(futs):
@@ -187,6 +233,7 @@ def main():
                 stats["robots"] += 1
             else:
                 stats["failed"] += 1
+                failed.append(f"{o['region']}|{o['name']}|{o['url']} ({r['error']})")
             if r["boards"] is not None:
                 boards_cache[o["url"]] = r["boards"]
             for h in r["hits"]:
@@ -211,7 +258,7 @@ def main():
 
     cands = sorted(found.values(), key=lambda c: (c["firstSeen"], c["org"]), reverse=True)
     with open("candidates.json", "w", encoding="utf-8") as f:
-        json.dump({"updatedAt": TODAY, "stats": stats, "candidates": cands}, f, ensure_ascii=False, indent=1)
+        json.dump({"updatedAt": TODAY, "stats": stats, "failedOrgs": sorted(failed), "candidates": cands}, f, ensure_ascii=False, indent=1)
     with open("sources/boards.json", "w", encoding="utf-8") as f:
         json.dump(boards_cache, f, ensure_ascii=False, indent=1, sort_keys=True)
     new = sum(1 for c in cands if c["firstSeen"] == TODAY and c["status"] == "new")

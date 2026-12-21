@@ -1,7 +1,9 @@
 # 공식 기관 홈페이지 명단 — 지역|기관명|주소. 설문·퀴즈 넓게 훑기(scripts/scan_boards.py)가 읽는다.
-# 지역: 전국 또는 시·도 이름. 주소는 기관 공식 도메인(.go.kr/.or.kr 등)만.
+# 지역: 전국, 시·도 이름, 또는 전남광주(2026 통합특별시 — 광주·전남 주민 모두 해당).
+# 주소 확인 기준: 정부24 '정부 누리집' 목록(https://www.gov.kr/portal/orgSite). 주소는 기관 공식 도메인(.go.kr/.or.kr 등)만.
 # ── 중앙부처·처·청 ──
 전국|기획재정부|https://www.moef.go.kr
+전국|기획예산처|https://www.mpb.go.kr
 전국|교육부|https://www.moe.go.kr
 전국|과학기술정보통신부|https://www.msit.go.kr
 전국|외교부|https://www.mofa.go.kr
@@ -12,9 +14,9 @@
 전국|국가보훈부|https://www.mpva.go.kr
 전국|문화체육관광부|https://www.mcst.go.kr
 전국|농림축산식품부|https://www.mafra.go.kr
-전국|산업통상자원부|https://www.motie.go.kr
+전국|산업통상부|https://www.motir.go.kr
 전국|보건복지부|https://www.mohw.go.kr
-전국|환경부|https://www.me.go.kr
+전국|기후에너지환경부|https://www.mcee.go.kr/home/web/main.do
 전국|고용노동부|https://www.moel.go.kr
 전국|여성가족부|https://www.mogef.go.kr
 전국|국토교통부|https://www.molit.go.kr
@@ -26,12 +28,12 @@
 전국|국세청|https://www.nts.go.kr
 전국|관세청|https://www.customs.go.kr
 전국|조달청|https://www.pps.go.kr
-전국|통계청|https://kostat.go.kr
+전국|국가데이터처|https://mods.go.kr
 전국|경찰청|https://www.police.go.kr
 전국|소방청|https://www.nfa.go.kr
 전국|기상청|https://www.kma.go.kr
 전국|산림청|https://www.forest.go.kr
-전국|특허청|https://www.kipo.go.kr
+전국|지식재산처|https://www.moip.go.kr
 전국|농촌진흥청|https://www.rda.go.kr
 전국|질병관리청|https://www.kdca.go.kr
 전국|병무청|https://www.mma.go.kr
@@ -43,7 +45,7 @@
 전국|금융위원회|https://www.fsc.go.kr
 전국|국민권익위원회|https://www.acrc.go.kr
 전국|개인정보보호위원회|https://www.pipc.go.kr
-전국|방송통신위원회|https://www.kcc.go.kr
+전국|방송미디어통신위원회|https://www.kmcc.go.kr
 전국|원자력안전위원회|https://www.nssc.go.kr
 전국|국가인권위원회|https://www.humanrights.go.kr
 전국|감사원|https://www.bai.go.kr
@@ -72,14 +74,14 @@
 전국|서민금융진흥원|https://www.kinfa.or.kr
 전국|주택도시보증공사|https://www.khug.or.kr
 전국|한국주택금융공사|https://www.hf.go.kr
-전국|신용보증기금|https://www.kodit.co.kr
+전국|신용보증기금|https://www.kodit.or.kr
 전국|기술보증기금|https://www.kibo.or.kr
 전국|소상공인시장진흥공단|https://www.semas.or.kr
 전국|한국조폐공사|https://www.komsco.com
 전국|우정사업본부|https://www.koreapost.go.kr
 전국|한국인터넷진흥원|https://www.kisa.or.kr
 전국|한국지능정보사회진흥원|https://www.nia.or.kr
-전국|한국교통안전공단|https://www.kotsa.or.kr
+전국|한국교통안전공단|https://main.kotsa.or.kr
 전국|도로교통공단|https://www.koroad.or.kr
 전국|국립공원공단|https://www.knps.or.kr
 전국|한국농어촌공사|https://www.ekr.or.kr
@@ -107,10 +109,10 @@
 전국|한국소비자원 소비자24|https://www.consumer.go.kr
 # ── 광역시·도 ──
 서울|서울특별시|https://www.seoul.go.kr
-부산|부산광역시|https://www.busan.go.kr
+부산|부산광역시|https://www.busan.go.kr/index
 대구|대구광역시|https://www.daegu.go.kr
 인천|인천광역시|https://www.incheon.go.kr
-광주|광주광역시|https://www.gwangju.go.kr
+전남광주|전남광주통합특별시|https://www.jeonnam-gwangju.go.kr
 대전|대전광역시|https://www.daejeon.go.kr
 울산|울산광역시|https://www.ulsan.go.kr
 세종|세종특별자치시|https://www.sejong.go.kr
@@ -119,7 +121,6 @@
 충북|충청북도|https://www.chungbuk.go.kr
 충남|충청남도|https://www.chungnam.go.kr
 전북|전북특별자치도|https://www.jeonbuk.go.kr
-전남|전라남도|https://www.jeonnam.go.kr
 경북|경상북도|https://www.gb.go.kr
 경남|경상남도|https://www.gyeongnam.go.kr
 제주|제주특별자치도|https://www.jeju.go.kr
@@ -128,7 +129,7 @@
 부산|부산광역시교육청|https://www.pen.go.kr
 대구|대구광역시교육청|https://www.dge.go.kr
 인천|인천광역시교육청|https://www.ice.go.kr
-광주|광주광역시교육청|https://www.gen.go.kr
+전남광주|전남광주통합특별시교육청|https://www.jge.go.kr
 대전|대전광역시교육청|https://www.dje.go.kr
 울산|울산광역시교육청|https://www.use.go.kr
 세종|세종특별자치시교육청|https://www.sje.go.kr
@@ -137,7 +138,6 @@
 충북|충청북도교육청|https://www.cbe.go.kr
 충남|충청남도교육청|https://www.cne.go.kr
 전북|전북특별자치도교육청|https://www.jbe.go.kr
-전남|전라남도교육청|https://www.jne.go.kr
 경북|경상북도교육청|https://www.gbe.kr
 경남|경상남도교육청|https://www.gne.go.kr
 제주|제주특별자치도교육청|https://www.jje.go.kr
@@ -195,14 +195,15 @@
 대구|달성군|https://www.dalseong.daegu.kr
 대구|군위군|https://www.gunwi.go.kr
 # ── 인천 ──
-인천|중구|https://www.icjg.go.kr
-인천|동구|https://www.icdonggu.go.kr
+인천|제물포구|https://www.jemulpo.go.kr
+인천|영종구|https://www.yeongjong.go.kr
 인천|미추홀구|https://www.michuhol.go.kr
 인천|연수구|https://www.yeonsu.go.kr
 인천|남동구|https://www.namdong.go.kr
 인천|부평구|https://www.icbp.go.kr
 인천|계양구|https://www.gyeyang.go.kr
-인천|서구|https://www.seo.incheon.kr
+인천|서해구|https://www.seohae.go.kr
+인천|검단구|https://www.geomdan.go.kr
 인천|강화군|https://www.ganghwa.go.kr
 인천|옹진군|https://www.ongjin.go.kr
 # ── 광주 ──
@@ -258,7 +259,7 @@
 # ── 강원 ──
 강원|춘천시|https://www.chuncheon.go.kr
 강원|원주시|https://www.wonju.go.kr
-강원|강릉시|https://www.gn.go.kr
+강원|강릉시|https://www.gangneung.go.kr
 강원|동해시|https://www.dh.go.kr
 강원|태백시|https://www.taebaek.go.kr
 강원|속초시|https://www.sokcho.go.kr
@@ -385,3 +386,31 @@
 # ── 제주 ──
 제주|제주시|https://www.jejusi.go.kr
 제주|서귀포시|https://www.seogwipo.go.kr
+# ── 국민 참여 이벤트가 잦은 기관 (정부24 누리집 목록에서 추가) ──
+전국|대한민국 대통령실|https://www.president.go.kr
+전국|국무조정실·국무총리비서실|https://www.opm.go.kr
+전국|우주항공청|https://www.kasa.go.kr
+전국|재외동포청|https://www.oka.go.kr
+전국|국가교육위원회|https://www.ne.go.kr
+전국|금융감독원|https://www.fss.or.kr
+전국|복지로|https://www.bokjiro.go.kr
+전국|KTV국민방송|https://www.ktv.go.kr
+전국|문화포털|https://www.culture.go.kr
+전국|국가기록원|https://www.archives.go.kr
+전국|국립국어원|https://www.korean.go.kr
+전국|국립한글박물관|https://www.hangeul.go.kr
+전국|국립현대미술관|https://www.mmca.go.kr
+전국|대한민국역사박물관|https://www.much.go.kr
+전국|국립중앙과학관|https://www.science.go.kr
+전국|국립과천과학관|https://www.sciencecenter.go.kr
+전국|한국청소년활동진흥원|https://www.kywa.or.kr
+전국|한국장애인고용공단|https://www.kead.or.kr
+전국|중소벤처기업진흥공단|https://www.kosmes.or.kr
+전국|한국언론진흥재단|https://www.kpf.or.kr
+전국|영화진흥위원회|https://www.kofic.or.kr
+전국|한국부동산원|https://www.reb.or.kr
+전국|인천항만공사|https://www.icpa.or.kr
+전국|한국저작권위원회|https://www.copyright.or.kr
+전국|한국도박문제예방치유원|https://www.kcgp.or.kr
+전국|식품안전나라|https://www.foodsafetykorea.go.kr
+전국|안전신문고|https://www.safetyreport.go.kr
