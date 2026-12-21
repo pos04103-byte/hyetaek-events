@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:40:00+09:00",
+  "updatedAt": "2026-12-21T16:00:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -520,6 +520,14 @@
       "web": "https://culture.seoul.go.kr",
       "kind": "web",
       "region": "서울"
+    },
+    {
+      "id": "nabo",
+      "name": "국회예산정책처 재정퀴즈",
+      "web": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "group": "공공 설문·투표",
+      "kind": "web",
+      "region": "전국"
     }
   ],
   "events": [
@@ -783,8 +791,56 @@
       "kind": "daily",
       "start": null,
       "end": null,
-      "howTo": "KB스타뱅킹 > 국민오락실: 출석체크, 게임별 오늘의 미션 달성 후 룰렛 티켓으로 행운의 룰렛. 시티마블은 매일 참여만 해도 P포인트. 만 14세 이상, KB 계좌 없어도 가능",
+      "howTo": "KB스타뱅킹 > 국민오락실 > 출석체크(7·14·21일 연속/개근 시 P포인트), 터치 보상·데일리챌린지로 룰렛권 획득(하루 최대 5회)",
       "url": "https://kbthink.com/life/daily/kb-arcade.html",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "daegu-quiz-2026-12-weekly",
+      "appId": "daegu-quiz",
+      "title": "대구시 금주의 퀴즈",
+      "reward": "모바일 상품권 5,000원 (정답자 중 매주 10명 추첨)",
+      "kind": "once",
+      "start": null,
+      "end": null,
+      "howTo": "대구시 누리집 > 금주의 QUIZ > 응모하기. 매주 월요일 새 퀴즈, 일요일까지 응모",
+      "url": "https://www.daegu.go.kr/front/quiz/main.do",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "nabo-2026-12-fiscalquiz",
+      "appId": "nabo",
+      "title": "12월 재정퀴즈 이벤트",
+      "reward": "정답자 추첨 모바일 커피쿠폰",
+      "kind": "once",
+      "start": null,
+      "end": null,
+      "howTo": "재정퀴즈 메뉴에서 문제 풀고 응모, 당첨 시 이름·휴대전화번호 등록(매월 갱신)",
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "shinhancard-2026-12-rabang-plus",
+      "appId": "shinhancard",
+      "title": "라방플러스 라방·핫딜 보고 포인트 받기",
+      "reward": "라방 시청 5P, 알림 신청 1P, 핫딜 참여 2P (마이신한포인트)",
+      "kind": "daily",
+      "start": "2024-12-11",
+      "end": "2026-12-31",
+      "howTo": "신한 SOL페이 앱 > 라방플러스 > 약관 동의·알림 켜기 > 라방 시청/핫딜 참여",
+      "url": "https://www.shinhancard.com/pconts/html/benefit/event/1221264_2239.html",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "cashwalk-2026-cashlotto-daily",
+      "appId": "cashwalk",
+      "title": "캐시로또 (매일 무료 응모권)",
+      "reward": "로또 번호 대조 추첨, 현금 또는 포인트·응모권",
+      "kind": "daily",
+      "start": null,
+      "end": null,
+      "howTo": "캐시워크 앱에서 매일 보물상자로 응모권 획득 후 금요일 23:59 전 응모, 추첨 토요일 22:00",
+      "url": "https://cashwalk.com/cashlotto",
       "verifiedAt": "2026-12-21"
     }
   ]
