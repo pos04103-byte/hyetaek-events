@@ -336,6 +336,46 @@
       "web": "https://modu.go.kr/front/qustnrNew/qustnrNewListPage.do?menu_id=421",
       "kind": "web",
       "region": null
+    },
+    {
+      "id": "korea-kr",
+      "name": "정책브리핑",
+      "group": "공공 설문·투표",
+      "web": "https://www.korea.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "seoul-mediahub",
+      "name": "내 손안에 서울",
+      "group": "공공 설문·투표",
+      "web": "https://mediahub.seoul.go.kr",
+      "kind": "web",
+      "region": "서울"
+    },
+    {
+      "id": "gg-event",
+      "name": "경기도청 이벤트",
+      "group": "공공 설문·투표",
+      "web": "https://www.gg.go.kr/evt.do",
+      "kind": "web",
+      "region": "경기"
+    },
+    {
+      "id": "visitkorea",
+      "name": "대한민국 구석구석",
+      "group": "공공 설문·투표",
+      "web": "https://korean.visitkorea.or.kr/list/travelbenefit.do?service=event",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "tourgo",
+      "name": "관광지식정보시스템",
+      "group": "공공 설문·투표",
+      "web": "https://know.tour.go.kr/customer/event/list19Re.do",
+      "kind": "web",
+      "region": null
     }
   ],
   "events": [
