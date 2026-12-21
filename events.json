@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-12-21T00:00:00+09:00",
+  "apps": [
+    { "id": "toss", "name": "토스", "group": "인터넷은행·핀테크", "web": "https://toss.im" },
+    { "id": "kakaobank", "name": "카카오뱅크", "group": "인터넷은행·핀테크", "web": "https://www.kakaobank.com" },
+    { "id": "kbank", "name": "케이뱅크", "group": "인터넷은행·핀테크", "web": "https://www.kbanknow.com" },
+    { "id": "kb", "name": "KB국민은행", "group": "시중은행", "web": "https://www.kbstar.com" },
+    { "id": "shinhan", "name": "신한은행", "group": "시중은행", "web": "https://www.shinhan.com" },
+    { "id": "woori", "name": "우리은행", "group": "시중은행", "web": "https://www.wooribank.com" },
+    { "id": "hana", "name": "하나은행", "group": "시중은행", "web": "https://www.kebhana.com" },
+    { "id": "nh", "name": "NH농협은행", "group": "특수·지방은행", "web": "https://banking.nonghyup.com" },
+    { "id": "ibk", "name": "IBK기업은행", "group": "특수·지방은행", "web": "https://www.ibk.co.kr" },
+    { "id": "busan", "name": "부산은행", "group": "특수·지방은행", "web": "https://www.busanbank.co.kr" },
+    { "id": "kyongnam", "name": "경남은행", "group": "특수·지방은행", "web": "https://www.knbank.co.kr" },
+    { "id": "im", "name": "iM뱅크", "group": "특수·지방은행", "web": "https://www.imbank.co.kr" },
+    { "id": "kwangju", "name": "광주은행", "group": "특수·지방은행", "web": "https://www.kjbank.com" },
+    { "id": "jeonbuk", "name": "전북은행", "group": "특수·지방은행", "web": "https://www.jbbank.co.kr" },
+    { "id": "shinhancard", "name": "신한카드", "group": "카드사", "web": "https://www.shinhancard.com" },
+    { "id": "samsungcard", "name": "삼성카드", "group": "카드사", "web": "https://www.samsungcard.com" },
+    { "id": "hyundaicard", "name": "현대카드", "group": "카드사", "web": "https://www.hyundaicard.com" },
+    { "id": "kbcard", "name": "KB국민카드", "group": "카드사", "web": "https://card.kbcard.com" },
+    { "id": "lottecard", "name": "롯데카드", "group": "카드사", "web": "https://www.lottecard.co.kr" },
+    { "id": "hanacard", "name": "하나카드", "group": "카드사", "web": "https://www.hanacard.co.kr" },
+    { "id": "wooricard", "name": "우리카드", "group": "카드사", "web": "https://pc.wooricard.com" },
+    { "id": "bccard", "name": "BC카드", "group": "카드사", "web": "https://www.bccard.com" },
+    { "id": "nhcard", "name": "NH농협카드", "group": "카드사", "web": "https://card.nonghyup.com" }
+  ],
+  "events": []
+}
