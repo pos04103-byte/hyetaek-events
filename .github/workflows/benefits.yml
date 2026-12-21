@@ -19,5 +19,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add benefits.json
+          git rm -q --cached --ignore-unmatch benefits.json
+          git add -A benefits
           git diff --cached --quiet || (git commit -m "정부 혜택 목록 갱신" && git push)
