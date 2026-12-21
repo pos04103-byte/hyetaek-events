@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:55:00+09:00",
+  "updatedAt": "2026-12-21T15:20:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -437,6 +437,54 @@
       "end": "2026-12-24",
       "howTo": "서울데이터허브 이용 시민 대상. 12/24 18시 마감, 12/29 발표",
       "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99955",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "kb-2026-12-wkbl-quiz",
+      "appId": "kb",
+      "title": "국민 여농 시즌이 왔다! 퀴즈 풀고, 굿즈 겟!!",
+      "reward": "KB스타즈 유니폼·후드티·사인볼 등 구단 굿즈 (정답자 중 165명 추첨)",
+      "kind": "once",
+      "start": null,
+      "end": "2026-12-31",
+      "howTo": "KB스타뱅킹 앱 이벤트에서 2026-2027 여자프로농구 공식 대회명 퀴즈 응모 (힌트: '2천만이 선택한 KB스타뱅킹')",
+      "url": "https://www.metroseoul.co.kr/article/20261101500136",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "korea-kr-2026-12-policy-k-vote",
+      "appId": "korea-kr",
+      "title": "2026 내가 뽑은 정책소통K 4분기 국민심사",
+      "reward": "참여자 추첨: 아이스 아메리카노 700명+갤럭시 워치9 1명 (5천명 초과 시 1,000명+워치9 2명+버즈4 프로 2명)",
+      "kind": "once",
+      "start": "2026-12-09",
+      "end": "2026-12-23",
+      "howTo": "정책소통K 누리집에서 장관급·차관급 부문별 1개씩 선택해 투표 (참여만 해도 자동 응모). 당첨자 12/29 개별 안내",
+      "url": "https://www.xn--k-9x4fi1oswe54h.com/contents/notice-detail.php?id=11",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "korea-kr-2026-12-mpm-first-sentence",
+      "appId": "korea-kr",
+      "title": "우리가 쓰는 국민추천제 첫 문장 (인사혁신처)",
+      "reward": "참여자 중 165명 추첨 커피 쿠폰(1만원 상당), 우수작 선물",
+      "kind": "once",
+      "start": "2026-11-30",
+      "end": "2026-12-31",
+      "howTo": "네이버폼에 국민추천제 홍보 문구(대표 20자 내외·제안 사유 300자 이내) 작성·제출",
+      "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?cntId=1931&mode=view",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "seoul-mediahub-2026-12-yearend",
+      "appId": "seoul-mediahub",
+      "title": "서울사랑 송년 이벤트 '서울을 선물하세요'",
+      "reward": "모바일 커피 쿠폰 (이벤트별 추첨 150·100·50명), 2027 서울사랑 달력 추첨",
+      "kind": "once",
+      "start": "2026-12-14",
+      "end": "2026-12-25",
+      "howTo": "서울사랑 이벤트 페이지에서 추천 장소 선택·포토카드 만들기·퀴즈 중 참여 (휴대폰 본인인증 필요, 1인 1회)",
+      "url": "https://love.seoul.go.kr/event/evt26yearEnd.do",
       "verifiedAt": "2026-12-21"
     }
   ]
