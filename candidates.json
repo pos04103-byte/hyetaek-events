@@ -65,7 +65,7 @@
    "url": "https://www.khepi.or.kr/survey/view?pageNum=1&surveyId=19&menuId=MENU01064&siteId=SITE00007&schSiteId=&schKName=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "caa32b4e4230",
@@ -75,7 +75,7 @@
    "url": "https://www.kogas.or.kr/site/koGas/bbs/View.do?cbIdx=6&boardIdx=47841&Key=1010201000000",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "a3c56d39a05e",
@@ -205,7 +205,7 @@
    "url": "https://www.djjunggu.go.kr/health/sub04_08_05.do",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "0ce0811818e9",
@@ -365,7 +365,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "15d13fa2a5d5",
@@ -375,7 +375,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1303&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "aac8508b8ffc",
@@ -385,7 +385,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1302&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "d8331d1f23c0",
@@ -395,7 +395,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1301&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "09eb3ea7ed6b",
@@ -405,7 +405,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1300&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "97323e67f7af",
@@ -415,7 +415,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1294&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "66fe376a34d6",
@@ -425,7 +425,7 @@
    "url": "https://www.incheon.go.kr/cool/COOL070003/outView?eventSn=367&srchSttus=END",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "94415c3551f6",
@@ -435,7 +435,7 @@
    "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "c1c4fe8be38b",
@@ -465,7 +465,7 @@
    "url": "https://www.yeongdo.go.kr/00009.web?gcode=1026&idx=334649&amode=view",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "dbaf9f785605",
@@ -475,7 +475,7 @@
    "url": "https://www.yeonsu.go.kr/survey/sub/introduce.asp",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "4e5f3794c016",
@@ -485,7 +485,7 @@
    "url": "https://www.sunchang.go.kr/index.do?&menuUid=ff8080819b2a25fe019bb0a9931e7a23&surveyUid=4028a6f09e01b7ff019e052f17d06111",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "06f73dbabc1a",
@@ -505,7 +505,7 @@
    "url": "https://www.seogu.gwangju.kr/board.es?mid=a10801000000&bid=0034&list_no=144740&act=viewC&gon=C",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "3552af2b0280",
@@ -525,7 +525,7 @@
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de/4475358/view?searchCategory=1",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "2763e2531117",
@@ -535,7 +535,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=CF8DC7C1BB968E7286A38A97446962D4?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "131587036eeb",
@@ -545,7 +545,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00232.web",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "5ecf7537cf11",
@@ -555,7 +555,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=DA045BF949E497400A9E4283C6FDF7F4?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "e3b91d5998a7",
@@ -565,7 +565,7 @@
    "url": "https://bukgu.gwangju.kr/survey.es?mid=a10202040100&act=view&srv_seq=246",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "858b555feeae",
@@ -575,7 +575,7 @@
    "url": "https://www.busan.go.kr/minwon/survey/view?qestnarNo=547&srchSttus=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "8dfe51ffbb09",
@@ -585,7 +585,7 @@
    "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&prgcode=EVT_00000000001&event_gubun=SITE",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "50471010e76c",
@@ -595,7 +595,7 @@
    "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1827&prgcode=EVT_00000000001&event_gubun=SITE",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "fe8e30e43228",
@@ -605,7 +605,7 @@
    "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?prgcode=UEV_00000000014&event_gubun=MEM",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "bef380575d23",
@@ -615,7 +615,7 @@
    "url": "https://www.busan.go.kr/yesan/spiritOffer1",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "81d70d4c7e8b",
@@ -625,7 +625,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380779&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "e563546a1b0d",
@@ -635,7 +635,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380761&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "a1ea0d366401",
@@ -645,7 +645,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380748&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "bb279b941a4d",
@@ -655,7 +655,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380728&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "c89b0d08b61e",
@@ -665,7 +665,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380727&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "f377ea7392c5",
@@ -675,7 +675,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380726&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "d2358b719b73",
@@ -685,7 +685,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380697&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "f7a41a6977d8",
@@ -695,7 +695,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380669&nPage=1&vlist_no_npage=3&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "70fcce49aca0",
@@ -705,7 +705,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380668&nPage=1&vlist_no_npage=3&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "7bf5fc71f1eb",
@@ -715,7 +715,7 @@
    "url": "https://www.epeople.go.kr/frm/thk/subjThinkSurveyList.npaid?frmMenuMngNo=WBF-1003-000014",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "294539d93d3e",
@@ -725,7 +725,7 @@
    "url": "http://tally.so/r/Dqzoyj",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "0f157f0bde2d",
@@ -745,7 +745,7 @@
    "url": "https://www.daegu.go.kr/front/quiz/main.do",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "1e3b4e3a5267",
@@ -755,7 +755,7 @@
    "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "c8787ecad2d1",
@@ -765,7 +765,7 @@
    "url": "https://www.dalseong.daegu.kr/index.do?menu_id=00001713",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "ccc93b0df207",
@@ -775,7 +775,7 @@
    "url": "https://www.wetax.go.kr/tcp/loi/J030501M01.do",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "3f8c2b851e9e",
@@ -785,7 +785,7 @@
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=98",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "1a55a11586aa",
@@ -795,7 +795,7 @@
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=96",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "61061c964319",
@@ -805,7 +805,7 @@
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=84",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "a00d7aa345e8",
@@ -815,7 +815,7 @@
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=83",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "8ccd91b07217",
@@ -835,7 +835,7 @@
    "url": "https://www.nam.daegu.kr/index.do?menu_id=00204922",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "7c5575561ffc",
@@ -845,7 +845,7 @@
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=24&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "9f8c10248433",
@@ -855,7 +855,7 @@
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=16&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "e1ec74c4b1fa",
@@ -865,7 +865,7 @@
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=15&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "d6788940fa14",
@@ -875,7 +875,7 @@
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=5&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "53753d55b4c2",
@@ -885,7 +885,7 @@
    "url": "https://www.gimje.go.kr/index.gimje?menuCd=DOM_000000103012000000",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "514082239d6f",
@@ -895,7 +895,7 @@
    "url": "https://www.gimje.go.kr/board/view.gimje?boardId=BBS_0000048&menuCd=DOM_000000105001000000&paging=ok&startPage=1&dataSid=379141",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "0438614e76de",
@@ -925,7 +925,7 @@
    "url": "https://www.gwangju.go.kr/contentsView.do?pageId=www1053&qustnrCtgry=DATA",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "9d9741c4cf46",
@@ -935,7 +935,7 @@
    "url": "https://www.gwangsan.go.kr/boardView.do?pageId=www16&boardId=REPORT_NEW&seq=6698054",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "7dbe1ff9a829",
@@ -945,7 +945,7 @@
    "url": "https://www.gwanak.go.kr/site/gwanak/gis/Gis_List.do?upCategoryCode=36060000&type=gwmtfood",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "4ef4d180fe59",
