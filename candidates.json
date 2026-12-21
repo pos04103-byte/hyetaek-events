@@ -2,9 +2,9 @@
  "updatedAt": "2026-12-22",
  "stats": {
   "orgs": 365,
-  "reached": 235,
-  "robots": 63,
-  "failed": 67
+  "reached": 225,
+  "robots": 59,
+  "failed": 81
  },
  "candidates": [
   {
@@ -468,6 +468,16 @@
    "status": "new"
   },
   {
+   "id": "dbaf9f785605",
+   "org": "연수구",
+   "region": "인천",
+   "title": "연수구 설문조사란?",
+   "url": "https://www.yeonsu.go.kr/survey/sub/introduce.asp",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
+  },
+  {
    "id": "4e5f3794c016",
    "org": "순창군",
    "region": "전북",
@@ -518,11 +528,11 @@
    "status": "new"
   },
   {
-   "id": "5ecf7537cf11",
+   "id": "2763e2531117",
    "org": "사천시",
    "region": "경남",
    "title": "2026년 시민 정보화 교육 설문조사 설문기간 : 2026.03.10 ~ 2026.12.31",
-   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=DA045BF949E497400A9E4283C6FDF7F4?amode=view&cfgCode=52&timeState=now",
+   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=CF8DC7C1BB968E7286A38A97446962D4?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
    "status": "new"
@@ -533,6 +543,16 @@
    "region": "경남",
    "title": "2026년도 사천시 예산편성에 바란다 설문기간 : 2025.08.08 ~ 2025.08.29",
    "url": "https://www.sacheon.go.kr/minwon/00229/00232.web",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "id": "5ecf7537cf11",
+   "org": "사천시",
+   "region": "경남",
+   "title": "2026년 시민 정보화 교육 설문조사 설문기간 : 2026.03.10 ~ 2026.12.31",
+   "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=DA045BF949E497400A9E4283C6FDF7F4?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
    "status": "new"
@@ -733,6 +753,26 @@
    "region": "대구",
    "title": "퀴즈 응모화면으로 이동하기",
    "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "id": "c8787ecad2d1",
+   "org": "달성군",
+   "region": "대구",
+   "title": "예산편성 설문조사방",
+   "url": "https://www.dalseong.daegu.kr/index.do?menu_id=00001713",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "status": "new"
+  },
+  {
+   "id": "ccc93b0df207",
+   "org": "단양군",
+   "region": "충북",
+   "title": "충북지역 공적개발원조(ODA)인식조사 설문 실시",
+   "url": "https://www.wetax.go.kr/tcp/loi/J030501M01.do",
    "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22",
    "status": "new"
