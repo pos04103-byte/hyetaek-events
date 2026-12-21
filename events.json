@@ -207,6 +207,30 @@
       "appName": "NH pay",
       "iosId": 1177889176,
       "scheme": null
+    },
+    {
+      "id": "youthcenter",
+      "name": "온통청년",
+      "group": "청년 포털",
+      "web": "https://www.youthcenter.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "seoul-youth",
+      "name": "청년몽땅정보통",
+      "group": "청년 포털",
+      "web": "https://youth.seoul.go.kr",
+      "kind": "web",
+      "region": "서울"
+    },
+    {
+      "id": "gg-youth",
+      "name": "경기청년포털",
+      "group": "청년 포털",
+      "web": "https://youth.gg.go.kr",
+      "kind": "web",
+      "region": "경기"
     }
   ],
   "events": [
