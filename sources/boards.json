@@ -423,6 +423,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.gangjin.go.kr": {
+  "boards": [
+   "https://www.gangjin.go.kr/www/communication/policy_debate/survey",
+   "https://www.gangjin.go.kr/www/communication/survey",
+   "https://www.gangjin.go.kr/www/communication/survey/gj_survey",
+   "https://www.gangjin.go.kr/www/open_information/finance/participation"
+  ],
+  "checked": "2026-12-22"
+ },
  "https://www.gangnam.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
@@ -622,6 +631,10 @@
   "checked": "2026-12-22"
  },
  "https://www.guro.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
+ "https://www.gurye.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
  },
