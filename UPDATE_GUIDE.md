@@ -14,9 +14,11 @@
    - 새로 찾은 이벤트 추가, 끝난 이벤트(`end`가 오늘보다 전) 삭제, 바뀐 내용 수정.
    - 기존 항목의 `id`는 바꾸지 않는다(앱의 체크 기록이 id로 연결됨).
    - 확실하지 않은 값은 비워 둔다(`null`). 추측해서 날짜·경품을 쓰지 않는다.
-5. `apps[].web`이 틀렸거나 이벤트 페이지 주소를 찾으면 `apps[].eventPage`에 넣는다.
-6. `updatedAt`을 지금 시각(KST, ISO 8601)으로 바꾼다.
-7. JSON이 올바른지 확인하고(`python -m json.tool events.json`), 바뀐 게 있으면 커밋·푸시한다.
+5. `apps[].appName`, `apps[].iosId`, `apps[].scheme`은 앱의 "앱 열기" 버튼이 쓰는 값이다. **지우거나 바꾸지 않는다.**
+   (iosId는 App Store id, scheme은 공식 결제 연동 문서에 나온 앱 실행 링크. 확실하지 않으면 손대지 않는다.)
+6. `apps[].web`이 틀렸거나 이벤트 페이지 주소를 찾으면 `apps[].eventPage`에 넣는다.
+7. `updatedAt`을 지금 시각(KST, ISO 8601)으로 바꾼다.
+8. JSON이 올바른지 확인하고(`python -m json.tool events.json`), 바뀐 게 있으면 커밋·푸시한다.
    커밋 메시지: `이벤트 갱신 YYYY-MM-DD: +추가N -삭제N`
 
 ## events 항목 형식

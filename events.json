@@ -5,139 +5,208 @@
       "id": "toss",
       "name": "토스",
       "group": "인터넷은행·핀테크",
-      "web": "https://toss.im"
+      "web": "https://toss.im",
+      "appName": "토스",
+      "iosId": 839333328,
+      "scheme": "supertoss://"
     },
     {
       "id": "kakaobank",
       "name": "카카오뱅크",
       "group": "인터넷은행·핀테크",
-      "web": "https://www.kakaobank.com"
+      "web": "https://www.kakaobank.com",
+      "appName": "카카오뱅크",
+      "iosId": 1258016944,
+      "scheme": "kakaobank://"
     },
     {
       "id": "kbank",
       "name": "케이뱅크",
       "group": "인터넷은행·핀테크",
-      "web": "https://www.kbanknow.com"
+      "web": "https://www.kbanknow.com",
+      "appName": "케이뱅크",
+      "iosId": 1178872627,
+      "scheme": null
     },
     {
       "id": "kb",
       "name": "KB국민은행",
       "group": "시중은행",
-      "web": "https://www.kbstar.com"
+      "web": "https://www.kbstar.com",
+      "appName": "KB스타뱅킹",
+      "iosId": 373742138,
+      "scheme": "kbbank://"
     },
     {
       "id": "shinhan",
       "name": "신한은행",
       "group": "시중은행",
-      "web": "https://www.shinhan.com"
+      "web": "https://www.shinhan.com",
+      "appName": "신한 슈퍼SOL",
+      "iosId": 357484932,
+      "scheme": null
     },
     {
       "id": "woori",
       "name": "우리은행",
       "group": "시중은행",
-      "web": "https://www.wooribank.com"
+      "web": "https://www.wooribank.com",
+      "appName": "우리WON뱅킹",
+      "iosId": 1470181651,
+      "scheme": "newsmartpib://"
     },
     {
       "id": "hana",
       "name": "하나은행",
       "group": "시중은행",
-      "web": "https://www.kebhana.com"
+      "web": "https://www.kebhana.com",
+      "appName": "하나원큐",
+      "iosId": 6743190232,
+      "scheme": null
     },
     {
       "id": "nh",
       "name": "NH농협은행",
       "group": "특수·지방은행",
-      "web": "https://banking.nonghyup.com"
+      "web": "https://banking.nonghyup.com",
+      "appName": "NH올원뱅크",
+      "iosId": 1641628055,
+      "scheme": null
     },
     {
       "id": "ibk",
       "name": "IBK기업은행",
       "group": "특수·지방은행",
-      "web": "https://www.ibk.co.kr"
+      "web": "https://www.ibk.co.kr",
+      "appName": "i-ONE Bank",
+      "iosId": 1460543865,
+      "scheme": null
     },
     {
       "id": "busan",
       "name": "부산은행",
       "group": "특수·지방은행",
-      "web": "https://www.busanbank.co.kr"
+      "web": "https://www.busanbank.co.kr",
+      "appName": "BNK부산은행",
+      "iosId": 1445137607,
+      "scheme": null
     },
     {
       "id": "kyongnam",
       "name": "경남은행",
       "group": "특수·지방은행",
-      "web": "https://www.knbank.co.kr"
+      "web": "https://www.knbank.co.kr",
+      "appName": "BNK경남은행",
+      "iosId": 678852685,
+      "scheme": null
     },
     {
       "id": "im",
       "name": "iM뱅크",
       "group": "특수·지방은행",
-      "web": "https://www.imbank.co.kr"
+      "web": "https://www.imbank.co.kr",
+      "appName": "iM뱅크",
+      "iosId": 1067748687,
+      "scheme": null
     },
     {
       "id": "kwangju",
       "name": "광주은행",
       "group": "특수·지방은행",
-      "web": "https://www.kjbank.com"
+      "web": "https://www.kjbank.com",
+      "appName": "광주은행 와뱅크",
+      "iosId": 1576149106,
+      "scheme": null
     },
     {
       "id": "jeonbuk",
       "name": "전북은행",
       "group": "특수·지방은행",
-      "web": "https://www.jbbank.co.kr"
+      "web": "https://www.jbbank.co.kr",
+      "appName": "전북은행 쏙뱅크",
+      "iosId": 1547903285,
+      "scheme": null
     },
     {
       "id": "shinhancard",
       "name": "신한카드",
       "group": "카드사",
-      "web": "https://www.shinhancard.com"
+      "web": "https://www.shinhancard.com",
+      "appName": "신한 SOL페이",
+      "iosId": 572462317,
+      "scheme": null
     },
     {
       "id": "samsungcard",
       "name": "삼성카드",
       "group": "카드사",
-      "web": "https://www.samsungcard.com"
+      "web": "https://www.samsungcard.com",
+      "appName": "모니모",
+      "iosId": 379577046,
+      "scheme": null
     },
     {
       "id": "hyundaicard",
       "name": "현대카드",
       "group": "카드사",
-      "web": "https://www.hyundaicard.com"
+      "web": "https://www.hyundaicard.com",
+      "appName": "현대카드",
+      "iosId": 702653088,
+      "scheme": null
     },
     {
       "id": "kbcard",
       "name": "KB국민카드",
       "group": "카드사",
-      "web": "https://card.kbcard.com"
+      "web": "https://card.kbcard.com",
+      "appName": "KB Pay",
+      "iosId": 695436326,
+      "scheme": "kb-acp://"
     },
     {
       "id": "lottecard",
       "name": "롯데카드",
       "group": "카드사",
-      "web": "https://www.lottecard.co.kr"
+      "web": "https://www.lottecard.co.kr",
+      "appName": "디지로카",
+      "iosId": 688047200,
+      "scheme": "lotteappcard://"
     },
     {
       "id": "hanacard",
       "name": "하나카드",
       "group": "카드사",
-      "web": "https://www.hanacard.co.kr"
+      "web": "https://www.hanacard.co.kr",
+      "appName": "하나Pay",
+      "iosId": 847268987,
+      "scheme": null
     },
     {
       "id": "wooricard",
       "name": "우리카드",
       "group": "카드사",
-      "web": "https://pc.wooricard.com"
+      "web": "https://pc.wooricard.com",
+      "appName": "우리WON카드",
+      "iosId": 1499598869,
+      "scheme": "com.wooricard.wcard://"
     },
     {
       "id": "bccard",
       "name": "BC카드",
       "group": "카드사",
-      "web": "https://www.bccard.com"
+      "web": "https://www.bccard.com",
+      "appName": "페이북",
+      "iosId": 369125087,
+      "scheme": null
     },
     {
       "id": "nhcard",
       "name": "NH농협카드",
       "group": "카드사",
-      "web": "https://card.nonghyup.com"
+      "web": "https://card.nonghyup.com",
+      "appName": "NH pay",
+      "iosId": 1177889176,
+      "scheme": null
     }
   ],
   "events": [
