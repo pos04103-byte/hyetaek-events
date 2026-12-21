@@ -64,3 +64,7 @@
   "verifiedAt": "2026-12-21"            // 이 항목을 공식 출처에서 마지막으로 확인한 날
 }
 ```
+
+## benefits.json은 건드리지 않기
+
+`benefits.json`은 GitHub Actions(`.github/workflows/benefits.yml`)가 매주 행정안전부 공공서비스 API에서 자동으로 만든다. 매일 수집 작업은 이 파일과 `scripts/`, `.github/`를 수정하지 않는다.
