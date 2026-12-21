@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:00:00+09:00",
+  "updatedAt": "2026-12-21T15:00:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -231,6 +231,111 @@
       "web": "https://youth.gg.go.kr",
       "kind": "web",
       "region": "경기"
+    },
+    {
+      "id": "naverpay",
+      "name": "네이버페이",
+      "group": "포인트 적립",
+      "web": "https://pay.naver.com",
+      "appName": "네이버페이",
+      "iosId": 1554807824,
+      "scheme": null
+    },
+    {
+      "id": "cashwalk",
+      "name": "캐시워크",
+      "group": "포인트 적립",
+      "web": "https://cashwalk.com",
+      "appName": "캐시워크 - 돈 버는 만보기",
+      "iosId": 1220307907,
+      "scheme": null
+    },
+    {
+      "id": "okcashbag",
+      "name": "OK캐쉬백",
+      "group": "포인트 적립",
+      "web": "https://www.okcashbag.com",
+      "appName": "OK Cashbag",
+      "iosId": 358731598,
+      "scheme": null
+    },
+    {
+      "id": "lpoint",
+      "name": "L.POINT",
+      "group": "포인트 적립",
+      "web": "https://www.lpoint.com",
+      "appName": "L.POINT with L.PAY",
+      "iosId": 473250588,
+      "scheme": null
+    },
+    {
+      "id": "happypoint",
+      "name": "해피포인트",
+      "group": "포인트 적립",
+      "web": "https://www.happypointcard.com",
+      "appName": "해피포인트",
+      "iosId": 376313183,
+      "scheme": null
+    },
+    {
+      "id": "panelpower",
+      "name": "패널파워",
+      "group": "설문 리워드 앱",
+      "web": "https://www.panel.co.kr",
+      "appName": "패널파워 - 설문조사로 돈 버는 습관",
+      "iosId": 1329447145,
+      "scheme": null
+    },
+    {
+      "id": "ovey",
+      "name": "오베이",
+      "group": "설문 리워드 앱",
+      "web": "https://ovey.io",
+      "appName": "오베이",
+      "iosId": 483557574,
+      "scheme": null
+    },
+    {
+      "id": "panelnow",
+      "name": "패널나우",
+      "group": "설문 리워드 앱",
+      "web": "https://www.panelnow.co.kr",
+      "appName": "패널나우",
+      "iosId": 1151679908,
+      "scheme": null
+    },
+    {
+      "id": "heypoll",
+      "name": "헤이폴",
+      "group": "설문 리워드 앱",
+      "web": "https://www.heypoll.co.kr",
+      "appName": "헤이폴",
+      "iosId": 884482891,
+      "scheme": null
+    },
+    {
+      "id": "mvoting",
+      "name": "서울시 엠보팅",
+      "group": "공공 설문·투표",
+      "web": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPageListPolicyvote.do",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "epeople",
+      "name": "국민생각함",
+      "group": "공공 설문·투표",
+      "web": "https://www.epeople.go.kr/nep/thk/subj/SubjThinkList.npaid",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "modu",
+      "name": "소통24 설문조사",
+      "group": "공공 설문·투표",
+      "web": "https://modu.go.kr/front/qustnrNew/qustnrNewListPage.do?menu_id=421",
+      "kind": "web",
+      "region": null
     }
   ],
   "events": [
@@ -256,6 +361,42 @@
       "end": "2026-12-27",
       "howTo": "하나원큐 > 이벤트 > 연말 선물 뽑기 (매주 1회, 돈통 보유 필요)",
       "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "mvoting-2026-12-quiz",
+      "appId": "mvoting",
+      "title": "엠보팅 퀴즈 이벤트·서비스 이용 의견 조사",
+      "reward": "커피 기프티콘 (퀴즈 3문항 모두 맞힌 사람 중 500명 추첨)",
+      "kind": "once",
+      "start": "2026-12-16",
+      "end": "2027-01-05",
+      "howTo": "엠보팅 로그인 후 퀴즈 3문항+의견 조사 응답. 당첨 발표 2027년 1월 개별 안내",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "mvoting-2026-12-creative-vote",
+      "appId": "mvoting",
+      "title": "2026 창의실행 온라인 사전투표",
+      "reward": "모바일 상품권 (참여자 중 100명 추첨)",
+      "kind": "once",
+      "start": "2026-12-18",
+      "end": "2026-12-24",
+      "howTo": "우수 창의행정 정책 최대 3개 투표. 12/24 낮 12시 마감",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100318",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "mvoting-2026-12-datahub",
+      "appId": "mvoting",
+      "title": "2026년 서울데이터허브 이용 만족도 조사",
+      "reward": "경품 (종류는 서울데이터허브 공지 참고)",
+      "kind": "once",
+      "start": "2026-12-10",
+      "end": "2026-12-24",
+      "howTo": "서울데이터허브 이용 시민 대상. 12/24 18시 마감, 12/29 발표",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99955",
       "verifiedAt": "2026-12-21"
     }
   ]
