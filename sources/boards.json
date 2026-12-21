@@ -83,6 +83,10 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.boseong.go.kr": {
+  "boards": [],
+  "checked": "2026-12-22"
+ },
  "https://www.brcn.go.kr": {
   "boards": [
    "https://www.brcn.go.kr/kor/sub01_03_04_01.do",
@@ -1816,6 +1820,12 @@
    "https://www.yeonsu.go.kr/main/community/budget/participate.asp",
    "https://www.yeonsu.go.kr/main/community/budget/result.asp",
    "https://www.yeonsu.go.kr/main/community/budget/gallery.asp"
+  ],
+  "checked": "2026-12-22"
+ },
+ "https://www.yeosu.go.kr": {
+  "boards": [
+   "https://www.yeosu.go.kr/www/pubinfo/budget/participate"
   ],
   "checked": "2026-12-22"
  },
