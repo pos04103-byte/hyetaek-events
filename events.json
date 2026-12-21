@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:40:00+09:00",
+  "updatedAt": "2026-12-21T15:30:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -585,6 +585,30 @@
       "end": "2026-12-21",
       "howTo": "OX 1문제 (힌트: 통계시각화 > 방송사 수출입 총괄). 12/23 발표",
       "url": "https://mediastat.or.kr/kor/event/EventPage.html",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "seoul-mediahub-2026-12-tonight-seoul",
+      "appId": "seoul-mediahub",
+      "title": "'오늘밤 서울은?' 온라인 캠페인 (스탬프 투어·코스 선택·보드게임)",
+      "reward": "추첨 480명: 치킨 세트, 커피 쿠폰, 편의점 상품권, 피자 세트, 아이스크림 쿠폰",
+      "kind": "once",
+      "start": "2026-12-10",
+      "end": "2026-12-31",
+      "howTo": "캠페인 페이지에서 이벤트 3종 중 골라 참여 후 개인정보 입력 (당첨 발표 2027-01-08)",
+      "url": "https://mediahub.seoul.go.kr/archives/2020311",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "gg-event-2026-12-newsletter-quiz",
+      "appId": "gg-event",
+      "title": "경기도 뉴스레터 연말 초성 퀴즈 이벤트",
+      "reward": "네이버페이 5,000원 (매주 50명, 총 200명 추첨)",
+      "kind": "once",
+      "start": "2026-11-24",
+      "end": "2026-12-21",
+      "howTo": "뉴스레터 본문 강조 글자를 모아 초성 퀴즈 정답을 네이버폼으로 제출 (오늘 마감)",
+      "url": "https://www.gg.go.kr/cont/myggd_hot/user/event26.do",
       "verifiedAt": "2026-12-21"
     }
   ]
