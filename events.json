@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:30:00+09:00",
+  "updatedAt": "2026-12-21T16:10:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -440,6 +440,86 @@
       "web": "https://www.mogef.go.kr",
       "kind": "web",
       "region": null
+    },
+    {
+      "id": "gg-housing",
+      "name": "경기주거복지포털",
+      "group": "공공 설문·투표",
+      "web": "https://housing.gg.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "cdpr",
+      "name": "동학농민혁명기념재단",
+      "group": "공공 설문·투표",
+      "web": "https://www.cdpr.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "nodrugzone",
+      "name": "마약청정 대한민국(식약처)",
+      "group": "공공 설문·투표",
+      "web": "https://nodrugzone.mfds.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "moe-happyedu",
+      "name": "행복한 교육(교육부)",
+      "group": "공공 설문·투표",
+      "web": "https://happyedu.moe.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "airkorea",
+      "name": "에어코리아(한국환경공단)",
+      "group": "공공 설문·투표",
+      "web": "https://www.airkorea.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "ekr-webzine",
+      "name": "한국농어촌공사 웹진",
+      "group": "공공 설문·투표",
+      "web": "https://www.ekr.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "komir",
+      "name": "한국광해광업공단",
+      "group": "공공 설문·투표",
+      "web": "https://www.komir.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "ggc",
+      "name": "경기도의회",
+      "group": "공공 설문·투표",
+      "web": "https://www.ggc.go.kr",
+      "kind": "web",
+      "region": "경기"
+    },
+    {
+      "id": "bucheon",
+      "name": "부천시",
+      "group": "공공 설문·투표",
+      "web": "https://www.bucheon.go.kr",
+      "kind": "web",
+      "region": "경기"
+    },
+    {
+      "id": "seoul-culture",
+      "name": "서울문화포털",
+      "group": "공공 설문·투표",
+      "web": "https://culture.seoul.go.kr",
+      "kind": "web",
+      "region": "서울"
     }
   ],
   "events": [
@@ -609,6 +689,78 @@
       "end": "2026-12-21",
       "howTo": "뉴스레터 본문 강조 글자를 모아 초성 퀴즈 정답을 네이버폼으로 제출 (오늘 마감)",
       "url": "https://www.gg.go.kr/cont/myggd_hot/user/event26.do",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "gg-housing-2026-12-survey",
+      "appId": "gg-housing",
+      "title": "경기주거복지포털 이용 만족도 조사",
+      "reward": "투썸플레이스 1만원 모바일쿠폰 (65명 추첨)",
+      "kind": "once",
+      "start": "2026-12-08",
+      "end": "2026-12-21",
+      "howTo": "포털 이용자 누구나. 12/21 오후 6시 마감, 12/23 발표",
+      "url": "https://housing.gg.go.kr/board/20041300000001/SYS261208-15497669/view?bbsId=SYS200413-00000001",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "cdpr-2026-12-newsletter-survey",
+      "appId": "cdpr",
+      "title": "동학농민혁명기념재단 소식지 만족도 조사·독자 이벤트",
+      "reward": "맘스터치 싸이버거 세트 (15명 추첨)",
+      "kind": "once",
+      "start": "2026-12-05",
+      "end": "2026-12-25",
+      "howTo": "공지의 만족도 조사 링크로 의견 작성. 당첨자 개별 연락",
+      "url": "https://www.cdpr.go.kr/main/?menu=118&mode=view&no=1537",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "nodrugzone-2026-12-survey",
+      "appId": "nodrugzone",
+      "title": "마약청정 대한민국 홈페이지 만족도 조사",
+      "reward": "3,000원 상당 기프티콘 (성실 응답자 중 40명 추첨)",
+      "kind": "once",
+      "start": "2026-12-15",
+      "end": "2026-12-27",
+      "howTo": "공지 하단 링크로 홈페이지 편의성 설문",
+      "url": "https://nodrugzone.mfds.go.kr/home/kor/M782609475/board.do?act=detail&idx=cb00d1a0008a85e71a41b8741facbffe319a6426f0dc225a80a8f76633172bc9",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "moe-happyedu-2026-winter-quiz",
+      "appId": "moe-happyedu",
+      "title": "행복한교육 2026년 겨울호 독자 이벤트",
+      "reward": "모바일 상품권 (추첨)",
+      "kind": "once",
+      "start": null,
+      "end": "2026-12-31",
+      "howTo": "웹진 겨울호의 빈칸 정답을 적어 '이벤트 참여하기'로 응모",
+      "url": "https://happyedu.moe.go.kr/happy/happyEdu.do",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "airkorea-2026-12-survey",
+      "appId": "airkorea",
+      "title": "2026 에어코리아 고객만족도 조사",
+      "reward": "GS25 5,000원권 (200명 추첨)",
+      "kind": "once",
+      "start": "2026-12-16",
+      "end": "2026-12-31",
+      "howTo": "누리집·앱·OpenAPI 만족도 설문. 경품 추첨은 연락처 수집에 동의한 사람만",
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "modu-2026-12-polarization",
+      "appId": "modu",
+      "title": "[재정경제부] 양극화 완화 정책제안 공모",
+      "reward": "문화상품권 2만원 (200명 추첨)",
+      "kind": "once",
+      "start": null,
+      "end": null,
+      "howTo": "네이버폼 설문에 양극화 해법 의견 작성, 1인 1회. 기간은 소통24 목록에서 확인",
+      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=1151d62f47f6435093f8bf4f2b5beff2",
       "verifiedAt": "2026-12-21"
     }
   ]
