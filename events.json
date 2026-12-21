@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:20:00+09:00",
+  "updatedAt": "2026-12-21T15:40:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -376,6 +376,70 @@
       "web": "https://know.tour.go.kr/customer/event/list19Re.do",
       "kind": "web",
       "region": null
+    },
+    {
+      "id": "incheon-survey",
+      "name": "인천시 설문조사",
+      "group": "공공 설문·투표",
+      "web": "https://www.incheon.go.kr/cool/COOL070002",
+      "kind": "web",
+      "region": "인천"
+    },
+    {
+      "id": "daegu-quiz",
+      "name": "대구시 퀴즈",
+      "group": "공공 설문·투표",
+      "web": "https://www.daegu.go.kr",
+      "kind": "web",
+      "region": "대구"
+    },
+    {
+      "id": "mpva-culture",
+      "name": "보훈문화 종합 포털",
+      "group": "공공 설문·투표",
+      "web": "https://culture.mpva.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "nps-onair",
+      "name": "국민연금 온에어 이벤트",
+      "group": "공공 설문·투표",
+      "web": "https://www.npsonair.kr/nps_event",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "itstat",
+      "name": "ICT 통계포털",
+      "group": "공공 설문·투표",
+      "web": "https://www.itstat.go.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "mediastat",
+      "name": "방송통계포털",
+      "group": "공공 설문·투표",
+      "web": "https://mediastat.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "kead-webzine",
+      "name": "장애인과 일터 웹진(한국장애인고용공단)",
+      "group": "공공 설문·투표",
+      "web": "https://www.kead-webzine.or.kr",
+      "kind": "web",
+      "region": null
+    },
+    {
+      "id": "mogef",
+      "name": "성평등가족부",
+      "group": "공공 설문·투표",
+      "web": "https://www.mogef.go.kr",
+      "kind": "web",
+      "region": null
     }
   ],
   "events": [
@@ -485,6 +549,42 @@
       "end": "2026-12-25",
       "howTo": "서울사랑 이벤트 페이지에서 추천 장소 선택·포토카드 만들기·퀴즈 중 참여 (휴대폰 본인인증 필요, 1인 1회)",
       "url": "https://love.seoul.go.kr/event/evt26yearEnd.do",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "mpva-2026-12-quiz",
+      "appId": "mpva-culture",
+      "title": "12월 보훈문화 종합 포털 퀴즈 이벤트",
+      "reward": "선물 (정답자 중 100명 추첨, 종류 미표기)",
+      "kind": "once",
+      "start": "2026-12-07",
+      "end": "2026-12-22",
+      "howTo": "12월 이달의 독립운동가·6·25전쟁영웅 자료를 보고 퀴즈 응모 (페이지의 참여 링크). 12/23 공지사항 발표",
+      "url": "https://culture.mpva.go.kr/actv/cult/198",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "itstat-2026-12-survey",
+      "appId": "itstat",
+      "title": "2026년 ICT 통계포털 이용자 만족도 조사",
+      "reward": "커피 기프티콘 (응답자 중 120명 추첨)",
+      "kind": "once",
+      "start": "2026-12-04",
+      "end": "2026-12-22",
+      "howTo": "3분 이내 설문 (정보통신정책연구원)",
+      "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "id": "mediastat-2026-12-ox",
+      "appId": "mediastat",
+      "title": "12월 방송통계 OX 퀴즈 이벤트",
+      "reward": "경품 (종류 미표기, 추첨)",
+      "kind": "once",
+      "start": "2026-12-01",
+      "end": "2026-12-21",
+      "howTo": "OX 1문제 (힌트: 통계시각화 > 방송사 수출입 총괄). 12/23 발표",
+      "url": "https://mediastat.or.kr/kor/event/EventPage.html",
       "verifiedAt": "2026-12-21"
     }
   ]
