@@ -11,7 +11,8 @@ try {
     git pull -q --rebase
     python -I scripts/scan_boards.py
     python -I scripts/fetch_membership.py
-    git add candidates.json sources/boards.json membership.json
+    python -I scripts/fetch_icons.py
+    git add candidates.json sources/boards.json membership.json icons.json
     git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
         git commit -q -m "설문·퀴즈 후보·멤버십 혜택 갱신 (국내 PC)"

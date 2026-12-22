@@ -1,0 +1,1822 @@
+{
+ "updatedAt": "2026-12-22",
+ "apps": {
+  "youthcenter": "https://www.youthcenter.go.kr/favicon.ico",
+  "mvoting": "https://mvoting.seoul.go.kr/common/images/common/favicon.ico",
+  "epeople": "https://www.epeople.go.kr/favicon.ico",
+  "modu": "https://modu.go.kr/favicon.ico",
+  "seoul-mediahub": "https://mediahub.seoul.go.kr/images/common/favicon2.png?ver=1.0",
+  "gg-event": "https://www.gg.go.kr/site/gg/common/img/favicon.ico",
+  "visitkorea": "https://cdn.visitkorea.or.kr/resources/images/favicon.ico",
+  "incheon-survey": "https://www.incheon.go.kr/humanframe/globaltheme/assets/image/favicon/apple-touch-icon.png",
+  "daegu-quiz": "https://www.daegu.go.kr/images/pwa/icons/apple-icon-180x180.png",
+  "mpva-culture": "https://culture.mpva.go.kr:443/images/common/favicon48.ico",
+  "nps-onair": "https://www.npsonair.kr/apple-touch-icon.png?v=3",
+  "kead-webzine": "https://www.kead-webzine.or.kr/2025/img/common/favicon.ico",
+  "mogef": "https://www.mogef.go.kr/kor/img/favicon.ico",
+  "gg-housing": "https://housing.gg.go.kr/assets/seo/apple-touch-icon-152.png",
+  "cdpr": "https://www.cdpr.go.kr/commit/img/iconlogo.png",
+  "moe-happyedu": "https://happyedu.moe.go.kr/images/favicon.ico",
+  "komir": "https://www.komir.or.kr/images/layout/favicon.png",
+  "bucheon": "https://www.bucheon.go.kr/apple-touch-icon.png",
+  "mpm": "https://www.mpm.go.kr/mpm/common/images/common/favicon.ico",
+  "gwangju-seogu": "https://www.seogu.gwangju.kr/favicon_m.png",
+  "busan-city": "https://www.busan.go.kr/favicon.ico",
+  "mohw": "https://www.mohw.go.kr/favicon.ico",
+  "incheon-city": "https://www.incheon.go.kr/humanframe/globaltheme/assets/image/favicon/apple-touch-icon.png",
+  "nabo": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "korea-kr": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "nodrugzone": "https://www.mfds.go.kr/mfds/images/inc/mfds192x192.png",
+  "airkorea": "https://www.keco.or.kr/favicon.ico"
+ },
+ "orgs": {
+  "강원특별자치도": "https://state.gwd.go.kr/page/common/images/favicon.ico",
+  "강원특별자치도 삼척시": "https://www.samcheok.go.kr/favicon.ico",
+  "강원특별자치도 양구군": "https://www.yanggu.go.kr/resources/images/fnc_images/common/logo.ico",
+  "강원특별자치도 춘천시": "https://www.chuncheon.go.kr/_user/common/img/layout/favicon-114x114.ico",
+  "강원특별자치도 홍천군": "https://www.hongcheon.go.kr/favicon.ico",
+  "경기도": "https://www.gg.go.kr/site/gg/common/img/favicon.ico",
+  "경기도 고양시": "https://www.goyang.go.kr/favicon.ico",
+  "경기도 부천시": "https://www.bucheon.go.kr/apple-touch-icon.png",
+  "경기도 수원시": "https://www.suwon.go.kr/favicon.ico",
+  "경기도 안산시": "https://www.ansan.go.kr/common/images/favicon.ico",
+  "경기도 안양시": "https://www.anyang.go.kr/favicon.ico",
+  "경기도 이천시": "https://www.icheon.go.kr/favicon.ico",
+  "경기도 하남시": "https://www.hanam.go.kr/favicon.ico",
+  "경기도 화성시": "https://www.hscity.go.kr/favicon.ico",
+  "경상남도 거제시": "https://www.geoje.go.kr/image/new/Potal_/_Img/layout/geoje.ico",
+  "경상남도 남해군": "https://www.namhae.go.kr/favicon.ico",
+  "경상남도 밀양시": "https://www.miryang.go.kr/apple-touch-icon.png",
+  "경상남도 창녕군": "https://www.cng.go.kr/favicon.ico",
+  "경상남도 통영시": "https://www.tongyeong.go.kr/favicon.ico",
+  "경상남도 함양군": "https://www.hygn.go.kr/favicon.ico",
+  "경상북도": "https://www.gb.go.kr/resources/images/favicon/favicon-512x512.png",
+  "경상북도 경산시": "https://www.gbgs.go.kr/design2021/ko2023/img/layout/favicon.ico",
+  "경상북도 구미시": "https://www.gumi.go.kr/common/img/common/shortcut.png",
+  "경상북도 영양군": "https://www.yyg.go.kr/favicon.ico",
+  "경상북도 예천군": "https://www.ycg.kr/favicon.ico",
+  "경상북도 청송군": "https://www.cs.go.kr/favicon.ico",
+  "경상북도 포항시": "https://www.pohang.go.kr/favicon.ico",
+  "고용노동부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "과학기술정보통신부": "https://www.msit.go.kr/images/user/msiticon.ico",
+  "교육부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "국가데이터처": "https://mods.go.kr/img/logo/favicon.png",
+  "국가보훈부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "국가유산청": "https://m.khs.go.kr:8443/images/favicon/apple-icon-180x180.png",
+  "국민연금공단": "https://www.nps.or.kr/images/common/apple_touch_icon.png",
+  "국방부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "국세청": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "국토교통부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "금융위원회": "https://www.fsc.go.kr/humanframe/global/assets/image/icon/favicon.ico",
+  "기술보증기금": "https://www.kibo.or.kr/_res/kibo/_share/img/favicon.ico",
+  "농림축산식품부": "https://www.mafra.go.kr/favicon.ico",
+  "대구광역시": "https://www.daegu.go.kr/images/pwa/icons/apple-icon-180x180.png",
+  "대구광역시 북구": "https://www.buk.daegu.kr/favicon.ico",
+  "대구광역시 서구": "https://www.dgs.go.kr/common/img/common/favicon.ico",
+  "대구광역시 수성구": "https://www.suseong.kr/images/pwa/icons/apple-icon-180x180.png",
+  "대전광역시 대덕구": "https://www.daedeok.go.kr/favicon.ico",
+  "대전광역시 동구": "https://www.donggu.go.kr/dg/images/core/favicon.png",
+  "대전광역시 서구": "https://www.seogu.go.kr/pcms/common/images/favicon_152.png",
+  "대전광역시 유성구": "https://www.yuseong.go.kr/pcms/common/images/favicon_152.png",
+  "대전광역시 중구": "https://www.djjunggu.go.kr/pcms/common/images/favicon.ico",
+  "문화체육관광부": "https://www.mcst.go.kr/site/images/common/favicon_180.png",
+  "방송미디어통신위원회": "https://www.kmcc.go.kr/images/favorites.ico",
+  "법무부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "병무청": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "보건복지부": "https://www.mohw.go.kr/favicon.ico",
+  "부산광역시": "https://www.busan.go.kr/favicon.ico",
+  "부산광역시 금정구": "https://www.geumjeong.go.kr/favicon.ico",
+  "부산광역시 기장군": "https://www.gijang.go.kr/favicon_new.ico",
+  "부산광역시 북구": "https://www.bsbukgu.go.kr/favicon.ico",
+  "부산광역시 사하구": "https://www.saha.go.kr/favicon.ico",
+  "부산광역시 서구": "https://www.bsseogu.go.kr/img/seogu.ico",
+  "부산광역시 수영구": "https://www.suyeong.go.kr/favicon.ico",
+  "부산광역시 연제구": "https://www.yeonje.go.kr/favi.png",
+  "산림청": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "산업통상부": "https://www.motir.go.kr/images/new/common/motie.ico",
+  "서울특별시 강남구": "https://www.gangnam.go.kr/assets/images/icon/touch/touch-icon-144.png?20240701",
+  "서울특별시 관악구": "https://www.gwanak.go.kr/apple-touch-icon.png",
+  "서울특별시 금천구": "https://www.geumcheon.go.kr/favicon.ico",
+  "서울특별시 서대문구": "https://www.sdm.go.kr/favicon.ico",
+  "서울특별시 서초구": "https://www.seocho.go.kr/apple-touch-icon.png",
+  "서울특별시 성북구": "https://www.sb.go.kr/common/favicon.ico",
+  "서울특별시 송파구": "https://www.songpa.go.kr/favicon.ico",
+  "서울특별시 중구": "https://www.junggu.seoul.kr/favicon.ico",
+  "식품의약품안전처": "https://www.mfds.go.kr/mfds/images/inc/mfds192x192.png",
+  "울산광역시 남구": "https://www.ulsannamgu.go.kr/images/common/ulsannamgu.ico",
+  "울산광역시 동구": "https://www.donggu.ulsan.kr/images/common/ulsandonggu.ico",
+  "인사혁신처": "https://www.mpm.go.kr/mpm/common/images/common/favicon.ico",
+  "인천광역시": "https://www.incheon.go.kr/humanframe/globaltheme/assets/image/favicon/apple-touch-icon.png",
+  "인천광역시 강화군": "https://www.ganghwa.go.kr/favicon_180.png",
+  "인천광역시 연수구": "https://www.yeonsu.go.kr/favicon.ico",
+  "인천광역시 영종구": "https://www.yeongjong.go.kr/main/favicon.ico",
+  "인천광역시 제물포구": "https://www.jemulpo.go.kr/favicon.ico",
+  "전남광주통합특별시 곡성군": "https://www.gokseong.go.kr/images/homepage/cmm/layout/favicon.ico",
+  "전남광주통합특별시 광양시": "https://gwangyang.go.kr/favicon/apple-touch-icon.png",
+  "전남광주통합특별시 나주시": "https://www.naju.go.kr/favicon.ico",
+  "전남광주통합특별시 목포시": "https://www.mokpo.go.kr/favicon.ico",
+  "전남광주통합특별시 북구": "https://bukgu.gwangju.kr/favicon_m.png",
+  "전남광주통합특별시 서구": "https://www.seogu.gwangju.kr/favicon_m.png",
+  "전남광주통합특별시 순천시": "https://www.suncheon.go.kr/favicon.ico",
+  "전남광주통합특별시 장흥군": "https://www.jangheung.go.kr/favicon.ico",
+  "전남광주통합특별시 진도군": "https://www.jindo.go.kr/themes/home/images/favicon_144.png",
+  "전북특별자치도": "https://www.jeonbuk.go.kr/upload_data/user_file/common/favicon.ico",
+  "전북특별자치도 군산시": "https://www.gunsan.go.kr/www/images/icontop.png",
+  "전북특별자치도 김제시": "https://www.gimje.go.kr/upload_data/user_file/main/favicon.ico",
+  "전북특별자치도 부안군": "https://www.buan.go.kr/images/common/favicon.ico",
+  "전북특별자치도 순창군": "https://www.sunchang.go.kr/resource/www/images/favicon/favicon.png",
+  "전북특별자치도 장수군": "https://www.jangsu.go.kr/upload_data/board_data/BBS_0000002/175435843926622.png",
+  "전북특별자치도 전주시": "https://www.jeonju.go.kr/resource/common/images/favicon/apple-touch-icon.png",
+  "전북특별자치도 정읍시": "https://www.jeongeup.go.kr/images/01_potal/common/favicon_je.ico",
+  "전북특별자치도 진안군": "https://www.jinan.go.kr/2018/images/01.potal/favicon.ico",
+  "중소벤처기업부": "https://www.mss.go.kr/images/smba/favicon2.ico",
+  "지식재산처": "https://www.moip.go.kr/resource/images/favicon.ico",
+  "질병관리청": "https://www.kdca.go.kr/favicon.ico",
+  "충청남도": "https://www.chungnam.go.kr/static/cnportal/img/favicon-180.png",
+  "충청남도 공주시": "https://www.gongju.go.kr/pcms/common/images/favicon_152.png",
+  "충청남도 서천군": "https://www.seocheon.go.kr/assets/images/common/favicon.png",
+  "충청남도 천안시": "https://www.cheonan.go.kr/pcms/common/images/favicon.png",
+  "충청남도 청양군": "https://www.cheongyang.go.kr/images/common/favicon.ico",
+  "충청남도 홍성군": "https://www.hongseong.go.kr/pcms/common/images/favicon_152.png",
+  "충청북도 단양군": "https://www.danyang.go.kr/common/favicon.ico",
+  "충청북도 보은군": "https://www.boeun.go.kr/favicon.ico",
+  "충청북도 음성군": "https://www.eumseong.go.kr/common/favicon.ico",
+  "충청북도 증평군": "https://www.jp.go.kr/images/common/favicon_152.png",
+  "충청북도 청주시": "https://intro.cheongju.go.kr/resources/site/intro/images/main/favicon.ico",
+  "통일부": "https://unikorea.go.kr/favicon.ico",
+  "한국고용정보원": "https://www.keis.or.kr/keis/assets/_common/images/favicon.png",
+  "한국도로공사": "https://www.ex.co.kr/images/site/portal/main/favicon.ico",
+  "한국수자원공사": "https://www.kwater.or.kr/web/images/comm/iphone_favicon.png",
+  "한국에너지공단": "https://www.energy.or.kr/common/front/home/images/fav.ico",
+  "한국자산관리공사": "https://www.kamco.or.kr/common/img/common/favicon2-128.ico",
+  "한국조폐공사": "https://www.komsco.com/images/core/favicon.png",
+  "한국주택금융공사": "https://bank.hf.go.kr/favicon.ico",
+  "한국지역난방공사": "https://www.kdhc.co.kr/favicon.ico",
+  "한국청소년상담복지개발원": "https://www.kyci.or.kr/userSite/favicon/apple-touch-icon.png",
+  "한국환경공단": "https://www.keco.or.kr/favicon.ico",
+  "해양수산부": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+  "행정안전부": "https://www.mois.go.kr/images/frt/common/favicon.ico"
+ },
+ "sites": {
+  "https://bukgu.gwangju.kr/": {
+   "icon": "https://bukgu.gwangju.kr/favicon_m.png",
+   "at": "2026-12-22"
+  },
+  "https://culture.mpva.go.kr/": {
+   "icon": "https://culture.mpva.go.kr:443/images/common/favicon48.ico",
+   "at": "2026-12-22"
+  },
+  "https://culture.seoul.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://happyedu.moe.go.kr/": {
+   "icon": "https://happyedu.moe.go.kr/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://home.kepco.co.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://housing.gg.go.kr/": {
+   "icon": "https://housing.gg.go.kr/assets/seo/apple-touch-icon-152.png",
+   "at": "2026-12-22"
+  },
+  "https://info.korail.com/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://know.tour.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://knto.or.kr/": {
+   "icon": "https://knto.or.kr/humanframe/theme/global/assets/image/ico/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://korean.visitkorea.or.kr/": {
+   "icon": "https://cdn.visitkorea.or.kr/resources/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://main.kotsa.or.kr/": {
+   "icon": "https://main.kotsa.or.kr/web/images/favicon/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://mediahub.seoul.go.kr/": {
+   "icon": "https://mediahub.seoul.go.kr/images/common/favicon2.png?ver=1.0",
+   "at": "2026-12-22"
+  },
+  "https://mediastat.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://mods.go.kr/": {
+   "icon": "https://mods.go.kr/img/logo/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://modu.go.kr/": {
+   "icon": "https://modu.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://mvoting.seoul.go.kr/": {
+   "icon": "https://mvoting.seoul.go.kr/common/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://nodrugzone.mfds.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://state.gwd.go.kr/": {
+   "icon": "https://state.gwd.go.kr/page/common/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.acrc.go.kr/": {
+   "icon": "https://www.acrc.go.kr/ease_src/favicon/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.airkorea.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.airport.co.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.airport.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.andong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ansan.go.kr/": {
+   "icon": "https://www.ansan.go.kr/common/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.anseong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.anyang.go.kr/": {
+   "icon": "https://www.anyang.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.archives.go.kr/": {
+   "icon": "https://www.archives.go.kr/next/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.arko.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.asan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.at.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bai.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.boeun.go.kr/": {
+   "icon": "https://www.boeun.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.bokjiro.go.kr/": {
+   "icon": "https://www.bokjiro.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.bonghwa.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.boseong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.brcn.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bsbukgu.go.kr/": {
+   "icon": "https://www.bsbukgu.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.bsdonggu.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bsgangseo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bsjunggu.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bsnamgu.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.bsseogu.go.kr/": {
+   "icon": "https://www.bsseogu.go.kr/img/seogu.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.buan.go.kr/": {
+   "icon": "https://www.buan.go.kr/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.bucheon.go.kr/": {
+   "icon": "https://www.bucheon.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.buk.daegu.kr/": {
+   "icon": "https://www.buk.daegu.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.bukgu.ulsan.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.busan.go.kr/": {
+   "icon": "https://www.busan.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.busanjin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.buyeo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cbe.go.kr/": {
+   "icon": "https://www.cbe.go.kr/resource/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ccourt.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cdpr.go.kr/": {
+   "icon": "https://www.cdpr.go.kr/commit/img/iconlogo.png",
+   "at": "2026-12-22"
+  },
+  "https://www.changwon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cheonan.go.kr/": {
+   "icon": "https://www.cheonan.go.kr/pcms/common/images/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.cheongdo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cheongju.go.kr/": {
+   "icon": "https://intro.cheongju.go.kr/resources/site/intro/images/main/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.cheongyang.go.kr/": {
+   "icon": "https://www.cheongyang.go.kr/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.chilgok.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.chuncheon.go.kr/": {
+   "icon": "https://www.chuncheon.go.kr/_user/common/img/layout/favicon-114x114.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.chungbuk.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.chungju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.chungnam.go.kr/": {
+   "icon": "https://www.chungnam.go.kr/static/cnportal/img/favicon-180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.cne.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cng.go.kr/": {
+   "icon": "https://www.cng.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.comwel.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.consumer.go.kr/": {
+   "icon": "https://www.consumer.go.kr/site/consumer/images/common/bul/logo.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.copyright.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.cs.go.kr/": {
+   "icon": "https://www.cs.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.culture.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.customs.go.kr/": {
+   "icon": "https://www.customs.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.cwg.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.daedeok.go.kr/": {
+   "icon": "https://www.daedeok.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.daegu.go.kr/": {
+   "icon": "https://www.daegu.go.kr/images/pwa/icons/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.daejeon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dalseo.daegu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dalseong.daegu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.damyang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dangjin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.danyang.go.kr/": {
+   "icon": "https://www.danyang.go.kr/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ddc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ddm.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dge.go.kr/": {
+   "icon": "https://www.dge.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.dgs.go.kr/": {
+   "icon": "https://www.dgs.go.kr/common/img/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.dh.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dje.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.djjunggu.go.kr/": {
+   "icon": "https://www.djjunggu.go.kr/pcms/common/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.dobong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dong.daegu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.donggu.go.kr/": {
+   "icon": "https://www.donggu.go.kr/dg/images/core/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.donggu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.donggu.ulsan.kr/": {
+   "icon": "https://www.donggu.ulsan.kr/images/common/ulsandonggu.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.dongjak.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.dongnae.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ekr.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.energy.or.kr/": {
+   "icon": "https://www.energy.or.kr/common/front/home/images/fav.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ep.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.epeople.go.kr/": {
+   "icon": "https://www.epeople.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.eumseong.go.kr/": {
+   "icon": "https://www.eumseong.go.kr/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ex.co.kr/": {
+   "icon": "https://www.ex.co.kr/images/site/portal/main/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.foodsafetykorea.go.kr/": {
+   "icon": "https://www.foodsafetykorea.go.kr/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.forest.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.fsc.go.kr/": {
+   "icon": "https://www.fsc.go.kr/humanframe/global/assets/image/icon/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.fss.or.kr/": {
+   "icon": "https://www.fss.or.kr/static/ico/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.ftc.go.kr/": {
+   "icon": "https://www.ftc.go.kr/site/guide/img/guide/favicon_512.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gangbuk.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gangdong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ganghwa.go.kr/": {
+   "icon": "https://www.ganghwa.go.kr/favicon_180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gangjin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gangnam.go.kr/": {
+   "icon": "https://www.gangnam.go.kr/assets/images/icon/touch/touch-icon-144.png?20240701",
+   "at": "2026-12-22"
+  },
+  "https://www.gangneung.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gangseo.seoul.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gb.go.kr/": {
+   "icon": "https://www.gb.go.kr/resources/images/favicon/favicon-512x512.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gbe.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gbgs.go.kr/": {
+   "icon": "https://www.gbgs.go.kr/design2021/ko2023/img/layout/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gbmg.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gccity.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.geochang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.geoje.go.kr/": {
+   "icon": "https://www.geoje.go.kr/image/new/Potal_/_Img/layout/geoje.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.geomdan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.geumcheon.go.kr/": {
+   "icon": "https://www.geumcheon.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.geumjeong.go.kr/": {
+   "icon": "https://www.geumjeong.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.geumsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gg.go.kr/": {
+   "icon": "https://www.gg.go.kr/site/gg/common/img/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ggc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gijang.go.kr/": {
+   "icon": "https://www.gijang.go.kr/favicon_new.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gimhae.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gimje.go.kr/": {
+   "icon": "https://www.gimje.go.kr/upload_data/user_file/main/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gimpo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gjcity.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gm.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gne.go.kr/": {
+   "icon": "https://www.gne.go.kr/resources/openworks4/image/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gochang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.goe.go.kr/": {
+   "icon": "https://www.goe.go.kr/goe/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.goesan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.goheung.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gokseong.go.kr/": {
+   "icon": "https://www.gokseong.go.kr/images/homepage/cmm/layout/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gongju.go.kr/": {
+   "icon": "https://www.gongju.go.kr/pcms/common/images/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.goryeong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.goseong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.goyang.go.kr/": {
+   "icon": "https://www.goyang.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gp.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gumi.go.kr/": {
+   "icon": "https://www.gumi.go.kr/common/img/common/shortcut.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gunpo.go.kr/": {
+   "icon": "https://www.gunpo.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.gunsan.go.kr/": {
+   "icon": "https://www.gunsan.go.kr/www/images/icontop.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gunwi.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.guri.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.guro.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gurye.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gwanak.go.kr/": {
+   "icon": "https://www.gwanak.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gwangjin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gwangsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gwangyang.go.kr/": {
+   "icon": "https://gwangyang.go.kr/favicon/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.gwe.go.kr/": {
+   "icon": "https://www.gwe.go.kr/resource/www/main/images/favicon.ico?v=1",
+   "at": "2026-12-22"
+  },
+  "https://www.gwgs.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gyeongju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gyeongnam.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gyeryong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.gyeyang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hadong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.haenam.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.haeundae.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.haman.go.kr/": {
+   "icon": "https://www.haman.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.hampyeong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hanam.go.kr/": {
+   "icon": "https://www.hanam.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.hangeul.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hf.go.kr/": {
+   "icon": "https://bank.hf.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.hira.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hongcheon.go.kr/": {
+   "icon": "https://www.hongcheon.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.hongseong.go.kr/": {
+   "icon": "https://www.hongseong.go.kr/pcms/common/images/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.hrdkorea.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hscity.go.kr/": {
+   "icon": "https://www.hscity.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.hsg.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.humanrights.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hwasun.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.hygn.go.kr/": {
+   "icon": "https://www.hygn.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.icbp.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ice.go.kr/": {
+   "icon": "https://www.ice.go.kr/resource/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.icheon.go.kr/": {
+   "icon": "https://www.icheon.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.icpa.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ihc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.iksan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.imsil.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.incheon.go.kr/": {
+   "icon": "https://www.incheon.go.kr/humanframe/globaltheme/assets/image/favicon/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.inje.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.itstat.go.kr/": {
+   "icon": "https://www.itstat.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jangheung.go.kr/": {
+   "icon": "https://www.jangheung.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jangseong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jangsu.go.kr/": {
+   "icon": "https://www.jangsu.go.kr/upload_data/board_data/BBS_0000002/175435843926622.png",
+   "at": "2026-12-22"
+  },
+  "https://www.jbe.go.kr/": {
+   "icon": "https://www.jbe.go.kr/images/common/favicon.ico?v=2",
+   "at": "2026-12-22"
+  },
+  "https://www.jecheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jeju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jejusi.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jemulpo.go.kr/": {
+   "icon": "https://www.jemulpo.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jeonbuk.go.kr/": {
+   "icon": "https://www.jeonbuk.go.kr/upload_data/user_file/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jeongeup.go.kr/": {
+   "icon": "https://www.jeongeup.go.kr/images/01_potal/common/favicon_je.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jeongseon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jeonju.go.kr/": {
+   "icon": "https://www.jeonju.go.kr/resource/common/images/favicon/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.jeonnam-gwangju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jge.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jinan.go.kr/": {
+   "icon": "https://www.jinan.go.kr/2018/images/01.potal/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.jincheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jindo.go.kr/": {
+   "icon": "https://www.jindo.go.kr/themes/home/images/favicon_144.png",
+   "at": "2026-12-22"
+  },
+  "https://www.jinju.go.kr/": {
+   "icon": "https://www.jinju.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.jje.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jongno.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jp.go.kr/": {
+   "icon": "https://www.jp.go.kr/images/common/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.jung.daegu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.junggu.seoul.kr/": {
+   "icon": "https://www.junggu.seoul.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.junggu.ulsan.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.jungnang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kamco.or.kr/": {
+   "icon": "https://www.kamco.or.kr/common/img/common/favicon2-128.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kasa.go.kr/": {
+   "icon": "https://www.kasa.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kca.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kcg.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kcgp.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kdca.go.kr/": {
+   "icon": "https://www.kdca.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kdhc.co.kr/": {
+   "icon": "https://www.kdhc.co.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kdic.or.kr/": {
+   "icon": "https://www.kdic.or.kr/assets/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kead-webzine.or.kr/": {
+   "icon": "https://www.kead-webzine.or.kr/2025/img/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kead.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.keco.or.kr/": {
+   "icon": "https://www.keco.or.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.keis.or.kr/": {
+   "icon": "https://www.keis.or.kr/keis/assets/_common/images/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.khepi.or.kr/": {
+   "icon": "https://www.khepi.or.kr/resources/images/common/layout/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.khidi.or.kr/": {
+   "icon": "https://www.khidi.or.kr/resources/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.khnp.co.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.khs.go.kr/": {
+   "icon": "https://m.khs.go.kr:8443/images/favicon/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.khug.or.kr/": {
+   "icon": "https://www.khug.or.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kibo.or.kr/": {
+   "icon": "https://www.kibo.or.kr/_res/kibo/_share/img/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kigepe.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kinfa.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kisa.or.kr/": {
+   "icon": "https://www.kisa.or.kr/resource/kor/favicon/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.klri.re.kr/": {
+   "icon": "https://www.klri.re.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kma.go.kr/": {
+   "icon": "https://www.weather.go.kr/w/logo_mark.png",
+   "at": "2026-12-22"
+  },
+  "https://www.kmcc.go.kr/": {
+   "icon": "https://www.kmcc.go.kr/images/favorites.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.knps.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kocca.kr/": {
+   "icon": "https://www.kocca.kr/images/homepage/www/kocca/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kodit.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kofic.or.kr/": {
+   "icon": "https://www.kofic.or.kr/kofic/comm/img/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kogas.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.komir.or.kr/": {
+   "icon": "https://www.komir.or.kr/images/layout/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.komsa.or.kr/": {
+   "icon": "https://www.komsa.or.kr/pcms/common/images/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.komsco.com/": {
+   "icon": "https://www.komsco.com/images/core/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.korea.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.korean.go.kr/": {
+   "icon": "https://www.korean.go.kr/asset/img/common/klogo.png",
+   "at": "2026-12-22"
+  },
+  "https://www.koreapost.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.koroad.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kosaf.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kosha.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kosmes.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.kpf.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ksd.or.kr/": {
+   "icon": "https://www.ksd.or.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kspo.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ktv.go.kr/": {
+   "icon": "https://www.ktv.go.kr/resources/images/appico.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.kwater.or.kr/": {
+   "icon": "https://www.kwater.or.kr/web/images/comm/iphone_favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.kyci.or.kr/": {
+   "icon": "https://www.kyci.or.kr/userSite/favicon/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.kywa.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.lh.or.kr/": {
+   "icon": "https://www.lh.or.kr/main/img/favicon/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.mafra.go.kr/": {
+   "icon": "https://www.mafra.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mapo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mcee.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mcst.go.kr/": {
+   "icon": "https://www.mcst.go.kr/site/images/common/favicon_180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.mfds.go.kr/": {
+   "icon": "https://www.mfds.go.kr/mfds/images/inc/mfds192x192.png",
+   "at": "2026-12-22"
+  },
+  "https://www.michuhol.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.miryang.go.kr/": {
+   "icon": "https://www.miryang.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.mma.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mmca.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mnd.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.moe.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.moef.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.moel.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mof.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mofa.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mogef.go.kr/": {
+   "icon": "https://www.mogef.go.kr/kor/img/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mohw.go.kr/": {
+   "icon": "https://www.mohw.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.moip.go.kr/": {
+   "icon": "https://www.moip.go.kr/resource/images/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mois.go.kr/": {
+   "icon": "https://www.mois.go.kr/images/frt/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.moj.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mokpo.go.kr/": {
+   "icon": "https://www.mokpo.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.moleg.go.kr/": {
+   "icon": "https://www.moleg.go.kr/image/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.molit.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.motir.go.kr/": {
+   "icon": "https://www.motir.go.kr/images/new/common/motie.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mpb.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.mpm.go.kr/": {
+   "icon": "https://www.mpm.go.kr/mpm/common/images/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mpva.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.msit.go.kr/": {
+   "icon": "https://www.msit.go.kr/images/user/msiticon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.mss.go.kr/": {
+   "icon": "https://www.mss.go.kr/images/smba/favicon2.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.muan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.much.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.muju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.museum.go.kr/": {
+   "icon": "https://www.museum.go.kr/resource/templete/manpa/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.naacc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nabo.go.kr/": {
+   "icon": "https://www.nabo.go.kr/resource/www/images/common/bookmark.png",
+   "at": "2026-12-22"
+  },
+  "https://www.naju.go.kr/": {
+   "icon": "https://www.naju.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.nam.daegu.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.namdong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.namgu.gwangju.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.namhae.go.kr/": {
+   "icon": "https://www.namhae.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.namwon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ne.go.kr/": {
+   "icon": "https://www.ne.go.kr/resources/nec/images/ico/favicon-32x32.png",
+   "at": "2026-12-22"
+  },
+  "https://www.nec.go.kr/": {
+   "icon": "https://www.nec.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.nfa.go.kr/": {
+   "icon": "https://www.nfa.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.nhis.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nia.or.kr/": {
+   "icon": "https://www.nia.or.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.nl.go.kr/": {
+   "icon": "https://www.nl.go.kr/resource/templete/nl/common/img/common/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.nonsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nowon.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nps.or.kr/": {
+   "icon": "https://www.nps.or.kr/images/common/apple_touch_icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.npsonair.kr/": {
+   "icon": "https://www.npsonair.kr/apple-touch-icon.png?v=3",
+   "at": "2026-12-22"
+  },
+  "https://www.nssc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nts.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.nyj.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.oc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.oka.go.kr/": {
+   "icon": "https://www.oka.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ongjin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.opm.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.osan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.paju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.pc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.pen.go.kr/": {
+   "icon": "https://www.pen.go.kr/resource/images/ico_app.png",
+   "at": "2026-12-22"
+  },
+  "https://www.pipc.go.kr/": {
+   "icon": "https://pipc.go.kr/np/resources/images/common/gov.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.pocheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.pohang.go.kr/": {
+   "icon": "https://www.pohang.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.police.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.pps.go.kr/": {
+   "icon": "https://www.pps.go.kr/resource/site/kor/img/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.president.go.kr/": {
+   "icon": "https://www.president.go.kr/type/common/img/common/android-icon-192x192.png",
+   "at": "2026-12-22"
+  },
+  "https://www.pyeongtaek.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.rda.go.kr/": {
+   "icon": "https://www.rda.go.kr/uiux2024/img/guide/favicon_180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.reb.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sacheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.saemangeum.go.kr/": {
+   "icon": "https://www.saemangeum.go.kr/resources/images/common/bookmark.png",
+   "at": "2026-12-22"
+  },
+  "https://www.safetyreport.go.kr/": {
+   "icon": "https://www.safetyreport.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.saha.go.kr/": {
+   "icon": "https://www.saha.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.samcheok.go.kr/": {
+   "icon": "https://www.samcheok.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.sancheong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sangju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sasang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sb.go.kr/": {
+   "icon": "https://www.sb.go.kr/common/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.science.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sciencecenter.go.kr/": {
+   "icon": "https://www.sciencecenter.go.kr/gnsm/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.scourt.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sd.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sdm.go.kr/": {
+   "icon": "https://www.sdm.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.sejong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.semas.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sen.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.seocheon.go.kr/": {
+   "icon": "https://www.seocheon.go.kr/assets/images/common/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.seocho.go.kr/": {
+   "icon": "https://www.seocho.go.kr/apple-touch-icon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.seogu.go.kr/": {
+   "icon": "https://www.seogu.go.kr/pcms/common/images/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.seogu.gwangju.kr/": {
+   "icon": "https://www.seogu.gwangju.kr/favicon_m.png",
+   "at": "2026-12-22"
+  },
+  "https://www.seogwipo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.seohae.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.seongnam.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.seosan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.seoul.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.shinan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.siheung.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sj.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sje.go.kr/": {
+   "icon": "https://www.sje.go.kr/common/favicon/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.sokcho.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.songpa.go.kr/": {
+   "icon": "https://www.songpa.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ssis.or.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.sunchang.go.kr/": {
+   "icon": "https://www.sunchang.go.kr/resource/www/images/favicon/favicon.png",
+   "at": "2026-12-22"
+  },
+  "https://www.suncheon.go.kr/": {
+   "icon": "https://www.suncheon.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.suseong.kr/": {
+   "icon": "https://www.suseong.kr/images/pwa/icons/apple-icon-180x180.png",
+   "at": "2026-12-22"
+  },
+  "https://www.suwon.go.kr/": {
+   "icon": "https://www.suwon.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.suyeong.go.kr/": {
+   "icon": "https://www.suyeong.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.taean.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.taebaek.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.tongyeong.go.kr/": {
+   "icon": "https://www.tongyeong.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.ui4u.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.uiryeong.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.uiwang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.uljin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ulju.ulsan.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ulleung.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ulsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ulsannamgu.go.kr/": {
+   "icon": "https://www.ulsannamgu.go.kr/images/common/ulsannamgu.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.unikorea.go.kr/": {
+   "icon": "https://unikorea.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.usc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.use.go.kr/": {
+   "icon": "https://use.go.kr/resources/openworks4/image/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.wando.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.wanju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.wonju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yangcheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yanggu.go.kr/": {
+   "icon": "https://www.yanggu.go.kr/resources/images/fnc_images/common/logo.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.yangju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yangsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yangyang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yc.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ycg.kr/": {
+   "icon": "https://www.ycg.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.yd.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yd21.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.ydp.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeoju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeoncheon.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeongam.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeongdo.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeonggwang.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeongjong.go.kr/": {
+   "icon": "https://www.yeongjong.go.kr/main/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.yeongju.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yeonje.go.kr/": {
+   "icon": "https://www.yeonje.go.kr/favi.png",
+   "at": "2026-12-22"
+  },
+  "https://www.yeonsu.go.kr/": {
+   "icon": "https://www.yeonsu.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.yeosu.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yesan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yongin.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yongsan.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.youthcenter.go.kr/": {
+   "icon": "https://www.youthcenter.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://www.yp21.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yuseong.go.kr/": {
+   "icon": "https://www.yuseong.go.kr/pcms/common/images/favicon_152.png",
+   "at": "2026-12-22"
+  },
+  "https://www.yw.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://www.yyg.go.kr/": {
+   "icon": "https://www.yyg.go.kr/favicon.ico",
+   "at": "2026-12-22"
+  },
+  "https://youth.gg.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  },
+  "https://youth.seoul.go.kr/": {
+   "icon": null,
+   "at": "2026-12-22"
+  }
+ }
+}

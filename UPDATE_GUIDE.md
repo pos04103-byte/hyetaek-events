@@ -89,3 +89,7 @@
 ## membership.json도 건드리지 않기
 
 `membership.json`(통신사 멤버십 등급별 혜택)은 `scripts/fetch_membership.py`가 통신사 공식 목록에서 자동으로 만든다. 매일 수집 작업은 이 파일을 수정하지 않는다.
+
+## icons.json도 건드리지 않기
+
+`icons.json`(공공기관 아이콘 주소)은 `scripts/fetch_icons.py`가 기관 공식 홈페이지에서 자동으로 찾는다. 새 기관 앱 항목을 추가하면 다음 날 아침에 아이콘이 채워진다.
