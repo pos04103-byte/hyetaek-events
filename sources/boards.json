@@ -293,6 +293,15 @@
   ],
   "checked": "2026-12-22"
  },
+ "https://www.dalseo.daegu.kr": {
+  "boards": [
+   "https://www.dalseo.daegu.kr/index.do?menu_id=10000058",
+   "https://www.dalseo.daegu.kr/index.do?menu_id=10000088",
+   "https://www.dalseo.daegu.kr/index.do?menu_id=10000096",
+   "https://www.dalseo.daegu.kr/index.do?menu_id=10000097"
+  ],
+  "checked": "2026-12-23"
+ },
  "https://www.dalseong.daegu.kr": {
   "boards": [
    "https://www.dalseong.daegu.kr/index.do?menu_id=00001488",
@@ -861,6 +870,10 @@
  "https://www.jecheon.go.kr": {
   "boards": [],
   "checked": "2026-12-22"
+ },
+ "https://www.jeju.go.kr": {
+  "boards": [],
+  "checked": "2026-12-23"
  },
  "https://www.jejusi.go.kr": {
   "boards": [],
