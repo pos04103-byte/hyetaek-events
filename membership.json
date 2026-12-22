@@ -20,6 +20,7 @@
      "id": "skt-998",
      "name": "배스킨라빈스",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772070181682.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=998&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -44,6 +45,7 @@
      "id": "skt-vip-998",
      "name": "배스킨라빈스",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772070181682.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=998&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -61,6 +63,7 @@
      "id": "skt-1053",
      "name": "파리바게뜨",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635235481847.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1053&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -91,6 +94,7 @@
      "id": "skt-146",
      "name": "CU",
      "category": "편의점",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1720411306460.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=146&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -121,6 +125,7 @@
      "id": "skt-1173",
      "name": "아웃백 스테이크하우스",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635224545687.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1173&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -151,6 +156,7 @@
      "id": "skt-72",
      "name": "이마트",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635228970229.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=72&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -175,6 +181,7 @@
      "id": "skt-1084",
      "name": "뚜레쥬르",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202501/1735657309709.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1084&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -205,6 +212,7 @@
      "id": "skt-771",
      "name": "공차",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635143713581.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=771&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -230,6 +238,7 @@
      "id": "skt-14",
      "name": "도미노피자",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202511/1762736813029.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=14&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -260,6 +269,7 @@
      "id": "skt-1094",
      "name": "롯데리아",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721797048603.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1094&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -285,6 +295,7 @@
      "id": "skt-924",
      "name": "세븐일레븐",
      "category": "편의점",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1705560905763.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=924&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -315,6 +326,7 @@
      "id": "skt-67",
      "name": "폴 바셋",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202211/1667888724269.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=67&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -340,6 +352,7 @@
      "id": "skt-973",
      "name": "CGV",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1705989931703.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=973&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -364,6 +377,7 @@
      "id": "skt-vip-973",
      "name": "CGV",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1705989931703.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=973&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -381,6 +395,7 @@
      "id": "skt-5393",
      "name": "메가MGC커피",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202503/1741325122018.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5393&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -411,6 +426,7 @@
      "id": "skt-992",
      "name": "던킨",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202412/1734920944106.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=992&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -441,6 +457,7 @@
      "id": "skt-918",
      "name": "VIPS",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202610/1792719793084.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=918&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -471,6 +488,7 @@
      "id": "skt-996",
      "name": "롯데월드 어드벤처",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637324770776.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=996&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -495,6 +513,7 @@
      "id": "skt-1083",
      "name": "11번가",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1666164823765.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1083&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -520,6 +539,7 @@
      "id": "skt-vip-1083",
      "name": "11번가",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1666164823765.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1083&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -537,6 +557,7 @@
      "id": "skt-888",
      "name": "피자헛",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202604/1775438638114.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=888&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -567,6 +588,7 @@
      "id": "skt-vip-888",
      "name": "피자헛",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202604/1775438638114.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=888&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -584,6 +606,7 @@
      "id": "skt-329",
      "name": "파파존스피자",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1722325191736.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=329&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -614,6 +637,7 @@
      "id": "skt-160",
      "name": "SK렌터카",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635214032482.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=160&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -639,6 +663,7 @@
      "id": "skt-968",
      "name": "메가박스",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1705990120170.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=968&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -658,6 +683,7 @@
      "id": "skt-774",
      "name": "FLO",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202303/1678949305549.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=774&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -683,6 +709,7 @@
      "id": "skt-887",
      "name": "엔제리너스",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637324801449.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=887&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -713,6 +740,7 @@
      "id": "skt-5814",
      "name": "bhc",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202504/1745813113560.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5814&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -732,6 +760,7 @@
      "id": "skt-1182",
      "name": "스피드메이트",
      "category": "교통",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202505/1747791255851.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1182&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -757,6 +786,7 @@
      "id": "skt-vip-1182",
      "name": "스피드메이트",
      "category": "교통",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202505/1747791255851.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1182&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -774,6 +804,7 @@
      "id": "skt-1045",
      "name": "제주항공",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202512/1766379690896.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1045&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -793,6 +824,7 @@
      "id": "skt-5053",
      "name": "트리니티항공",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202609/1789000833031.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5053&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -812,6 +844,7 @@
      "id": "skt-5321",
      "name": "GS25",
      "category": "편의점",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202506/1751257745814.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5321&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -831,6 +864,7 @@
      "id": "skt-1213",
      "name": "원스토어",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637938203555.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1213&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -850,6 +884,7 @@
      "id": "skt-vip-1213",
      "name": "원스토어",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637938203555.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1213&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -867,6 +902,7 @@
      "id": "skt-1121",
      "name": "파리크라상",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635236220043.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1121&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -897,6 +933,7 @@
      "id": "skt-310",
      "name": "SK브로드밴드 B tv",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202211/1668667930519.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=310&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -927,6 +964,7 @@
      "id": "skt-vip-310",
      "name": "SK브로드밴드 B tv",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202211/1668667930519.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=310&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -944,6 +982,7 @@
      "id": "skt-923",
      "name": "기프티콘",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635145129275.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=923&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -969,6 +1008,7 @@
      "id": "skt-755",
      "name": "신라면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635214831806.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=755&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -988,6 +1028,7 @@
      "id": "skt-5092",
      "name": "G car",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1723425624248.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5092&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1007,6 +1048,7 @@
      "id": "skt-5244",
      "name": "에버랜드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202503/1741325342619.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5244&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1026,6 +1068,7 @@
      "id": "skt-5216",
      "name": "멕시카나",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202212/1671761667613.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5216&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1045,6 +1088,7 @@
      "id": "skt-217",
      "name": "마티나 라운지",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635299753701.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=217&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1069,6 +1113,7 @@
      "id": "skt-73",
      "name": "롯데월드 아쿠아리움",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635208814862.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=73&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1088,6 +1133,7 @@
      "id": "skt-5763",
      "name": "백미당",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202504/1743728780731.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5763&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1107,6 +1153,7 @@
      "id": "skt-5129",
      "name": "신세계면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635223867364.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5129&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1132,6 +1179,7 @@
      "id": "skt-5279",
      "name": "유가네닭갈비",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202402/1708325755319.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5279&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1156,6 +1204,7 @@
      "id": "skt-1052",
      "name": "이월드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635302164182.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1052&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1175,6 +1224,7 @@
      "id": "skt-1054",
      "name": "롯데면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1719814262397.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1054&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1194,6 +1244,7 @@
      "id": "skt-vip-1054",
      "name": "롯데면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1719814262397.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1054&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -1211,6 +1262,7 @@
      "id": "skt-5037",
      "name": "롯데월드 서울스카이",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637325256672.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5037&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1230,6 +1282,7 @@
      "id": "skt-311",
      "name": "서울랜드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635210068469.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=311&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1255,6 +1308,7 @@
      "id": "skt-5302",
      "name": "이랜드몰",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202303/1678412764043.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5302&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1274,6 +1328,7 @@
      "id": "skt-5461",
      "name": "매드포갈릭",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202411/1730693517968.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5461&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1304,6 +1359,7 @@
      "id": "skt-5051",
      "name": "드롭탑",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635215606332.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5051&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1329,6 +1385,7 @@
      "id": "skt-5257",
      "name": "이니스프리",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202406/1718174034948.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5257&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1348,6 +1405,7 @@
      "id": "skt-5252",
      "name": "텐바이텐",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1665039654850.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5252&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1367,6 +1425,7 @@
      "id": "skt-927",
      "name": "키자니아",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635234015916.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=927&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1392,6 +1451,7 @@
      "id": "skt-1136",
      "name": "아쿠아플라넷",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635301194041.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1136&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1411,6 +1471,7 @@
      "id": "skt-5540",
      "name": "뽀로로파크",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202507/1751296061059.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5540&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1430,6 +1491,7 @@
      "id": "skt-5497",
      "name": "미스터피자",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202312/1701923362833.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5497&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1460,6 +1522,7 @@
      "id": "skt-5614",
      "name": "아티제",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1724639787930.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5614&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1479,6 +1542,7 @@
      "id": "skt-3696",
      "name": "컬쳐랜드",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202412/1733792105217.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=3696&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1498,6 +1562,7 @@
      "id": "skt-vip-3696",
      "name": "컬쳐랜드",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202412/1733792105217.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=3696&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -1515,6 +1580,7 @@
      "id": "skt-5047",
      "name": "워커힐호텔앤리조트",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635227340239.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5047&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1545,6 +1611,7 @@
      "id": "skt-5569",
      "name": "파스쿠찌",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202601/1769409205809.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5569&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1570,6 +1637,7 @@
      "id": "skt-5408",
      "name": "더벤티",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202604/1775549750124.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5408&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1595,6 +1663,7 @@
      "id": "skt-5260",
      "name": "티맵모빌리티",
      "category": "교통",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1666933414833.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5260&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1614,6 +1683,7 @@
      "id": "skt-5503",
      "name": "아쿠아필드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202312/1702605107557.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5503&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1633,6 +1703,7 @@
      "id": "skt-5057",
      "name": "퍼블로그",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635237034985.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5057&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1658,6 +1729,7 @@
      "id": "skt-vip-5057",
      "name": "퍼블로그",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635237034985.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5057&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -1675,6 +1747,7 @@
      "id": "skt-4987",
      "name": "SK스토아",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202203/1646873594890.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=4987&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1700,6 +1773,7 @@
      "id": "skt-1151",
      "name": "빌리엔젤",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202209/1663893303634.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1151&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1719,6 +1793,7 @@
      "id": "skt-5414",
      "name": "롯데렌터카",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202307/1688366819466.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5414&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1738,6 +1813,7 @@
      "id": "skt-5543",
      "name": "반올림피자",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202404/1714353426094.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5543&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1757,6 +1833,7 @@
      "id": "skt-1177",
      "name": "제주신화월드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635308967470.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1177&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1776,6 +1853,7 @@
      "id": "skt-5525",
      "name": "온더보더",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1705888140953.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5525&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1806,6 +1884,7 @@
      "id": "skt-5259",
      "name": "에버온",
      "category": "교통",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1666933373424.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5259&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1825,6 +1904,7 @@
      "id": "skt-1023",
      "name": "설악워터피아",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635301788956.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1023&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1844,6 +1924,7 @@
      "id": "skt-5210",
      "name": "핏펫",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202209/1664501434630.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5210&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1863,6 +1944,7 @@
      "id": "skt-5225",
      "name": "캐리비안 베이",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202503/1741325526236.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5225&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1882,6 +1964,7 @@
      "id": "skt-5306",
      "name": "빌리카",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202303/1680151580136.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5306&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1907,6 +1990,7 @@
      "id": "skt-5243",
      "name": "그리팅",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202305/1685091151761.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5243&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1926,6 +2010,7 @@
      "id": "skt-5495",
      "name": "톤28",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202311/1700717052180.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5495&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1945,6 +2030,7 @@
      "id": "skt-5273",
      "name": "청소연구소",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202604/1777270204757.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5273&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1964,6 +2050,7 @@
      "id": "skt-5223",
      "name": "풀무원",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1665039490091.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5223&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -1983,6 +2070,7 @@
      "id": "skt-1067",
      "name": "파라다이스스파도고",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635308190207.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1067&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2002,6 +2090,7 @@
      "id": "skt-1099",
      "name": "SEA LIFE 부산아쿠아리움",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635308600867.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1099&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2021,6 +2110,7 @@
      "id": "skt-1020",
      "name": "씨네Q",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202511/1763006659168.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1020&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2040,6 +2130,7 @@
      "id": "skt-1068",
      "name": "신라아이파크면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1636695555893.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1068&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2059,6 +2150,7 @@
      "id": "skt-124",
      "name": "라그릴리아",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1704336311128.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=124&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2089,6 +2181,7 @@
      "id": "skt-1093",
      "name": "미스터힐링",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635300553816.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1093&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2114,6 +2207,7 @@
      "id": "skt-5818",
      "name": "피자알볼로",
      "category": "피자/치킨",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202507/1753779327945.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5818&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2139,6 +2233,7 @@
      "id": "skt-5083",
      "name": "원스토리",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202111/1637542116405.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5083&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2158,6 +2253,7 @@
      "id": "skt-5715",
      "name": "제주삼다수",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202503/1741064489831.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5715&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2177,6 +2273,7 @@
      "id": "skt-5246",
      "name": "샐러디",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202607/1785477224460.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5246&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2196,6 +2293,7 @@
      "id": "skt-5778",
      "name": "사보텐",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202605/1778803899195.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5778&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2220,6 +2318,7 @@
      "id": "skt-5366",
      "name": "동구밭",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202305/1683618512467.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5366&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2239,6 +2338,7 @@
      "id": "skt-1060",
      "name": "제오헤어",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635311126366.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1060&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2264,6 +2364,7 @@
      "id": "skt-5253",
      "name": "노랑풍선 시티버스",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1665625743244.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5253&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2283,6 +2384,7 @@
      "id": "skt-5630",
      "name": "주렁주렁",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721190929496.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5630&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2302,6 +2404,7 @@
      "id": "skt-5017",
      "name": "타요키즈카페",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202507/1751295999192.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5017&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2321,6 +2424,7 @@
      "id": "skt-5045",
      "name": "안경매니저",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635225827084.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5045&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2346,6 +2450,7 @@
      "id": "skt-5195",
      "name": "B tv cable",
      "category": "콘텐츠",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202309/1693895219724.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5195&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2376,6 +2481,7 @@
      "id": "skt-5209",
      "name": "미니창고 다락",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202206/1654759558659.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5209&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2400,6 +2506,7 @@
      "id": "skt-247",
      "name": "파고다",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1780239625440.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=247&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2419,6 +2526,7 @@
      "id": "skt-5242",
      "name": "크래버대게나라",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202210/1665038159381.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5242&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2443,6 +2551,7 @@
      "id": "skt-5780",
      "name": "타코벨",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202505/1746754339516.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5780&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2467,6 +2576,7 @@
      "id": "skt-5325",
      "name": "롯데월드 어드벤처 부산",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202411/1730387527574.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5325&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2486,6 +2596,7 @@
      "id": "skt-5140",
      "name": "T 우주 신한카드",
      "category": "금융/통신",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202306/1686529590479.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5140&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2505,6 +2616,7 @@
      "id": "skt-5394",
      "name": "뉴퍼마켓",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202306/1685603943147.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5394&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2524,6 +2636,7 @@
      "id": "skt-5631",
      "name": "티니핑월드 인 판교",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721191856536.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5631&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2543,6 +2656,7 @@
      "id": "skt-5517",
      "name": "현대면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202411/1730388235654.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5517&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2562,6 +2676,7 @@
      "id": "skt-5755",
      "name": "파라다이스시티 씨메르",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202504/1743745713586.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5755&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2581,6 +2696,7 @@
      "id": "skt-1156",
      "name": "경주뽀로로아쿠아빌리지",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635209297513.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1156&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2600,6 +2716,7 @@
      "id": "skt-5204",
      "name": "동원몰",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202208/1660112555223.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5204&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2619,6 +2736,7 @@
      "id": "skt-5291",
      "name": "제주관광공사 인터넷면세점",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202301/1674089029490.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5291&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2638,6 +2756,7 @@
      "id": "skt-62",
      "name": "브레댄코",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202507/1753922258600.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=62&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2657,6 +2776,7 @@
      "id": "skt-5643",
      "name": "하프클럽",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1722476447903.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5643&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2676,6 +2796,7 @@
      "id": "skt-5416",
      "name": "뮤지엄 원",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202307/1689830308872.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5416&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2695,6 +2816,7 @@
      "id": "skt-5088",
      "name": "T 멤버십 더블 체크카드(하나)",
      "category": "금융/통신",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635297488522.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5088&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2714,6 +2836,7 @@
      "id": "skt-5772",
      "name": "해피오더",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202504/1743746232656.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5772&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2733,6 +2856,7 @@
      "id": "skt-1097",
      "name": "열린베이커리",
      "category": "베이커리",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635300097911.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=1097&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2752,6 +2876,7 @@
      "id": "skt-5405",
      "name": "클럽디 오아시스",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202306/1688105782690.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5405&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2776,6 +2901,7 @@
      "id": "skt-5640",
      "name": "허닭",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721692987790.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5640&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2795,6 +2921,7 @@
      "id": "skt-5916",
      "name": "아떼",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202510/1761717487097.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5916&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2814,6 +2941,7 @@
      "id": "skt-5927",
      "name": "아로마티카",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202510/1761614375322.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5927&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2833,6 +2961,7 @@
      "id": "skt-5899",
      "name": "헉슬리",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202510/1761717347541.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5899&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2852,6 +2981,7 @@
      "id": "skt-5337",
      "name": "네이처스케이프 플러스",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202404/1714091840235.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5337&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2871,6 +3001,7 @@
      "id": "skt-5629",
      "name": "보리보리",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721869176923.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5629&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2890,6 +3021,7 @@
      "id": "skt-5972",
      "name": "여수 유월드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202601/1769408464169.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5972&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2909,6 +3041,7 @@
      "id": "skt-5428",
      "name": "YBM 전화화상",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202406/1719468822286.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5428&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2928,6 +3061,7 @@
      "id": "skt-5082",
      "name": "어바웃펫",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202603/1774241483268.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5082&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2947,6 +3081,7 @@
      "id": "skt-4611",
      "name": "투어비스",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202306/1685582655962.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=4611&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2966,6 +3101,7 @@
      "id": "skt-5264",
      "name": "광동상회",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1724833765582.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5264&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -2985,6 +3121,7 @@
      "id": "skt-5367",
      "name": "로렌츠",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202404/1712542572910.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5367&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3004,6 +3141,7 @@
      "id": "skt-5192",
      "name": "대구아쿠아리움",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202411/1730387341013.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5192&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3023,6 +3161,7 @@
      "id": "skt-5155",
      "name": "부산엑스더스카이",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772158692848.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5155&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3042,6 +3181,7 @@
      "id": "skt-5307",
      "name": "여행가자고",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1724833789173.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5307&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3061,6 +3201,7 @@
      "id": "skt-5621",
      "name": "슈퍼키친",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202409/1727401234895.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5621&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3086,6 +3227,7 @@
      "id": "skt-5957",
      "name": "르 스페이스",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202512/1765522317603.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5957&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3105,6 +3247,7 @@
      "id": "skt-5796",
      "name": "셀퓨전씨",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202503/1742885671262.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5796&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3124,6 +3267,7 @@
      "id": "skt-5355",
      "name": "반려생활",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202304/1682317076110.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5355&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3143,6 +3287,7 @@
      "id": "skt-5552",
      "name": "후디스몰",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202402/1709171259262.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5552&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3162,6 +3307,7 @@
      "id": "skt-5448",
      "name": "디자인밀",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1782205411911.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5448&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3181,6 +3327,7 @@
      "id": "skt-5426",
      "name": "사람인 멘토링매치",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1706665281583.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5426&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3200,6 +3347,7 @@
      "id": "skt-5582",
      "name": "VOG Hair",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202603/1774415672887.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5582&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3219,6 +3367,7 @@
      "id": "skt-5802",
      "name": "로봇랜드",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202507/1753922392376.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5802&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3238,6 +3387,7 @@
      "id": "skt-5340",
      "name": "에필로우",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202304/1680845897519.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5340&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3257,6 +3407,7 @@
      "id": "skt-5756",
      "name": "파라다이스시티 원더박스",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202504/1743745858307.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5756&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3276,6 +3427,7 @@
      "id": "skt-5938",
      "name": "더라운지",
      "category": "여행",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772080061582.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5938&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3295,6 +3447,7 @@
      "id": "skt-5537",
      "name": "인터뷰박스",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202401/1706237416294.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5537&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3314,6 +3467,7 @@
      "id": "skt-5427",
      "name": "SK매직",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202308/1691740660192.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5427&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3333,6 +3487,7 @@
      "id": "skt-5277",
      "name": "스피쿠스",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202212/1670307731228.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5277&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3352,6 +3507,7 @@
      "id": "skt-970",
      "name": "스코피",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635212924028.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=970&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3377,6 +3533,7 @@
      "id": "skt-5601",
      "name": "위미트",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202405/1716527874132.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5601&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3396,6 +3553,7 @@
      "id": "skt-763",
      "name": "Touch1카드(하나)",
      "category": "금융/통신",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202107/1626349847676.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=763&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3415,6 +3573,7 @@
      "id": "skt-152",
      "name": "허그맘허그인",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202209/1664429426273.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=152&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3440,6 +3599,7 @@
      "id": "skt-5602",
      "name": "컨티뉴",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202405/1716527958207.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5602&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3459,6 +3619,7 @@
      "id": "skt-5968",
      "name": "도원스타일",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772080192399.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5968&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3478,6 +3639,7 @@
      "id": "skt-5611",
      "name": "런드리고",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202601/1769408680886.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5611&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3497,6 +3659,7 @@
      "id": "skt-5085",
      "name": "리바이북",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635237508484.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5085&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3522,6 +3685,7 @@
      "id": "skt-5779",
      "name": "히바린",
      "category": "외식",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202605/1778803959777.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5779&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3546,6 +3710,7 @@
      "id": "skt-5290",
      "name": "월스트리트 잉글리시",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202301/1674113221049.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5290&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3565,6 +3730,7 @@
      "id": "skt-997",
      "name": "SK국제전화 00700",
      "category": "금융/통신",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202211/1667955561258.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=997&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3584,6 +3750,7 @@
      "id": "skt-5357",
      "name": "멍타냥택시",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202304/1682317293486.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5357&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3603,6 +3770,7 @@
      "id": "skt-5717",
      "name": "원더파크/원더빌리지",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202412/1733103699455.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5717&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3622,6 +3790,7 @@
      "id": "skt-6012",
      "name": "해커스",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1782346855223.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6012&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3641,6 +3810,7 @@
      "id": "skt-5358",
      "name": "국개대표",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202304/1682317441346.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5358&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3660,6 +3830,7 @@
      "id": "skt-5973",
      "name": "스몹",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772080299981.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5973&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3679,6 +3850,7 @@
      "id": "skt-5667",
      "name": "오토카지",
      "category": "교통",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202409/1725845352240.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5667&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3698,6 +3870,7 @@
      "id": "skt-2518",
      "name": "웅진플레이도시",
      "category": "테마파크",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202601/1769408605038.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=2518&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3717,6 +3890,7 @@
      "id": "skt-5364",
      "name": "21그램",
      "category": "반려동물",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202305/1683005645939.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5364&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3736,6 +3910,7 @@
      "id": "skt-772",
      "name": "아이피아",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635224943302.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=772&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3761,6 +3936,7 @@
      "id": "skt-5918",
      "name": "어떠케어",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202510/1760489496777.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5918&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3780,6 +3956,7 @@
      "id": "skt-5664",
      "name": "T 다이렉트 샵",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1725010108930.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5664&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3799,6 +3976,7 @@
      "id": "skt-5979",
      "name": "키디키디 몰",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202602/1772080426480.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5979&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3818,6 +3996,7 @@
      "id": "skt-6013",
      "name": "플래시백 계림",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1782347001883.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6013&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3837,6 +4016,7 @@
      "id": "skt-6002",
      "name": "후지필름몰",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1781076478037.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6002&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3856,6 +4036,7 @@
      "id": "skt-6011",
      "name": "오붓",
      "category": "생활/건강",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202606/1782346663259.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6011&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3875,6 +4056,7 @@
      "id": "skt-5633",
      "name": "자란다",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721191986545.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5633&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3894,6 +4076,7 @@
      "id": "skt-5589",
      "name": "엘리하이/엠베스트",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202405/1716249880229.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5589&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3913,6 +4096,7 @@
      "id": "skt-6064",
      "name": "잠바",
      "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202611/1794547722072.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6064&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3932,6 +4116,7 @@
      "id": "skt-5758",
      "name": "노트미",
      "category": "교육",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202501/1738287563070.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5758&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3951,6 +4136,7 @@
      "id": "skt-5504",
      "name": "아이러브탠",
      "category": "패션/뷰티",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202312/1702605155207.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5504&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3970,6 +4156,7 @@
      "id": "skt-5628",
      "name": "코드모스",
      "category": "키즈(ZEM)",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202407/1721190594511.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5628&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -3989,6 +4176,7 @@
      "id": "skt-6054",
      "name": "북앤라이프",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202610/1792456825203.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6054&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -4008,6 +4196,7 @@
      "id": "skt-vip-6054",
      "name": "북앤라이프",
      "category": "쇼핑",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202610/1792456825203.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6054&memberType=DISCOUNT_MEMBER",
      "kind": "vip",
      "benefits": [
@@ -4025,6 +4214,7 @@
      "id": "skt-6053",
      "name": "SK나이츠",
      "category": "영화/공연/전시",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202610/1792054109575.png",
      "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=6053&memberType=DISCOUNT_MEMBER",
      "kind": "basic",
      "benefits": [
@@ -4066,6 +4256,7 @@
      "id": "kt-vip-choice",
      "name": "VVIP 초이스",
      "category": "VIP 초이스",
+     "logo": "",
      "url": "https://membership.kt.com/vip/choice/VvipChoiceInfo.do",
      "kind": "vip",
      "benefits": [
@@ -4083,6 +4274,7 @@
      "id": "kt-insurance",
      "name": "단말보험 할인",
      "category": "통신",
+     "logo": "",
      "url": "https://membership.kt.com/vip/choice/VvipChoiceInfo.do",
      "kind": "basic",
      "benefits": [
@@ -4118,6 +4310,7 @@
      "id": "lgu-vip-711169",
      "name": "스타벅스",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260417-070356-078-G0hoxNCV.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F2495",
      "kind": "vip",
      "benefits": [
@@ -4136,6 +4329,7 @@
      "id": "lgu-vip-391",
      "name": "네이버 멤버십",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261130-115942-823-JwKbYVnW.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F5",
      "kind": "vip",
      "benefits": [
@@ -4154,6 +4348,7 @@
      "id": "lgu-vip-446",
      "name": "CGV",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20150216104043195.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F1",
      "kind": "vip",
      "benefits": [
@@ -4172,6 +4367,7 @@
      "id": "lgu-vip-711211",
      "name": "볼트업",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-050217-090-hDZyyldo.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F5196",
      "kind": "vip",
      "benefits": [
@@ -4190,6 +4386,7 @@
      "id": "lgu-vip-711069",
      "name": "유독",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240628-105300-029-wltbA22S.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F25",
      "kind": "vip",
      "benefits": [
@@ -4208,6 +4405,7 @@
      "id": "lgu-vip-711114",
      "name": "배스킨라빈스",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240220-021017-797-92ex7TfB.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F26",
      "kind": "vip",
      "benefits": [
@@ -4226,6 +4424,7 @@
      "id": "lgu-vip-711141",
      "name": "교보문고 sam",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260715-111027-926-VB2XqLJ0.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F2346",
      "kind": "vip",
      "benefits": [
@@ -4244,6 +4443,7 @@
      "id": "lgu-vip-393",
      "name": "롯데월드 아쿠아리움",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032341-885-z2TZWwl4.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F5047",
      "kind": "vip",
      "benefits": [
@@ -4262,6 +4462,7 @@
      "id": "lgu-vip-402",
      "name": "롯데월드 어드벤처",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20190219a101023716.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F10",
      "kind": "vip",
      "benefits": [
@@ -4280,6 +4481,7 @@
      "id": "lgu-vip-394",
      "name": "서울스카이",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032404-633-IapvaTQ8.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F4",
      "kind": "vip",
      "benefits": [
@@ -4298,6 +4500,7 @@
      "id": "lgu-vip-711053",
      "name": "롯데월드 어드벤처 부산",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20221229-015020-196-k3NXSuqt.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F5049",
      "kind": "vip",
      "benefits": [
@@ -4316,6 +4519,7 @@
      "id": "lgu-vip-711074",
      "name": "캐리비안베이",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230419-023841-703-GGHe6jbD.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F18",
      "kind": "vip",
      "benefits": [
@@ -4334,6 +4538,7 @@
      "id": "lgu-vip-711070",
      "name": "에버랜드",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230227-044713-102-AJeB4MQg.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F24",
      "kind": "vip",
      "benefits": [
@@ -4352,6 +4557,7 @@
      "id": "lgu-vip-375",
      "name": "할리스",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20220214a141607520.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F13",
      "kind": "vip",
      "benefits": [
@@ -4370,6 +4576,7 @@
      "id": "lgu-vip-711039",
      "name": "요기요",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20220805-024740-842-N0U2PCoA.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F6",
      "kind": "vip",
      "benefits": [
@@ -4388,6 +4595,7 @@
      "id": "lgu-vip-711083",
      "name": "롯데렌터카 G car",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113305-443-exgz0O7i.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F22",
      "kind": "vip",
      "benefits": [
@@ -4406,6 +4614,7 @@
      "id": "lgu-vip-711121",
      "name": "카모아",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240327-034556-019-0ayQVNP4.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F104",
      "kind": "vip",
      "benefits": [
@@ -4424,6 +4633,7 @@
      "id": "lgu-vip-440",
      "name": "LG생활건강샵 U+패밀리샵",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170404145744731.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F8",
      "kind": "vip",
      "benefits": [
@@ -4442,6 +4652,7 @@
      "id": "lgu-vip-711008",
      "name": "일리커피(캡슐 배송비 무료)",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20220518-025928-228-XKDDNBbX.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F5158",
      "kind": "vip",
      "benefits": [
@@ -4460,6 +4671,7 @@
      "id": "lgu-vip-711052",
      "name": "리디셀렉트",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032558-756-CNHgiXmp.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F20",
      "kind": "vip",
      "benefits": [
@@ -4478,6 +4690,7 @@
      "id": "lgu-vip-405",
      "name": "데이터 1GB 선물하기",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20180330a085532013.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F2000",
      "kind": "vip",
      "benefits": [
@@ -4496,6 +4709,7 @@
      "id": "lgu-vip-711116",
      "name": "쉐이크쉑",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240221-034647-241-EluvpJYD.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F2",
      "kind": "vip",
      "benefits": [
@@ -4514,6 +4728,7 @@
      "id": "lgu-vip-380",
      "name": "딸기콩",
      "category": "VIP콕",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211012a153359897.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fvipkok%2F12",
      "kind": "vip",
      "benefits": [
@@ -4532,6 +4747,7 @@
      "id": "lgu-6",
      "name": "CGV",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211231a180846455.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F1",
      "kind": "basic",
      "benefits": [
@@ -4551,6 +4767,7 @@
      "id": "lgu-196",
      "name": "GS THE FRESH",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260417-065524-237-EjUV347W.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F9",
      "kind": "basic",
      "benefits": [
@@ -4575,6 +4792,7 @@
      "id": "lgu-265",
      "name": "GS25",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20200110a175546955.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F30",
      "kind": "basic",
      "benefits": [
@@ -4599,6 +4817,7 @@
      "id": "lgu-266",
      "name": "파리바게뜨",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20171208a124252090.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F31",
      "kind": "basic",
      "benefits": [
@@ -4623,6 +4842,7 @@
      "id": "lgu-243",
      "name": "파리크라상",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211222a145057371.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F44",
      "kind": "basic",
      "benefits": [
@@ -4647,6 +4867,7 @@
      "id": "lgu-267",
      "name": "뚜레쥬르",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250120-085921-476-07h37ZHf.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F45",
      "kind": "basic",
      "benefits": [
@@ -4676,6 +4897,7 @@
      "id": "lgu-711115",
      "name": "배스킨라빈스",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240220-023021-271-UPIBcSMf.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F26",
      "kind": "basic",
      "benefits": [
@@ -4695,6 +4917,7 @@
      "id": "lgu-711201",
      "name": "이마트24",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260423-034110-929-fUqInOpf.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5107",
      "kind": "basic",
      "benefits": [
@@ -4719,6 +4942,7 @@
      "id": "lgu-711200",
      "name": "매드포갈릭",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260417-065700-082-R4lYRxLS.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5105",
      "kind": "basic",
      "benefits": [
@@ -4743,6 +4967,7 @@
      "id": "lgu-711092",
      "name": "롯데렌터카",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230905-033335-133-KRUCyTon.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5043",
      "kind": "basic",
      "benefits": [
@@ -4762,6 +4987,7 @@
      "id": "lgu-188",
      "name": "원스토어",
      "category": "APP/기기",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20180620a120123595.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F41",
      "kind": "basic",
      "benefits": [
@@ -4781,6 +5007,7 @@
      "id": "lgu-711102",
      "name": "뮤직벨링",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20241209-035422-916-fuq6yTzM.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F142",
      "kind": "basic",
      "benefits": [
@@ -4800,6 +5027,7 @@
      "id": "lgu-711140",
      "name": "V컬러링 멤버십 프로모션",
      "category": "APP/기기",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031806-137-h3PsMf4m.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2289",
      "kind": "basic",
      "benefits": [
@@ -4819,6 +5047,7 @@
      "id": "lgu-711139",
      "name": "컬리너리스퀘어",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250331-031942-904-a6FL7ofg.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2288",
      "kind": "basic",
      "benefits": [
@@ -4838,6 +5067,7 @@
      "id": "lgu-711137",
      "name": "굽네치킨",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250123-023000-411-8CFuZgs6.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2180",
      "kind": "basic",
      "benefits": [
@@ -4857,6 +5087,7 @@
      "id": "lgu-711133",
      "name": "SK렌터카",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240902-030811-189-yB56Vpsf.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F730",
      "kind": "basic",
      "benefits": [
@@ -4876,6 +5107,7 @@
      "id": "lgu-711126",
      "name": "반올림피자",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113630-759-qP1Sjbdz.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F611",
      "kind": "basic",
      "benefits": [
@@ -4895,6 +5127,7 @@
      "id": "lgu-711125",
      "name": "라그릴리아",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240605-031531-492-kcHtZFso.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F453",
      "kind": "basic",
      "benefits": [
@@ -4919,6 +5152,7 @@
      "id": "lgu-711124",
      "name": "유가네닭갈비",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240521-110201-766-nWgsBewR.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F426",
      "kind": "basic",
      "benefits": [
@@ -4943,6 +5177,7 @@
      "id": "lgu-711120",
      "name": "제일제면소",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240401-093901-428-837PUysG.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F370",
      "kind": "basic",
      "benefits": [
@@ -4967,6 +5202,7 @@
      "id": "lgu-711119",
      "name": "더플레이스",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240322-043000-971-0z5rljFJ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F369",
      "kind": "basic",
      "benefits": [
@@ -4991,6 +5227,7 @@
      "id": "lgu-711118",
      "name": "VIPS",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261025-020510-149-i9DhQT7s.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F368",
      "kind": "basic",
      "benefits": [
@@ -5015,6 +5252,7 @@
      "id": "lgu-711096",
      "name": "IPTV",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230920-023426-994-iVFPfdZ0.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F131",
      "kind": "basic",
      "benefits": [
@@ -5034,6 +5272,7 @@
      "id": "lgu-711107",
      "name": "뮤지엄 원",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240122-013545-767-q8cKa0ng.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F91",
      "kind": "basic",
      "benefits": [
@@ -5053,6 +5292,7 @@
      "id": "lgu-711178",
      "name": "씨네Q(리저브관)",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260610-032612-035-CE1MCVmH.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5055",
      "kind": "basic",
      "benefits": [
@@ -5072,6 +5312,7 @@
      "id": "lgu-711210",
      "name": "씨네Q(일반관/리클라이너관)",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260610-032540-666-LFvv6g3j.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2354",
      "kind": "basic",
      "benefits": [
@@ -5091,6 +5332,7 @@
      "id": "lgu-71",
      "name": "클룩",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20220302a094332808.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F74",
      "kind": "basic",
      "benefits": [
@@ -5110,6 +5352,7 @@
      "id": "lgu-711168",
      "name": "스피드메이트",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250830-115647-038-AoreUfsE.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2494",
      "kind": "basic",
      "benefits": [
@@ -5129,6 +5372,7 @@
      "id": "lgu-711019",
      "name": "DBR동아비즈니스리뷰",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20220517a103856886.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F144",
      "kind": "basic",
      "benefits": [
@@ -5153,6 +5397,7 @@
      "id": "lgu-711020",
      "name": "HBR하버드비즈니스리뷰",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20220517a105137701.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F119",
      "kind": "basic",
      "benefits": [
@@ -5177,6 +5422,7 @@
      "id": "lgu-711111",
      "name": "키디키디",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240123-044320-629-VrBfoygt.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F138",
      "kind": "basic",
      "benefits": [
@@ -5196,6 +5442,7 @@
      "id": "lgu-711108",
      "name": "YBM NET",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240123-031332-700-bN7UYW1A.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F136",
      "kind": "basic",
      "benefits": [
@@ -5215,6 +5462,7 @@
      "id": "lgu-711106",
      "name": "광동상회",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20241210-021353-997-VRbOpie1.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F134",
      "kind": "basic",
      "benefits": [
@@ -5234,6 +5482,7 @@
      "id": "lgu-711095",
      "name": "신라면세점(오프라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230919-050011-912-qesBMPht.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5044",
      "kind": "basic",
      "benefits": [
@@ -5253,6 +5502,7 @@
      "id": "lgu-711088",
      "name": "트립닷컴",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230718-052644-264-KMYQOVYi.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F110",
      "kind": "basic",
      "benefits": [
@@ -5272,6 +5522,7 @@
      "id": "lgu-711085",
      "name": "클럽디 오아시스",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230626-032301-751-aVvJVfuQ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F133",
      "kind": "basic",
      "benefits": [
@@ -5291,6 +5542,7 @@
      "id": "lgu-711075",
      "name": "현대면세점",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20241016-011634-803-WZJwxsLw.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F82",
      "kind": "basic",
      "benefits": [
@@ -5310,6 +5562,7 @@
      "id": "lgu-711036",
      "name": "동아제약 디몰",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20220729-012935-101-2ZWiGfpU.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F120",
      "kind": "basic",
      "benefits": [
@@ -5329,6 +5582,7 @@
      "id": "lgu-711021",
      "name": "투루카",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113245-241-tqXsx3WQ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F129",
      "kind": "basic",
      "benefits": [
@@ -5348,6 +5602,7 @@
      "id": "lgu-125",
      "name": "월스트리트 잉글리쉬",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20221209-034704-556-MJG7HH3j.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F61",
      "kind": "basic",
      "benefits": [
@@ -5367,6 +5622,7 @@
      "id": "lgu-711080",
      "name": "미니창고 다락",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20230526-034102-011-7ToTQv4f.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F125",
      "kind": "basic",
      "benefits": [
@@ -5391,6 +5647,7 @@
      "id": "lgu-711110",
      "name": "카모아",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240123-033740-660-3sQNH6By.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F104",
      "kind": "basic",
      "benefits": [
@@ -5415,6 +5672,7 @@
      "id": "lgu-64",
      "name": "씨라이프 코엑스 아쿠아리움",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250817-062802-330-AJ57Ji7R.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F89",
      "kind": "basic",
      "benefits": [
@@ -5434,6 +5692,7 @@
      "id": "lgu-200",
      "name": "씨라이프 부산 아쿠아리움",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250817-062727-614-WDlH9hy0.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5045",
      "kind": "basic",
      "benefits": [
@@ -5453,6 +5712,7 @@
      "id": "lgu-216",
      "name": "아쿠아플라넷",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251210-022600-207-k34xbXhb.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F51",
      "kind": "basic",
      "benefits": [
@@ -5472,6 +5732,7 @@
      "id": "lgu-80",
      "name": "세빛섬",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20200428a101731431.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F79",
      "kind": "basic",
      "benefits": [
@@ -5491,6 +5752,7 @@
      "id": "lgu-275",
      "name": "캐리비안베이",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170512143214506.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F18",
      "kind": "basic",
      "benefits": [
@@ -5510,6 +5772,7 @@
      "id": "lgu-277",
      "name": "서울랜드",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113224-626-BECoA4IA.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F135",
      "kind": "basic",
      "benefits": [
@@ -5534,6 +5797,7 @@
      "id": "lgu-96",
      "name": "롯데월드 아쿠아리움",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032312-069-XbUYVoT1.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5047",
      "kind": "basic",
      "benefits": [
@@ -5553,6 +5817,7 @@
      "id": "lgu-278",
      "name": "롯데월드 아이스링크",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211220a163120465.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5046",
      "kind": "basic",
      "benefits": [
@@ -5572,6 +5837,7 @@
      "id": "lgu-447",
      "name": "롯데월드 어드벤처 부산",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20220404a095049355.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5049",
      "kind": "basic",
      "benefits": [
@@ -5591,6 +5857,7 @@
      "id": "lgu-279",
      "name": "LG트윈스 경기 티켓 할인",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211220a163155223.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F128",
      "kind": "basic",
      "benefits": [
@@ -5615,6 +5882,7 @@
      "id": "lgu-78",
      "name": "대관령 하늘목장",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211222a094116566.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F64",
      "kind": "basic",
      "benefits": [
@@ -5634,6 +5902,7 @@
      "id": "lgu-79",
      "name": "제주민속촌",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20200428a102624405.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F87",
      "kind": "basic",
      "benefits": [
@@ -5653,6 +5922,7 @@
      "id": "lgu-77",
      "name": "이월드",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20200515a093318903.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F88",
      "kind": "basic",
      "benefits": [
@@ -5672,6 +5942,7 @@
      "id": "lgu-97",
      "name": "서울스카이",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032735-803-l8nw3G6R.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F4",
      "kind": "basic",
      "benefits": [
@@ -5691,6 +5962,7 @@
      "id": "lgu-173",
      "name": "대구아쿠아리움",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20191022a095754680.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F59",
      "kind": "basic",
      "benefits": [
@@ -5710,6 +5982,7 @@
      "id": "lgu-170",
      "name": "뽀로로아쿠아빌리지",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20190401a095854429.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F60",
      "kind": "basic",
      "benefits": [
@@ -5729,6 +6002,7 @@
      "id": "lgu-114",
      "name": "곤지암리조트",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260707-033006-102-jUjvsEOn.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F92",
      "kind": "basic",
      "benefits": [
@@ -5753,6 +6027,7 @@
      "id": "lgu-22",
      "name": "한강유람선 이크루즈",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210914a154106916.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F112",
      "kind": "basic",
      "benefits": [
@@ -5772,6 +6047,7 @@
      "id": "lgu-92",
      "name": "신라아이파크면세점(오프라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20200113a104514469.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5051",
      "kind": "basic",
      "benefits": [
@@ -5791,6 +6067,7 @@
      "id": "lgu-199",
      "name": "신라아이파크면세점(온라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170817161109976.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5050",
      "kind": "basic",
      "benefits": [
@@ -5810,6 +6087,7 @@
      "id": "lgu-287",
      "name": "LG생활건강샵 U+패밀리샵",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170404145744731.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F8",
      "kind": "basic",
      "benefits": [
@@ -5829,6 +6107,7 @@
      "id": "lgu-192",
      "name": "롯데면세점(오프라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20181207a144005641.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F40",
      "kind": "basic",
      "benefits": [
@@ -5848,6 +6127,7 @@
      "id": "lgu-182",
      "name": "롯데면세점(온라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20181207a144122609.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5052",
      "kind": "basic",
      "benefits": [
@@ -5867,6 +6147,7 @@
      "id": "lgu-106",
      "name": "신라인터넷면세점",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20190809a162753259.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F70",
      "kind": "basic",
      "benefits": [
@@ -5886,6 +6167,7 @@
      "id": "lgu-193",
      "name": "신세계면세점(오프라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20180327a192930760.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F38",
      "kind": "basic",
      "benefits": [
@@ -5905,6 +6187,7 @@
      "id": "lgu-186",
      "name": "신세계면세점(온라인)",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20180719a110011589.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5053",
      "kind": "basic",
      "benefits": [
@@ -5924,6 +6207,7 @@
      "id": "lgu-25",
      "name": "전자랜드",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210805a134657577.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F95",
      "kind": "basic",
      "benefits": [
@@ -5943,6 +6227,7 @@
      "id": "lgu-26",
      "name": "필리",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210802a130346976.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F96",
      "kind": "basic",
      "benefits": [
@@ -5962,6 +6247,7 @@
      "id": "lgu-41",
      "name": "어바웃펫",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210520a143029344.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F106",
      "kind": "basic",
      "benefits": [
@@ -5981,6 +6267,7 @@
      "id": "lgu-44",
      "name": "베베쿡",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210414a094902595.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F94",
      "kind": "basic",
      "benefits": [
@@ -6000,6 +6287,7 @@
      "id": "lgu-55",
      "name": "오가나셀 피부과의원 청담점",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211220a180016542.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F83",
      "kind": "basic",
      "benefits": [
@@ -6024,6 +6312,7 @@
      "id": "lgu-235",
      "name": "가연결혼정보",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240123-030753-222-92uZzdAS.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F48",
      "kind": "basic",
      "benefits": [
@@ -6043,6 +6332,7 @@
      "id": "lgu-301",
      "name": "씨네폭스",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170405132853014.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F33",
      "kind": "basic",
      "benefits": [
@@ -6062,6 +6352,7 @@
      "id": "lgu-194",
      "name": "포토블루",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20180327a145037313.JPG",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F132",
      "kind": "basic",
      "benefits": [
@@ -6081,6 +6372,7 @@
      "id": "lgu-76",
      "name": "데이원클리닉",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211221a173125609.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F73",
      "kind": "basic",
      "benefits": [
@@ -6100,6 +6392,7 @@
      "id": "lgu-103",
      "name": "포쉬네일",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211221a173522296.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5054",
      "kind": "basic",
      "benefits": [
@@ -6119,6 +6412,7 @@
      "id": "lgu-100",
      "name": "통인익스프레스",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20191213a101034677.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F85",
      "kind": "basic",
      "benefits": [
@@ -6138,6 +6432,7 @@
      "id": "lgu-112",
      "name": "허그맘허그인",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20190712a104222710.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F62",
      "kind": "basic",
      "benefits": [
@@ -6157,6 +6452,7 @@
      "id": "lgu-43",
      "name": "유앤아이의원",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210430a095233177.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F102",
      "kind": "basic",
      "benefits": [
@@ -6176,6 +6472,7 @@
      "id": "lgu-16",
      "name": "청연",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260610-070425-715-1kRKVH7t.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F107",
      "kind": "basic",
      "benefits": [
@@ -6195,6 +6492,7 @@
      "id": "lgu-10",
      "name": "자란다",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240125-032636-407-8mELR4ig.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F115",
      "kind": "basic",
      "benefits": [
@@ -6214,6 +6512,7 @@
      "id": "lgu-281",
      "name": "도미노피자",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251110-031946-901-i0u4QGQN.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F32",
      "kind": "basic",
      "benefits": [
@@ -6238,6 +6537,7 @@
      "id": "lgu-280",
      "name": "미스터피자",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20181112a110949704.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F122",
      "kind": "basic",
      "benefits": [
@@ -6262,6 +6562,7 @@
      "id": "lgu-283",
      "name": "파파존스",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240730-075855-622-pGR9RRL1.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F143",
      "kind": "basic",
      "benefits": [
@@ -6286,6 +6587,7 @@
      "id": "lgu-282",
      "name": "피자헛",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260601-051322-880-zqTr4f48.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F49",
      "kind": "basic",
      "benefits": [
@@ -6305,6 +6607,7 @@
      "id": "lgu-101",
      "name": "브레댄코",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20191114a142519888.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F68",
      "kind": "basic",
      "benefits": [
@@ -6324,6 +6627,7 @@
      "id": "lgu-17",
      "name": "초심스터디카페",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20211022a142135143.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F113",
      "kind": "basic",
      "benefits": [
@@ -6343,6 +6647,7 @@
      "id": "lgu-40",
      "name": "온더보더",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210520a142648555.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F105",
      "kind": "basic",
      "benefits": [
@@ -6362,6 +6667,7 @@
      "id": "lgu-46",
      "name": "푸드엠파이어",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210127a102207145.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F97",
      "kind": "basic",
      "benefits": [
@@ -6381,6 +6687,7 @@
      "id": "lgu-47",
      "name": "싱카이",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20210127a101002555.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F108",
      "kind": "basic",
      "benefits": [
@@ -6400,6 +6707,7 @@
      "id": "lgu-49",
      "name": "키사라",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20220426-030443-506-271Heoqy.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F101",
      "kind": "basic",
      "benefits": [
@@ -6419,6 +6727,7 @@
      "id": "lgu-292",
      "name": "오토오아시스",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/images/mobcop/images/20170405105402112.jpg",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F56",
      "kind": "basic",
      "benefits": [
@@ -6438,6 +6747,7 @@
      "id": "lgu-711196",
      "name": "트래블버킷(국내선)",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260331-043559-109-a5EuGCQC.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5082",
      "kind": "basic",
      "benefits": [
@@ -6462,6 +6772,7 @@
      "id": "lgu-711197",
      "name": "트래블버킷(국제선)",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260331-045659-181-w7btTLgs.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5083",
      "kind": "basic",
      "benefits": [
@@ -6486,6 +6797,7 @@
      "id": "lgu-711198",
      "name": "와이페이모어(국내선)",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260331-062448-653-aFuG5UXj.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5084",
      "kind": "basic",
      "benefits": [
@@ -6510,6 +6822,7 @@
      "id": "lgu-711199",
      "name": "와이페이모어(국제선)",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260331-062649-875-gNBp2MKk.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5085",
      "kind": "basic",
      "benefits": [
@@ -6534,6 +6847,7 @@
      "id": "lgu-711164",
      "name": "그래비티 조선 서울 판교",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250830-113651-917-tPN6xAWs.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2492",
      "kind": "basic",
      "benefits": [
@@ -6553,6 +6867,7 @@
      "id": "lgu-711117",
      "name": "펫생각",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20240320-013009-217-LNBl0XYd.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F183",
      "kind": "basic",
      "benefits": [
@@ -6572,6 +6887,7 @@
      "id": "lgu-711143",
      "name": "뽀로로파크",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031841-182-pJbf2jA2.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2356",
      "kind": "basic",
      "benefits": [
@@ -6591,6 +6907,7 @@
      "id": "lgu-711144",
      "name": "아쿠아필드",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031857-046-ZL2kyR5a.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2358",
      "kind": "basic",
      "benefits": [
@@ -6610,6 +6927,7 @@
      "id": "lgu-711145",
      "name": "스파랜드",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031917-543-ULJGelBX.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2359",
      "kind": "basic",
      "benefits": [
@@ -6629,6 +6947,7 @@
      "id": "lgu-711146",
      "name": "원더빌리지",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031934-128-ZXgFeJIv.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2360",
      "kind": "basic",
      "benefits": [
@@ -6648,6 +6967,7 @@
      "id": "lgu-711147",
      "name": "원더파크",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-031947-063-qn6GduSx.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5042",
      "kind": "basic",
      "benefits": [
@@ -6667,6 +6987,7 @@
      "id": "lgu-711150",
      "name": "트리니티항공",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260910-033537-238-YVepAn8D.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2345",
      "kind": "basic",
      "benefits": [
@@ -6686,6 +7007,7 @@
      "id": "lgu-711152",
      "name": "스카이라인 루지",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250724-045617-832-hdlIAoJp.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2413",
      "kind": "basic",
      "benefits": [
@@ -6705,6 +7027,7 @@
      "id": "lgu-711154",
      "name": "페인터즈",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250724-045718-539-TOsme0Wa.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2415",
      "kind": "basic",
      "benefits": [
@@ -6724,6 +7047,7 @@
      "id": "lgu-711155",
      "name": "VYVY",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260105-032004-857-0UGWEuPQ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2416",
      "kind": "basic",
      "benefits": [
@@ -6743,6 +7067,7 @@
      "id": "lgu-711156",
      "name": "롯데백화점몰",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113420-079-6SogI3yj.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2437",
      "kind": "basic",
      "benefits": [
@@ -6762,6 +7087,7 @@
      "id": "lgu-711158",
      "name": "그리팅",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250731-054117-589-zRUoLBbf.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2441",
      "kind": "basic",
      "benefits": [
@@ -6781,6 +7107,7 @@
      "id": "lgu-711160",
      "name": "오뚜기몰",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250731-054624-139-IPhpT9oJ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2446",
      "kind": "basic",
      "benefits": [
@@ -6800,6 +7127,7 @@
      "id": "lgu-711162",
      "name": "QED",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250731-055103-352-wqMiBKqP.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2448",
      "kind": "basic",
      "benefits": [
@@ -6819,6 +7147,7 @@
      "id": "lgu-711165",
      "name": "비플레인",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250830-114049-861-NaiB9IGO.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2490",
      "kind": "basic",
      "benefits": [
@@ -6838,6 +7167,7 @@
      "id": "lgu-711166",
      "name": "풀무원",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250830-114245-641-KV1jZjjV.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2491",
      "kind": "basic",
      "benefits": [
@@ -6857,6 +7187,7 @@
      "id": "lgu-711167",
      "name": "닥터피엘",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250830-114906-874-yzTduHrS.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2493",
      "kind": "basic",
      "benefits": [
@@ -6876,6 +7207,7 @@
      "id": "lgu-711171",
      "name": "바잇미",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20250926-023213-593-SdokOkTv.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2561",
      "kind": "basic",
      "benefits": [
@@ -6895,6 +7227,7 @@
      "id": "lgu-711172",
      "name": "삼산회관",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251020-054856-471-B3JA0GYi.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2563",
      "kind": "basic",
      "benefits": [
@@ -6914,6 +7247,7 @@
      "id": "lgu-711173",
      "name": "미몽",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251020-060827-949-qesjeXUH.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2564",
      "kind": "basic",
      "benefits": [
@@ -6933,6 +7267,7 @@
      "id": "lgu-711174",
      "name": "착한의사",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251020-061200-932-yNE3o5gZ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2565",
      "kind": "basic",
      "benefits": [
@@ -6952,6 +7287,7 @@
      "id": "lgu-711175",
      "name": "오피스디포",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260312-062315-684-085mYIbZ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2567",
      "kind": "basic",
      "benefits": [
@@ -6971,6 +7307,7 @@
      "id": "lgu-711177",
      "name": "비타브릿지",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251103-120938-060-3JktUqxh.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2566",
      "kind": "basic",
      "benefits": [
@@ -6990,6 +7327,7 @@
      "id": "lgu-711179",
      "name": "파고다어학원",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251125-043506-460-JxZDvgCz.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F2587",
      "kind": "basic",
      "benefits": [
@@ -7009,6 +7347,7 @@
      "id": "lgu-711180",
      "name": "파고다인강",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251125-045724-213-iZ4q9olY.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5056",
      "kind": "basic",
      "benefits": [
@@ -7028,6 +7367,7 @@
      "id": "lgu-711181",
      "name": "파고다원",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251125-050040-903-iDox68am.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5057",
      "kind": "basic",
      "benefits": [
@@ -7047,6 +7387,7 @@
      "id": "lgu-711182",
      "name": "파고다토쿨",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251125-050502-332-lYRqNB4j.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5058",
      "kind": "basic",
      "benefits": [
@@ -7066,6 +7407,7 @@
      "id": "lgu-711184",
      "name": "아워홈몰",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20251218-045719-787-3clsIa5i.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5059",
      "kind": "basic",
      "benefits": [
@@ -7085,6 +7427,7 @@
      "id": "lgu-711185",
      "name": "카페 스와로브스키",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-033954-539-476Jw5u2.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5065",
      "kind": "basic",
      "benefits": [
@@ -7104,6 +7447,7 @@
      "id": "lgu-711186",
      "name": "무브제",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-042249-391-a48tziNW.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5064",
      "kind": "basic",
      "benefits": [
@@ -7123,6 +7467,7 @@
      "id": "lgu-711187",
      "name": "엘리하이",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-043031-180-OW1FPM5v.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5061",
      "kind": "basic",
      "benefits": [
@@ -7142,6 +7487,7 @@
      "id": "lgu-711188",
      "name": "엘리하이 키즈",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-044945-780-IgBFcNZp.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5062",
      "kind": "basic",
      "benefits": [
@@ -7161,6 +7507,7 @@
      "id": "lgu-711189",
      "name": "엠베스트",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-045351-788-cx8yn7WD.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5063",
      "kind": "basic",
      "benefits": [
@@ -7180,6 +7527,7 @@
      "id": "lgu-711190",
      "name": "스몹",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260129-051201-929-wu8BhoYP.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5060",
      "kind": "basic",
      "benefits": [
@@ -7199,6 +7547,7 @@
      "id": "lgu-711191",
      "name": "주렁주렁",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260224-050319-667-IKbPC7Vi.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5066",
      "kind": "basic",
      "benefits": [
@@ -7218,6 +7567,7 @@
      "id": "lgu-711192",
      "name": "백미당",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260224-052328-972-2yJdBf5p.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5067",
      "kind": "basic",
      "benefits": [
@@ -7237,6 +7587,7 @@
      "id": "lgu-711193",
      "name": "하프클럽",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260224-052608-541-25ZMf9BD.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5068",
      "kind": "basic",
      "benefits": [
@@ -7256,6 +7607,7 @@
      "id": "lgu-711194",
      "name": "보리보리",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260312-035538-394-9T1cvkJR.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5069",
      "kind": "basic",
      "benefits": [
@@ -7275,6 +7627,7 @@
      "id": "lgu-711195",
      "name": "밀크T",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260224-053650-057-ERtlGe79.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5070",
      "kind": "basic",
      "benefits": [
@@ -7294,6 +7647,7 @@
      "id": "lgu-711206",
      "name": "모던하우스",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260617-113357-037-n6H66dG5.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5154",
      "kind": "basic",
      "benefits": [
@@ -7313,6 +7667,7 @@
      "id": "lgu-711207",
      "name": "유니스터디",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260527-110420-747-hgb90yhB.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5155",
      "kind": "basic",
      "benefits": [
@@ -7332,6 +7687,7 @@
      "id": "lgu-711208",
      "name": "위피",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260527-110715-407-RyVWjIWo.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5156",
      "kind": "basic",
      "benefits": [
@@ -7351,6 +7707,7 @@
      "id": "lgu-711204",
      "name": "포텔리어",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260423-052917-291-5aIQ7oeH.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5114",
      "kind": "basic",
      "benefits": [
@@ -7370,6 +7727,7 @@
      "id": "lgu-711202",
      "name": "웅진플레이도시",
      "category": "엑티비티",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260423-052654-830-RaKcGHSY.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5109",
      "kind": "basic",
      "benefits": [
@@ -7389,6 +7747,7 @@
      "id": "lgu-711209",
      "name": "B1불스원카케어",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260527-111232-761-Tzpvqr5c.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5157",
      "kind": "basic",
      "benefits": [
@@ -7408,6 +7767,7 @@
      "id": "lgu-711212",
      "name": "프린트베이커리",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-060601-271-QdAuocCa.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5197",
      "kind": "basic",
      "benefits": [
@@ -7432,6 +7792,7 @@
      "id": "lgu-711213",
      "name": "수공당",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-061103-518-fELmhrmw.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5198",
      "kind": "basic",
      "benefits": [
@@ -7456,6 +7817,7 @@
      "id": "lgu-711214",
      "name": "반려생활",
      "category": "여행/교통",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-065054-713-tmeDQCBW.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5199",
      "kind": "basic",
      "benefits": [
@@ -7475,6 +7837,7 @@
      "id": "lgu-711215",
      "name": "설성목장(온라인)",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-070517-270-Qi3uu6j5.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5200",
      "kind": "basic",
      "benefits": [
@@ -7494,6 +7857,7 @@
      "id": "lgu-711216",
      "name": "설성목장(오프라인)",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-071606-165-0ZGXjHKR.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5201",
      "kind": "basic",
      "benefits": [
@@ -7513,6 +7877,7 @@
      "id": "lgu-711217",
      "name": "히키니쿠토코메 도산",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-071834-115-k5rhBQJa.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5202",
      "kind": "basic",
      "benefits": [
@@ -7532,6 +7897,7 @@
      "id": "lgu-711218",
      "name": "설성갈비",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-072127-827-Yq2bg1F9.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5203",
      "kind": "basic",
      "benefits": [
@@ -7551,6 +7917,7 @@
      "id": "lgu-711219",
      "name": "설성마켓 스마트팩토리점",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260623-072328-504-CqWdhaAw.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5204",
      "kind": "basic",
      "benefits": [
@@ -7570,6 +7937,7 @@
      "id": "lgu-711220",
      "name": "다비치안경",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260722-030824-998-jyiAH3sw.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5256",
      "kind": "basic",
      "benefits": [
@@ -7589,6 +7957,7 @@
      "id": "lgu-711221",
      "name": "밀킨",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260728-050913-707-whuQKZUu.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5219",
      "kind": "basic",
      "benefits": [
@@ -7608,6 +7977,7 @@
      "id": "lgu-711222",
      "name": "아이콘골프",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260728-051758-153-NoZSyqtU.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5218",
      "kind": "basic",
      "benefits": [
@@ -7627,6 +7997,7 @@
      "id": "lgu-711224",
      "name": "인천공항 고메브릿지 푸드코트",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260824-060033-186-RlVNKUTZ.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5272",
      "kind": "basic",
      "benefits": [
@@ -7646,6 +8017,7 @@
      "id": "lgu-711223",
      "name": "우파루 오딧세이",
      "category": "문화/여가",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260824-055712-723-bmWJLrM4.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5273",
      "kind": "basic",
      "benefits": [
@@ -7665,6 +8037,7 @@
      "id": "lgu-711230",
      "name": "zel",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260929-114318-747-rkydhGeo.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5309",
      "kind": "basic",
      "benefits": [
@@ -7684,6 +8057,7 @@
      "id": "lgu-711231",
      "name": "도그마루",
      "category": "생활/편의",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20260929-120308-836-iWGEz2d3.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5308",
      "kind": "basic",
      "benefits": [
@@ -7703,6 +8077,7 @@
      "id": "lgu-711232",
      "name": "여신티켓",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261028-113508-258-nBTQw4tp.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5338",
      "kind": "basic",
      "benefits": [
@@ -7722,6 +8097,7 @@
      "id": "lgu-711233",
      "name": "롯데마트 제타",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-050856-242-vKLUqC6e.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5383",
      "kind": "basic",
      "benefits": [
@@ -7741,6 +8117,7 @@
      "id": "lgu-711234",
      "name": "트루엔",
      "category": "뷰티/건강",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-054440-586-Vp9CPHBk.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5386",
      "kind": "basic",
      "benefits": [
@@ -7760,6 +8137,7 @@
      "id": "lgu-711235",
      "name": "디커빈",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-055035-793-sD2pwUmI.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5385",
      "kind": "basic",
      "benefits": [
@@ -7779,6 +8157,7 @@
      "id": "lgu-711236",
      "name": "왓더버거",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-055729-448-0NgmSO12.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5384",
      "kind": "basic",
      "benefits": [
@@ -7798,6 +8177,7 @@
      "id": "lgu-711237",
      "name": "동아사이언스",
      "category": "교육",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-055925-456-7ZK6bHCv.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5387",
      "kind": "basic",
      "benefits": [
@@ -7817,6 +8197,7 @@
      "id": "lgu-711238",
      "name": "풀무원 디자인밀",
      "category": "푸드",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-060330-090-j3B9uRTl.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5388",
      "kind": "basic",
      "benefits": [
@@ -7836,6 +8217,7 @@
      "id": "lgu-711239",
      "name": "LF몰",
      "category": "쇼핑",
+     "logo": "https://www.lguplus.com/static/pc-contents/images/uhdc/prdv/mb/jnco/20261126-060549-573-MTX4daWr.png",
      "url": "https://m.lguplus.com/apcm/html-push?url=%2Fmembership%2Fmembership-list%2F5389",
      "kind": "basic",
      "benefits": [

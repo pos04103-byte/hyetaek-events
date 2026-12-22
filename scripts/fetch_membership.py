@@ -67,6 +67,7 @@ def skt():
             common = {
                 "name": b["name"].strip(),
                 "category": next((c["name"] for c in b["categories"] if c["categoryType"] == "M"), "기타"),
+                "logo": b.get("logoImgUrl") or "",
                 "url": f"https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId={b['id']}&memberType=DISCOUNT_MEMBER",
             }
             basic = [x for x in basic if x["grades"] and x["text"]]
@@ -114,6 +115,7 @@ def lgu():
                 "id": f"lgu-{'vip-' if kind == 'vip' else ''}{r['urcMbspJncoNo']}",
                 "name": r["urcMbspJncoNm"].strip(),
                 "category": r["urcMbspCatgNm"],
+                "logo": f"https://www.lguplus.com/static{r['pcImgeUrl']}" if r.get("pcImgeUrl") else "",
                 "url": link if link.startswith("https://") else "https://www.lguplus.com/benefit-membership",
                 "kind": kind,
                 "benefits": lg_benefits(text, ["VVIP", "VIP"] if kind == "vip" else LG_GRADES),
@@ -147,12 +149,12 @@ KT = {
     "partial": True, "checkedAt": "2026-12-22",
     "items": [
         {
-            "id": "kt-vip-choice", "name": "VVIP 초이스", "category": "VIP 초이스", "url": KT_CHOICE, "kind": "vip",
+            "id": "kt-vip-choice", "name": "VVIP 초이스", "category": "VIP 초이스", "logo": "", "url": KT_CHOICE, "kind": "vip",
             "benefits": [{"grades": ["VVIP"], "text": "VVIP 초이스 혜택 중 1개를 골라 월 1회 이용"}],
             "limit": "월 1회, 연 최대 12회(기본 6회 + 2026년 프로모션 6회)", "how": "",
         },
         {
-            "id": "kt-insurance", "name": "단말보험 할인", "category": "통신", "url": KT_CHOICE, "kind": "basic",
+            "id": "kt-insurance", "name": "단말보험 할인", "category": "통신", "logo": "", "url": KT_CHOICE, "kind": "basic",
             "benefits": [{"grades": ["VVIP"], "text": "단말보험 월정액 월 최대 4,500원 할인"}],
             "limit": "VVIP 요금제 가입 + 단말보험 가입 고객", "how": "정해진 절차에 따라 할인한도 이용 신청을 해야 적용",
         },
