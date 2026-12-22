@@ -10,10 +10,11 @@ try {
     Set-Location $repo
     git pull -q --rebase
     python -I scripts/scan_boards.py
-    git add candidates.json sources/boards.json
+    python -I scripts/fetch_membership.py
+    git add candidates.json sources/boards.json membership.json
     git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {
-        git commit -q -m "설문·퀴즈 후보 갱신 (국내 PC)"
+        git commit -q -m "설문·퀴즈 후보·멤버십 혜택 갱신 (국내 PC)"
         git pull -q --rebase
         git push -q
     }

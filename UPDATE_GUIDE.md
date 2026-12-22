@@ -79,3 +79,7 @@
 ## benefits.json은 건드리지 않기
 
 `benefits.json`은 GitHub Actions(`.github/workflows/benefits.yml`)가 매주 행정안전부 공공서비스 API에서 자동으로 만든다. 매일 수집 작업은 이 파일과 `scripts/`, `.github/`를 수정하지 않는다.
+
+## membership.json도 건드리지 않기
+
+`membership.json`(통신사 멤버십 등급별 혜택)은 `scripts/fetch_membership.py`가 통신사 공식 목록에서 자동으로 만든다. 매일 수집 작업은 이 파일을 수정하지 않는다.
