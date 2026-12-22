@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:31:59+09:00",
+  "updatedAt": "2026-12-22T16:39:34+09:00",
   "apps": [
     {
       "id": "toss",
@@ -856,7 +856,7 @@
       "id": "modu-2026-12-polarization",
       "appId": "modu",
       "title": "[재정경제부] 양극화 완화 정책제안 공모",
-      "reward": "문화상품권 2만원 (200명 추첨)",
+      "reward": "문화상품권 2만원(200명 추첨)",
       "kind": "once",
       "start": null,
       "end": null,
@@ -1150,6 +1150,18 @@
       "end": "2026-12-30",
       "howTo": "올리브영 앱 > 이벤트 > 다가오는 2027 미리 만나보는 운세 (앱 전용)",
       "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BIO",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "mohw-2026-12-nodam-plus",
+      "appId": "mohw",
+      "title": "금연구독 플러스(PLUS) 캠페인 미니테스트 경품 이벤트",
+      "reward": "추첨: LG 스탠바이미 2(1명), CGV 2인 패키지(10명), GS25 모바일상품권(30명)",
+      "kind": "once",
+      "start": "2026-12-01",
+      "end": "2027-01-08",
+      "howTo": "nodam.kr/plus 에서 6문항 미니테스트(약 1분) 후 이름·연락처 제출",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380703",
       "verifiedAt": "2026-12-22"
     }
   ]
