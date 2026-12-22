@@ -154,7 +154,7 @@ def main():
         if not rest and first in full:
             keys += [(full[first], full[first]), (full[first], first)]
         hit = next((table[k] for k in keys if k in table), None)
-        if not hit and n in ministries:
+        if not hit and (n in ministries or re.fullmatch(r"\S+부", n)):
             hit = gov
         if hit:
             by_org[n] = hit
