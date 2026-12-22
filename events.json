@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:30:00+09:00",
+  "updatedAt": "2026-12-22T16:31:59+09:00",
   "apps": [
     {
       "id": "toss",
@@ -584,6 +584,91 @@
       "web": "https://www.gm.go.kr",
       "kind": "web",
       "region": "경기"
+    },
+    {
+      "id": "musinsa",
+      "name": "무신사",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.musinsa.com",
+      "appName": "온라인 패션 스토어 무신사",
+      "iosId": 1003139529,
+      "scheme": null,
+      "eventPage": "https://www.musinsa.com/events/main"
+    },
+    {
+      "id": "29cm",
+      "name": "29CM",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.29cm.co.kr",
+      "appName": "29CM",
+      "iosId": 789634744,
+      "scheme": null
+    },
+    {
+      "id": "oliveyoung",
+      "name": "올리브영",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.oliveyoung.co.kr",
+      "appName": "올리브영",
+      "iosId": 873779010,
+      "scheme": null,
+      "eventPage": "https://www.oliveyoung.co.kr/store/main/getEventList.do"
+    },
+    {
+      "id": "wconcept",
+      "name": "W컨셉",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.wconcept.co.kr",
+      "appName": "W컨셉 (더블유컨셉)",
+      "iosId": 968266068,
+      "scheme": null,
+      "eventPage": "https://event.wconcept.co.kr/promo/attend"
+    },
+    {
+      "id": "zigzag",
+      "name": "지그재그",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://zigzag.kr",
+      "appName": "지그재그 - ZIGZAG",
+      "iosId": 976131101,
+      "scheme": null
+    },
+    {
+      "id": "ably",
+      "name": "에이블리",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://m.a-bly.com",
+      "appName": "에이블리 - 전 상품 무료배송",
+      "iosId": 1084960428,
+      "scheme": null
+    },
+    {
+      "id": "kream",
+      "name": "크림",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://kream.co.kr",
+      "appName": "KREAM(크림)",
+      "iosId": 1490580239,
+      "scheme": null
+    },
+    {
+      "id": "ssfshop",
+      "name": "SSF샵",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.ssfshop.com",
+      "appName": "SSF SHOP",
+      "iosId": 1020223989,
+      "scheme": null,
+      "eventPage": "https://www.ssfshop.com/event/list?dspCtgryNo=EVENT"
+    },
+    {
+      "id": "lfmall",
+      "name": "LF몰",
+      "group": "패션·뷰티 쇼핑",
+      "web": "https://www.lfmall.co.kr",
+      "appName": "LFmall",
+      "iosId": 705758824,
+      "scheme": null
     }
   ],
   "events": [
@@ -1029,6 +1114,42 @@
       "end": "2027-01-08",
       "howTo": "블로그 글의 네이버폼 링크로 온라인 설문 참여",
       "url": "https://blog.naver.com/gmcityhall/224520389057",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "wconcept-2026-12-attendance",
+      "appId": "wconcept",
+      "title": "12월 출석체크",
+      "reward": "출석 1회 30P 즉시 적립, 5일 연속 출석 시 1,000P",
+      "kind": "daily",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "howTo": "W컨셉 로그인 > 이벤트 > 출석 이벤트 > 출석하기 (하루 한 번, 포인트 유효기간 90일)",
+      "url": "https://event.wconcept.co.kr/promo/attend",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "oliveyoung-2026-12-roulette",
+      "appId": "oliveyoung",
+      "title": "올리브 포인트 룰렛",
+      "reward": "룰렛 돌리면 100P · 5,000P · 10,000P 중 당첨",
+      "kind": "once",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "howTo": "올리브영 앱 > 이벤트 > 룰렛 돌리고 최대 1만P 받기 (앱 전용, 참여 조건은 앱에서 확인)",
+      "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BYZ",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "id": "oliveyoung-2026-12-fortune",
+      "appId": "oliveyoung",
+      "title": "2027 나의 운세",
+      "reward": "경품 응모권, 올리브 포인트 등",
+      "kind": "once",
+      "start": "2026-12-06",
+      "end": "2026-12-30",
+      "howTo": "올리브영 앱 > 이벤트 > 다가오는 2027 미리 만나보는 운세 (앱 전용)",
+      "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BIO",
       "verifiedAt": "2026-12-22"
     }
   ]
