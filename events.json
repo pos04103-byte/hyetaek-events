@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:00:00+09:00",
+  "updatedAt": "2026-12-25T07:00:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -677,6 +677,14 @@
       "web": "https://www.culture.go.kr",
       "kind": "web",
       "region": null
+    },
+    {
+      "id": "daegu-city",
+      "name": "대구광역시",
+      "group": "공공 설문·투표",
+      "web": "https://www.daegu.go.kr",
+      "kind": "web",
+      "region": "대구"
     }
   ],
   "events": [
@@ -690,7 +698,7 @@
       "end": "2026-12-31",
       "howTo": "하나원큐 > 놀이터 > 오늘의 도장 찍기 (3초 누르기, 놀이터 구독 필요, 11·21일 별도장 추가)",
       "url": "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "hana-2026-12-gift-draw",
@@ -702,7 +710,7 @@
       "end": "2026-12-27",
       "howTo": "하나원큐 > 이벤트 > 연말 선물 뽑기 (매주 1회, 최대 3회, 놀이터 구독·돈통 보유 필요)",
       "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "mvoting-2026-12-quiz",
@@ -717,18 +725,6 @@
       "verifiedAt": "2026-12-23"
     },
     {
-      "id": "mvoting-2026-12-creative-vote",
-      "appId": "mvoting",
-      "title": "2026 창의실행 온라인 사전투표",
-      "reward": "모바일 상품권 (참여자 중 100명 추첨)",
-      "kind": "once",
-      "start": "2026-12-18",
-      "end": "2026-12-24",
-      "howTo": "우수 창의행정 정책 최대 3개 투표. 12/24 낮 12시 마감",
-      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100318",
-      "verifiedAt": "2026-12-23"
-    },
-    {
       "id": "kb-2026-12-wkbl-quiz",
       "appId": "kb",
       "title": "국민 여농 시즌이 왔다! 퀴즈 풀고, 굿즈 겟!!",
@@ -738,19 +734,7 @@
       "end": null,
       "howTo": "KB스타뱅킹 앱 이벤트에서 2026-2027 여자프로농구 공식 대회명 퀴즈 응모 (힌트: '2천만이 선택한 KB스타뱅킹')",
       "url": "https://www.metroseoul.co.kr/article/20261101500136",
-      "verifiedAt": "2026-12-23"
-    },
-    {
-      "id": "korea-kr-2026-12-policy-k-vote",
-      "appId": "korea-kr",
-      "title": "2026 내가 뽑은 정책소통K 4분기 국민심사",
-      "reward": "참여자 추첨: 아이스 아메리카노 700명+갤럭시 워치9 1명 (5천명 초과 시 1,000명+워치9 2명+버즈4 프로 2명)",
-      "kind": "once",
-      "start": "2026-12-09",
-      "end": "2026-12-23",
-      "howTo": "정책소통K 누리집에서 장관급·차관급 부문별 1개씩 선택해 투표 (참여만 해도 자동 응모). 당첨자 12/29 개별 안내",
-      "url": "https://www.xn--k-9x4fi1oswe54h.com/contents/notice-detail.php?id=11",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "korea-kr-2026-12-mpm-first-sentence",
@@ -762,7 +746,7 @@
       "end": "2026-12-31",
       "howTo": "네이버폼에 국민추천제 홍보 문구(대표 20자 내외·제안 사유 300자 이내) 작성·제출",
       "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?cntId=1931&mode=view",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "seoul-mediahub-2026-12-tonight-seoul",
@@ -774,7 +758,7 @@
       "end": "2026-12-31",
       "howTo": "캠페인 페이지에서 이벤트 3종 중 골라 참여 후 개인정보 입력 (당첨 발표 2027-01-08)",
       "url": "https://mediahub.seoul.go.kr/archives/2020311",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "cdpr-2026-12-newsletter-survey",
@@ -786,7 +770,7 @@
       "end": "2026-12-25",
       "howTo": "공지의 만족도 조사 링크로 의견 작성. 당첨자 개별 연락",
       "url": "https://www.cdpr.go.kr/main/?menu=118&mode=view&no=1537",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "nodrugzone-2026-12-survey",
@@ -798,7 +782,7 @@
       "end": "2026-12-27",
       "howTo": "공지 하단 링크로 홈페이지 편의성 설문",
       "url": "https://nodrugzone.mfds.go.kr/home/kor/M782609475/board.do?act=detail&idx=cb00d1a0008a85e71a41b8741facbffe319a6426f0dc225a80a8f76633172bc9",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "moe-happyedu-2026-winter-quiz",
@@ -810,7 +794,7 @@
       "end": "2026-12-31",
       "howTo": "웹진 겨울호의 빈칸 정답을 적어 '이벤트 참여하기'로 응모",
       "url": "https://happyedu.moe.go.kr/happy/happyEdu.do",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "airkorea-2026-12-survey",
@@ -818,11 +802,11 @@
       "title": "2026 에어코리아 고객만족도 조사",
       "reward": "GS25 5,000원권 (200명 추첨)",
       "kind": "once",
-      "start": "2026-12-16",
-      "end": "2026-12-31",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
       "howTo": "누리집·앱·OpenAPI 만족도 설문. 경품 추첨은 연락처 수집에 동의한 사람만",
       "url": "https://www.airkorea.or.kr/web/eventPopup",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "modu-2026-12-polarization",
@@ -846,7 +830,7 @@
       "end": "2026-12-31",
       "howTo": "신한 SOL페이 앱 > 혜택 탭 > 아래로 스크롤 > 퀴즈팡팡 (SOL페이 회원)",
       "url": "https://www.shinhancard.com/pconts/html/benefit/event/1237184_2239.html",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "kb-arcade-daily",
@@ -858,7 +842,7 @@
       "end": null,
       "howTo": "KB스타뱅킹 > 국민오락실 > 출석체크(7·14·21일 연속/개근 시 P포인트), 터치 보상·데일리챌린지로 룰렛권 획득(하루 최대 5회)",
       "url": "https://kbthink.com/life/daily/kb-arcade.html",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "daegu-quiz-2026-12-weekly",
@@ -870,7 +854,7 @@
       "end": null,
       "howTo": "대구시 누리집 > 금주의 QUIZ > 응모하기. 매주 월요일 새 퀴즈, 일요일까지 응모",
       "url": "https://www.daegu.go.kr/front/quiz/main.do",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "nabo-2026-12-fiscalquiz",
@@ -894,7 +878,7 @@
       "end": "2026-12-31",
       "howTo": "신한 SOL페이 앱 > 라방플러스 > 약관 동의·알림 켜기 > 라방 시청/핫딜 참여",
       "url": "https://www.shinhancard.com/pconts/html/benefit/event/1221264_2239.html",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "cashwalk-2026-cashlotto-daily",
@@ -906,7 +890,7 @@
       "end": null,
       "howTo": "캐시워크 앱에서 매일 보물상자로 응모권 획득 후 금요일 23:59 전 응모, 추첨 토요일 22:00",
       "url": "https://cashwalk.com/cashlotto",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "incheon-2026-12-livingzone-survey",
@@ -918,7 +902,7 @@
       "end": "2027-07-31",
       "howTo": "인천시 누리집 설문조사 > 설문 참여하기(인천시민 대상, 약 3분, 외부 폼 설문 제외)",
       "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "mpm-2026-12-nominate-report",
@@ -930,31 +914,7 @@
       "end": "2027-01-31",
       "howTo": "공지의 참여 서식에 누리집 오류·불편·개선 의견을 적어 담당자 이메일로 제출",
       "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1932&category=&pageIdx=",
-      "verifiedAt": "2026-12-23"
-    },
-    {
-      "id": "gwangju-seogu-2026-12-humanrights",
-      "appId": "gwangju-seogu",
-      "title": "생활인권챌린지 온라인 이벤트",
-      "reward": "추첨 모바일 상품권 5천원(60명)",
-      "kind": "once",
-      "start": "2026-12-16",
-      "end": "2026-12-23",
-      "howTo": "광주 서구 주민 대상. 일상 속 인권 실천을 사진·글로 인증해 QR코드로 제출",
-      "url": "https://www.seogu.gwangju.kr/board.es?mid=a10801000000&bid=0034&list_no=144740&act=viewC&gon=C",
-      "verifiedAt": "2026-12-23"
-    },
-    {
-      "id": "busan-2026-12-sibo-hiddenpicture",
-      "appId": "busan-city",
-      "title": "부산시보 12월호 숨은그림 찾기 이벤트",
-      "reward": "추첨 모바일 문화상품권 1만원(30명)",
-      "kind": "once",
-      "start": "2026-12-02",
-      "end": "2026-12-24",
-      "howTo": "부산시보 누리집 이벤트 페이지에서 온라인 응모(우편 응모도 가능), 누구나 참여",
-      "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1836&prgcode=EVT_00000000001&event_gubun=SITE",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "mohw-2026-12-hira-fortune",
@@ -1014,7 +974,7 @@
       "end": "2026-12-25",
       "howTo": "서울사랑 이벤트 페이지에서 추천하고 싶은 서울 명소 3곳 선택 등 응모 (최초 1회 휴대폰·간편 본인인증, 1인 1회). 당첨 발표 12/29",
       "url": "https://love.seoul.go.kr/event/evt26yearEnd.do",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "mohw-2026-12-osong-wish",
@@ -1041,18 +1001,6 @@
       "verifiedAt": "2026-12-23"
     },
     {
-      "id": "incheon-2026-12-design-survey",
-      "appId": "incheon-city",
-      "title": "공공디자인 진흥계획 재정비 시민 설문조사",
-      "reward": "추첨 100명 커피 쿠폰",
-      "kind": "once",
-      "start": "2026-12-09",
-      "end": "2026-12-23",
-      "howTo": "온라인(네이버폼) 설문 참여, 마지막에 연락처 입력(경품 수령용)",
-      "url": "https://naver.me/F3EywmRs",
-      "verifiedAt": "2026-12-22"
-    },
-    {
       "id": "gwangmyeong-2026-12-citizen-survey",
       "appId": "gwangmyeong",
       "title": "2027 시민과의 대화 사전 설문조사",
@@ -1074,7 +1022,7 @@
       "end": "2026-12-31",
       "howTo": "W컨셉 로그인 > 이벤트 > 출석 이벤트 > 출석하기 (하루 한 번, 포인트 유효기간 90일)",
       "url": "https://event.wconcept.co.kr/promo/attend",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "oliveyoung-2026-12-roulette",
@@ -1086,7 +1034,7 @@
       "end": "2026-12-31",
       "howTo": "올리브영 앱 > 이벤트 > 룰렛 돌리고 최대 1만P 받기 (앱 전용, 한 번만 참여 가능)",
       "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BYZ",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "oliveyoung-2026-12-fortune",
@@ -1098,7 +1046,7 @@
       "end": "2026-12-30",
       "howTo": "올리브영 앱 > 이벤트 > 다가오는 2027 미리 만나보는 운세 (앱 전용)",
       "url": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019BIO",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     {
       "id": "mohw-2026-12-nodam-plus",
@@ -1122,7 +1070,127 @@
       "end": "2027-01-10",
       "howTo": "문화포털 이벤트 페이지 댓글란에 기대평 작성 > 초대일시(1/18 또는 1/20 20:00) 선택 > 응모하기 (로그인 필요)",
       "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406848",
-      "verifiedAt": "2026-12-23"
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "mohw-2026-12-moment-comment",
+      "appId": "mohw",
+      "title": "보건복지부 '기억하고 싶은 순간, 지키고 싶은 일상' 댓글 이벤트",
+      "reward": "우수 공감 댓글 20명 네이버페이 1만원, 일반 댓글 추첨 80명 네이버페이 5천원",
+      "kind": "once",
+      "start": "2026-12-23",
+      "end": "2027-01-03",
+      "howTo": "보건복지부 유튜브 구독 후 숏드라마 「잊어도 살아지는 날들」 시청, 본편 영상에 댓글 작성",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&act=view&list_no=380789",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "daegu-2026-12-homepage-survey",
+      "appId": "daegu-city",
+      "title": "2026 대구광역시 홈페이지 만족도 조사",
+      "reward": "추첨 모바일 상품권(아이스크림 케이크 10명, 커피 90명)",
+      "kind": "once",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
+      "howTo": "대구시 홈페이지 만족도 조사 참여 (12/29 23:00 마감, 당첨 12/31 발표)",
+      "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836618",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "mvoting-2026-12-tax-survey",
+      "appId": "mvoting",
+      "title": "서울특별시 모범납세자 만족도 설문조사",
+      "reward": "메가커피 아메리카노 쿠폰(250명 추첨)",
+      "kind": "once",
+      "start": "2026-12-22",
+      "end": "2027-01-04",
+      "howTo": "엠보팅 정책투표에서 설문 응답 후 경품 수령용 연락처 입력(개인정보 동의)",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100378",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "mvoting-2026-12-safetynuri-survey",
+      "appId": "mvoting",
+      "title": "2026년 서울안전누리 사용자 만족도 조사",
+      "reward": "커피쿠폰 추첨(인원 미표기)",
+      "kind": "once",
+      "start": "2026-12-16",
+      "end": "2026-12-25",
+      "howTo": "엠보팅 정책투표에서 설문 응답 (12/25 23:59 마감)",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100262",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-sono-invite",
+      "appId": "culture-portal",
+      "title": "피아노 듀오 소노 제2회 정기연주회 초대 이벤트",
+      "reward": "공연 초대권 3쌍(1인 2매), 2027-01-23 예술의전당 리사이틀홀",
+      "kind": "once",
+      "start": "2026-12-24",
+      "end": "2027-01-14",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=414483",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-hiddenpuzzle-invite",
+      "appId": "culture-portal",
+      "title": "그레잇코미디추리극 <히든퍼즐> 초대 이벤트",
+      "reward": "공연 초대권 (1/24·1/31 각 5쌍, 1인 2매)",
+      "kind": "once",
+      "start": "2026-12-21",
+      "end": "2027-01-13",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=384395",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-melo-invite",
+      "appId": "culture-portal",
+      "title": "연극 <멜로에 차질> 초대 이벤트",
+      "reward": "공연 초대권 (1/23·1/25 각 5쌍, 1인 2매)",
+      "kind": "once",
+      "start": "2026-12-21",
+      "end": "2027-01-12",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=387747",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-brothers-invite",
+      "appId": "culture-portal",
+      "title": "[대구] 코미디 연극 <살벌한형제> 초대 이벤트",
+      "reward": "공연 초대권 (1/19~1/22 매일 5쌍, 1인 2매)",
+      "kind": "once",
+      "start": "2026-12-21",
+      "end": "2027-01-11",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요) · 대구 공연",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406013",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-500-30-invite",
+      "appId": "culture-portal",
+      "title": "연극 <오백에 삼십> 초대 이벤트",
+      "reward": "공연 초대권 (1/5~1/8 매일 5쌍, 1인 2매)",
+      "kind": "once",
+      "start": "2026-12-14",
+      "end": "2026-12-28",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=393376",
+      "verifiedAt": "2026-12-25"
+    },
+    {
+      "id": "culture-portal-2027-01-choiyein-invite",
+      "appId": "culture-portal",
+      "title": "최예인 피아노 독주회 초대 이벤트",
+      "reward": "공연 초대권 10쌍(1인 2매), 2027-01-06 금호아트홀 연세",
+      "kind": "once",
+      "start": "2026-12-01",
+      "end": "2026-12-27",
+      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409285",
+      "verifiedAt": "2026-12-25"
     }
   ]
 }
