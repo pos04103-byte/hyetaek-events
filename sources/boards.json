@@ -372,6 +372,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.donggu.kr": {
+  "boards": [
+   "https://www.donggu.kr/menu.es?mid=a10103010500",
+   "https://www.donggu.kr/menu.es?mid=a10103050000",
+   "https://www.donggu.kr/dobanjang/citizen-mileagePage/1",
+   "https://www.donggu.kr/menu.es?mid=a10105010000"
+  ],
+  "checked": "2026-12-25"
+ },
  "https://www.donggu.ulsan.kr": {
   "boards": [
    "https://www.donggu.ulsan.kr/donggu/contents/contents.do?mId=5040800",
