@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-26",
  "apps": {
   "youthcenter": "https://www.youthcenter.go.kr/favicon.ico",
   "mvoting": "https://mvoting.seoul.go.kr/common/images/common/favicon.ico",
@@ -24,6 +24,7 @@
   "busan-city": "https://www.busan.go.kr/favicon.ico",
   "mohw": "https://www.mohw.go.kr/favicon.ico",
   "incheon-city": "https://www.incheon.go.kr/humanframe/globaltheme/assets/image/favicon/apple-touch-icon.png",
+  "daegu-city": "https://www.daegu.go.kr/images/pwa/icons/apple-icon-180x180.png",
   "nabo": "https://www.mois.go.kr/images/frt/common/favicon.ico",
   "korea-kr": "https://www.mois.go.kr/images/frt/common/favicon.ico",
   "nodrugzone": "https://www.mfds.go.kr/mfds/images/inc/mfds192x192.png",
