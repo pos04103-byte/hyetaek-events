@@ -14,7 +14,7 @@
     "VIP"
    ],
    "url": "https://m.tworld.co.kr/membership/benefit/brand",
-   "checkedAt": "2026-12-27",
+   "checkedAt": "2026-12-28",
    "items": [
     {
      "id": "skt-998",
@@ -1488,6 +1488,26 @@
      "how": "쿠폰 다운로드 방법\n- T 멤버십 앱: 로그인 > 혜택 브랜드 > 뽀로로파크에서 쿠폰 다운로드\n다운로드한 쿠폰 확인 방법\n- T 멤버십 앱: 로그인 > T 멤버십 페이지 오른쪽 위 '≡' 선택 > MY > 쿠폰함\n직원에게 쿠폰을 보여 주면 할인 혜택을 받으실 수 있습니다.(본인 및 동반 1인)"
     },
     {
+     "id": "skt-5614",
+     "name": "아티제",
+     "category": "카페/아이스크림",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1724639787930.png",
+     "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5614&memberType=DISCOUNT_MEMBER",
+     "kind": "basic",
+     "benefits": [
+      {
+       "grades": [
+        "VIP",
+        "GOLD",
+        "SILVER"
+       ],
+       "text": "10% 할인"
+      }
+     ],
+     "limit": "",
+     "how": "T 멤버십 앱의 일회용 바코드 또는 플라스틱 카드를 매장 직원에게 보여 주면 할인받으실 수 있습니다.\n일회용 바코드는 기존 T 멤버십 카드 번호와 달리 20분 단위로 변경되는 바코드를 의미합니다."
+    },
+    {
      "id": "skt-5497",
      "name": "미스터피자",
      "category": "피자/치킨",
@@ -1517,26 +1537,6 @@
      ],
      "limit": "",
      "how": "T 멤버십 할인 또는 적립 혜택을 받기 위해서는 T 멤버십 앱에 있는 일회용 바코드를 미스터피자 앱에 입력하거나 매장 직원에게 보여 주셔야 합니다.\n일회용 바코드는 기존 T 멤버십 카드 번호와 달리 20분 단위로 변경되는 바코드를 의미합니다.\n매장 이용 시간: 오전 11시~오후 10시\n* 일부 매장은 영업 시간이 다를 수 있습니다. 확인 후 이용해 주시기 바랍니다.\n* 미스터피자 매장 찾기 바로가기 >> * 미스터피자 매장 찾기 바로가기 >> * 미스터피자 매장 찾기 바로가기 >>\n▶ 미스터피자 앱 다운로드(Android) >>\n▶ 미스터피자 앱 다운로드(iOS) >>"
-    },
-    {
-     "id": "skt-5614",
-     "name": "아티제",
-     "category": "카페/아이스크림",
-     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202408/1724639787930.png",
-     "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5614&memberType=DISCOUNT_MEMBER",
-     "kind": "basic",
-     "benefits": [
-      {
-       "grades": [
-        "VIP",
-        "GOLD",
-        "SILVER"
-       ],
-       "text": "10% 할인"
-      }
-     ],
-     "limit": "",
-     "how": "T 멤버십 앱의 일회용 바코드 또는 플라스틱 카드를 매장 직원에게 보여 주면 할인받으실 수 있습니다.\n일회용 바코드는 기존 T 멤버십 카드 번호와 달리 20분 단위로 변경되는 바코드를 의미합니다."
     },
     {
      "id": "skt-3696",
@@ -2813,26 +2813,6 @@
      "how": "2025년 11월 15일(토)~2026년 9월 26일(토) 기간 동안 ‘다시, 낭만의 시대’ 전시를 관람하실 수 있습니다.\n※ 다음 전시를 준비하는 기간 동안에는 T 멤버십 혜택이 적용되지 않습니다.\n쿠폰 다운로드 방법\n- T 멤버십 앱 > 혜택 브랜드 > 뮤지엄 원에서 쿠폰 다운로드 후 혜택을 이용하실 수 있습니다.\n- 다운로드한 쿠폰은 MY > 쿠폰함에서 확인 가능합니다.\n직원에게 쿠폰을 보여 주면 할인 혜택을 받으실 수 있습니다.(본인 포함 총 4명)\n캡처한 쿠폰 이미지는 사용하실 수 없습니다.\n이 쿠폰은 현장 결제 시에만 사용하실 수 있습니다.(온라인 구매의 경우 할인받으실 수 없습니다.)\n이 쿠폰은 T 멤버십 카드당 매달 1회 다운로드하실 수 있습니다.\n쿠폰은 발급받은 달의 마지막 날까지 사용하실…"
     },
     {
-     "id": "skt-5088",
-     "name": "T 멤버십 더블 체크카드(하나)",
-     "category": "금융/통신",
-     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635297488522.png",
-     "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5088&memberType=DISCOUNT_MEMBER",
-     "kind": "basic",
-     "benefits": [
-      {
-       "grades": [
-        "VIP",
-        "GOLD",
-        "SILVER"
-       ],
-       "text": "T 멤버십 혜택 이용금액만큼 추가 캐시백"
-      }
-     ],
-     "limit": "",
-     "how": "가입중단된 카드입니다.\nVIP 무료관람 혜택은 VIP PICK 혜택 6회 적용 후 시점부터 더블카드혜택 적용가능\n특별 상영관 제외\nVIP 무료관람 및 영화할인 서비스는 동일한 날에 사용 불가\n조조, 심야, 우대할인 등 기타 요금 및 영화 외 특정 영상물의 경우 할인 제외\n예매수수료(500원) 본인부담"
-    },
-    {
      "id": "skt-5772",
      "name": "해피오더",
      "category": "쇼핑",
@@ -2851,6 +2831,26 @@
      ],
      "limit": "",
      "how": "■ 혜택\n① 해피오더 내 12개 브랜드 배달/픽업 주문 시 10% 할인 또는 적립\n* 대상 브랜드: 파리바게뜨, 배스킨라빈스, 던킨, 파리크라상, 쉐이크쉑, 커피앳웍스, 빚은, 잠바주스, 리나스, 라그릴리아, 스트릿, 시티델리\n② 모든 상품 월 1회 무료 배달\n* 혜택 ①과 ②는 동시에 이용하실 수 없습니다.\n* 혜택 ②는 할인형/적립형 고객님 모두 이용하실 수 있습니다.\n■ 이용 방법\n해피오더 앱에서 결제 시 T 멤버십 혜택 선택 후 T 멤버십 카드 번호를 입력해 주세요.\n* T 멤버십 카드 번호는 해피오더 앱에서 조회 가능하며, T 멤버십 앱의 일회용 바코드 번호를 직접 입력하셔도 됩니다.\n* 일회용 바코드는 기존 T 멤버십 카드 번호와 달리 20분마다 바뀝니다.\n* 이용 시간: 오전 8시~오후 10시…"
+    },
+    {
+     "id": "skt-5088",
+     "name": "T 멤버십 더블 체크카드(하나)",
+     "category": "금융/통신",
+     "logo": "https://cdn.sktmembership.co.kr/mps.app/catalogue/brand/202110/1635297488522.png",
+     "url": "https://m.tworld.co.kr/membership/benefit/brand-benefit?brandId=5088&memberType=DISCOUNT_MEMBER",
+     "kind": "basic",
+     "benefits": [
+      {
+       "grades": [
+        "VIP",
+        "GOLD",
+        "SILVER"
+       ],
+       "text": "T 멤버십 혜택 이용금액만큼 추가 캐시백"
+      }
+     ],
+     "limit": "",
+     "how": "가입중단된 카드입니다.\nVIP 무료관람 혜택은 VIP PICK 혜택 6회 적용 후 시점부터 더블카드혜택 적용가능\n특별 상영관 제외\nVIP 무료관람 및 영화할인 서비스는 동일한 날에 사용 불가\n조조, 심야, 우대할인 등 기타 요금 및 영화 외 특정 영상물의 경우 할인 제외\n예매수수료(500원) 본인부담"
     },
     {
      "id": "skt-1097",
@@ -4304,7 +4304,7 @@
     "VIP"
    ],
    "url": "https://www.lguplus.com/benefit-membership",
-   "checkedAt": "2026-12-27",
+   "checkedAt": "2026-12-28",
    "items": [
     {
      "id": "lgu-vip-711169",
