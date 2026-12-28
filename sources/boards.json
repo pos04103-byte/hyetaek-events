@@ -1780,6 +1780,15 @@
   "boards": [],
   "checked": "2026-12-22"
  },
+ "https://www.yangcheon.go.kr": {
+  "boards": [
+   "https://www.yangcheon.go.kr/site/yangcheon/02/10201050100002026080708.jsp",
+   "https://www.yangcheon.go.kr/site/yangcheon/ex/policyquiz/ongoingQuiz.do",
+   "https://www.yangcheon.go.kr/site/yangcheon/ex/policyquiz/endedQuiz.do",
+   "https://www.yangcheon.go.kr/site/yangcheon/ex/bbs/List.do?cbIdx=336"
+  ],
+  "checked": "2026-12-29"
+ },
  "https://www.yanggu.go.kr": {
   "boards": [
    "https://www.yanggu.go.kr/user_sub?gfnc=www&mu_idx=208",
