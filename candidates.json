@@ -135,7 +135,7 @@
    "url": "https://www.jeonnam-gwangju.go.kr/boardView.do?pageId=jngj40&boardId=JG_0000000016&seq=1438&movePage=1&recordCnt=10",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "e3c833afbbb1",
@@ -145,7 +145,7 @@
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3394102&mi=12185",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "9b9dda725eac",
@@ -155,7 +155,7 @@
    "url": "https://www.ydp.go.kr/www/downloadBbsFileStr.do?bbsNo=40&atchmnflStr=T3IO4BGPR6ISM4JF56HKGZLJRXFXVWFJZEPWQSFPXN6CYVZECXPQ_AILO",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "bd675e518588",
@@ -165,7 +165,7 @@
    "url": "https://www.yangcheon.go.kr/reservation/reservation/ex/reservationEtc/reservationView.do?riIdx=RI002116",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "2027c3a2974c",
@@ -175,7 +175,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=4CD884B4D6F250FC14F49C6FF2112E67?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "c4173b925e89",
@@ -185,7 +185,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=3DF5933F662476D3B79D4ACA50F52397?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "36842ac35aa6",
@@ -195,7 +195,7 @@
    "url": "https://www.brcn.go.kr/prog/eminwon/kor/AA/sub04_02/view.do?mgtno=16608",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "e9aaba6c71bf",
@@ -205,7 +205,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380801&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "7c9f36f73eb6",
@@ -215,7 +215,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380800&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "4a7f4d0d2a67",
@@ -225,7 +225,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380799&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "added"
   },
   {
    "id": "6fbce9e4e77c",
@@ -235,7 +235,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380779&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "35dc189d2ee6",
@@ -245,7 +245,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380761&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "54e4bb767c7a",
@@ -255,7 +255,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380727&nPage=1&vlist_no_npage=3&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "dc1a84b608a1",
@@ -265,7 +265,7 @@
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380726&nPage=1&vlist_no_npage=3&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "f9ec2dc17609",
@@ -275,7 +275,7 @@
    "url": "https://www.mcst.go.kr/site/s_notice/notice/bidView.jsp?pSeq=21318",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "e4712dfa93c8",
@@ -285,7 +285,7 @@
    "url": "https://www.gimje.go.kr/board/view.gimje?boardId=BBS_0000048&menuCd=DOM_000000105001000000&paging=ok&startPage=1&dataSid=379470",
    "firstSeen": "2026-12-29",
    "lastSeen": "2026-12-29",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "09ae235f20e7",
@@ -315,7 +315,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=929C84AABD030958A2BB848FDD9D38BB?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "7c9ffcee2145",
@@ -325,7 +325,7 @@
    "url": "https://www.sacheon.go.kr/minwon/00229/00231.web;jsessionid=FE7882F320BD7CC4A5690714C953E248?amode=view&cfgCode=52&timeState=now",
    "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "d8981016253b",

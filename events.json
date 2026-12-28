@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:00:00+09:00",
+  "updatedAt": "2026-12-29T07:00:00+09:00",
   "apps": [
     {
       "id": "toss",
@@ -718,7 +718,7 @@
       "end": "2027-01-05",
       "howTo": "엠보팅 로그인 후 퀴즈 3문항+의견 조사 응답. 당첨 발표 2027년 1월 개별 안내",
       "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157",
-      "verifiedAt": "2026-12-27"
+      "verifiedAt": "2026-12-29"
     },
     {
       "id": "kb-2026-12-wkbl-quiz",
@@ -898,7 +898,7 @@
       "end": "2026-12-30",
       "howTo": "국가아동권리보장원 유튜브 구독 후 이벤트 영상에 응원 댓글",
       "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380761&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
-      "verifiedAt": "2026-12-27"
+      "verifiedAt": "2026-12-29"
     },
     {
       "id": "ggc-2026-12-homepage-survey",
@@ -1030,7 +1030,7 @@
       "end": "2027-01-04",
       "howTo": "엠보팅 정책투표에서 설문 응답 후 경품 수령용 연락처 입력(개인정보 동의)",
       "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100378",
-      "verifiedAt": "2026-12-27"
+      "verifiedAt": "2026-12-29"
     },
     {
       "id": "culture-portal-2027-01-sono-invite",
@@ -1081,18 +1081,6 @@
       "verifiedAt": "2026-12-27"
     },
     {
-      "id": "culture-portal-2027-01-500-30-invite",
-      "appId": "culture-portal",
-      "title": "연극 <오백에 삼십> 초대 이벤트",
-      "reward": "공연 초대권 (1/5~1/8 매일 5쌍, 1인 2매)",
-      "kind": "once",
-      "start": "2026-12-14",
-      "end": "2026-12-28",
-      "howTo": "문화포털 이벤트 페이지에서 기대평 작성 > 초대일시 선택 > 응모하기 (로그인 필요)",
-      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=393376",
-      "verifiedAt": "2026-12-27"
-    },
-    {
       "id": "gwangmyeong-2026-12-bike-survey",
       "appId": "gwangmyeong",
       "title": "공공자전거 '광명이' 이용실태·만족도 조사",
@@ -1115,18 +1103,6 @@
       "howTo": "LH 유튜브 구독 > 빌드업 EP.2 시청 후 해당 블로그 글에 댓글 > 구글폼에 참여 인증 이미지 제출 (당첨 발표 1/6)",
       "url": "https://blog.naver.com/bloglh/224528241059",
       "verifiedAt": "2026-12-27"
-    },
-    {
-      "id": "gg-event-2026-12-petition-quiz",
-      "appId": "gg-event",
-      "title": "경기도청원 퀴즈 이벤트",
-      "reward": "메가MGC커피 더블 아아 세트 (250명, 매체 합추첨)",
-      "kind": "once",
-      "start": "2026-12-23",
-      "end": "2026-12-28",
-      "howTo": "경기도 공식 인스타그램(gyeonggi__official) 게시글에 댓글 '청원' > DM으로 받은 링크에서 퀴즈 정답 제출 (결과 12/29 17시)",
-      "url": "https://www.instagram.com/p/DhSCpGqDf33",
-      "verifiedAt": "2026-12-26"
     },
     {
       "id": "shinhan-attendance-quiz-daily",
@@ -1162,43 +1138,43 @@
       "end": "2026-12-31",
       "howTo": "도봉구민 대상. 엠보팅 로그인 후 도봉구민 여부 확인 및 듣고 싶은 노래(곡명-가수명) 입력",
       "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=99075",
-      "verifiedAt": "2026-12-27"
+      "verifiedAt": "2026-12-29"
     },
     {
-      "id": "modu-2026-12-kalis-facility-survey",
-      "appId": "modu",
-      "title": "[국토안전관리원] 소규모 취약시설 중 안전점검이 필요한 시설 유형 조사",
-      "reward": "편의점 모바일 상품권 5,000원 (40명 추첨)",
+      "id": "mohw-2026-12-bokdami-emoticon",
+      "appId": "mohw",
+      "title": "[한국사회보장정보원] 복지멤버십 캐릭터 ‘복담이’ 이모티콘 출시 기념 이벤트",
+      "reward": "투썸플레이스 조각케이크 (40명 추첨)",
+      "kind": "once",
+      "start": "2026-12-28",
+      "end": "2027-01-10",
+      "howTo": "카카오톡 '보건복지부 복지멤버십' 채널 추가 후 이모티콘 받기 → 이벤트 게시물 댓글에 친구 태그",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380801&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mohw-2026-12-thegunkang-quiz",
+      "appId": "mohw",
+      "title": "[한국건강증진개발원] 더(The)건강 매거진 겨울호 퀴즈 이벤트",
+      "reward": "투썸플레이스 카페라떼 기프티콘 (30명 추첨)",
       "kind": "once",
       "start": "2026-12-23",
-      "end": "2026-12-28",
-      "howTo": "소통24 설문조사에서 안전점검이 우선 필요한 시설 유형 5가지 선택 (대한민국 국민 누구나, 12/28 18:00 마감)",
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=b5444310a2684ac4a881de2f480d07d6",
-      "verifiedAt": "2026-12-27"
+      "end": "2026-12-30",
+      "howTo": "한국건강증진개발원 인스타그램 팔로우·좋아요 → QR의 구글폼 작성 → '참여완료' 댓글, 친구 태그",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380800&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+      "verifiedAt": "2026-12-29"
     },
     {
-      "id": "modu-2026-12-hira-audit-survey",
-      "appId": "modu",
-      "title": "[건강보험심사평가원] 대국민 감사만족도 조사",
-      "reward": "온라인 상품권(커피 교환권) 추첨 (인원 미표기)",
+      "id": "mohw-2026-12-ncrc-blank-quiz",
+      "appId": "mohw",
+      "title": "[국가아동권리보장원] 새해에도 쭉 함께해요! 빈칸 퀴즈 이벤트",
+      "reward": "메가MGC커피 카페라떼+소금빵 세트 (40명 추첨)",
       "kind": "once",
       "start": "2026-12-22",
-      "end": "2026-12-28",
-      "howTo": "소통24 설문조사에서 감사 만족도 설문 응답",
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=452535d826d14730873d821947a18e31",
-      "verifiedAt": "2026-12-27"
-    },
-    {
-      "id": "modu-2026-12-koat-awareness-survey",
-      "appId": "modu",
-      "title": "[한국농업기술진흥원] 기관 인지도 설문조사(참여 이벤트)",
-      "reward": "랜덤 경품 약 1만원 상당 (20명)",
-      "kind": "once",
-      "start": "2026-12-17",
-      "end": "2026-12-28",
-      "howTo": "소통24 설문조사에서 기관 인지도 설문 응답 (경품 발송용 개인정보 수집)",
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206",
-      "verifiedAt": "2026-12-27"
+      "end": "2026-12-31",
+      "howTo": "국가아동권리보장원 SNS 팔로우 → 이벤트 게시물 좋아요 → 빈칸 정답을 댓글로 작성",
+      "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380799&nPage=1&vlist_no_npage=1&keyField=&orderby=&cg_code=",
+      "verifiedAt": "2026-12-29"
     }
   ]
 }
