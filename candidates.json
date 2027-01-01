@@ -179,7 +179,7 @@
    "url": "https://www.jbe.go.kr/board/view.jbe?menuCd=DOM_000000103002000000&boardId=BBS_0000004&dataSid=1234484",
    "firstSeen": "2026-12-31",
    "lastSeen": "2027-01-02",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "40950cb287bb",
@@ -459,7 +459,7 @@
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=780",
    "firstSeen": "2026-12-31",
    "lastSeen": "2027-01-02",
-   "status": "new"
+   "status": "rejected"
   },
   {
    "id": "230243dd3567",
