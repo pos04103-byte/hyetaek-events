@@ -1,293 +1,66 @@
 {
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "stats": {
   "orgs": 392,
-  "reached": 95,
-  "robots": 26,
-  "failed": 271
+  "reached": 292,
+  "robots": 76,
+  "failed": 24
  },
  "failedOrgs": [
-  "강원|강릉시|https://www.gangneung.go.kr (URLError)",
-  "강원|강원특별자치도|https://state.gwd.go.kr (URLError)",
-  "강원|고성군|https://www.gwgs.go.kr (URLError)",
-  "강원|동해시|https://www.dh.go.kr (URLError)",
-  "강원|삼척시|https://www.samcheok.go.kr (URLError)",
-  "강원|속초시|https://www.sokcho.go.kr (URLError)",
-  "강원|양구군|https://www.yanggu.go.kr (URLError)",
-  "강원|양양군|https://www.yangyang.go.kr (URLError)",
-  "강원|영월군|https://www.yw.go.kr (URLError)",
   "강원|원주시|https://www.wonju.go.kr (URLError)",
-  "강원|인제군|https://www.inje.go.kr (URLError)",
-  "강원|정선군|https://www.jeongseon.go.kr (URLError)",
   "강원|철원군|https://www.cwg.go.kr (URLError)",
-  "강원|춘천시|https://www.chuncheon.go.kr (URLError)",
-  "강원|태백시|https://www.taebaek.go.kr (URLError)",
-  "강원|평창군|https://www.pc.go.kr (URLError)",
-  "강원|홍천군|https://www.hongcheon.go.kr (URLError)",
-  "강원|화천군|https://www.ihc.go.kr (URLError)",
-  "강원|횡성군|https://www.hsg.go.kr (URLError)",
-  "경기|가평군|https://www.gp.go.kr (URLError)",
-  "경기|경기도|https://www.gg.go.kr (URLError)",
-  "경기|고양시|https://www.goyang.go.kr (URLError)",
-  "경기|광주시|https://www.gjcity.go.kr (URLError)",
-  "경기|구리시|https://www.guri.go.kr (URLError)",
-  "경기|군포시|https://www.gunpo.go.kr (URLError)",
   "경기|동두천시|https://www.ddc.go.kr (URLError)",
-  "경기|부천시|https://www.bucheon.go.kr (URLError)",
-  "경기|성남시|https://www.seongnam.go.kr (URLError)",
   "경기|수원시|https://www.suwon.go.kr (URLError)",
   "경기|시흥시|https://www.siheung.go.kr (URLError)",
-  "경기|안산시|https://www.ansan.go.kr (URLError)",
-  "경기|안성시|https://www.anseong.go.kr (URLError)",
-  "경기|안양시|https://www.anyang.go.kr (URLError)",
-  "경기|양주시|https://www.yangju.go.kr (URLError)",
-  "경기|양평군|https://www.yp21.go.kr (URLError)",
-  "경기|여주시|https://www.yeoju.go.kr (URLError)",
-  "경기|오산시|https://www.osan.go.kr (URLError)",
-  "경기|용인시|https://www.yongin.go.kr (URLError)",
-  "경기|의왕시|https://www.uiwang.go.kr (URLError)",
-  "경기|평택시|https://www.pyeongtaek.go.kr (URLError)",
-  "경기|포천시|https://www.pocheon.go.kr (URLError)",
-  "경기|하남시|https://www.hanam.go.kr (URLError)",
-  "경남|거제시|https://www.geoje.go.kr (URLError)",
-  "경남|거창군|https://www.geochang.go.kr (URLError)",
-  "경남|경상남도|https://www.gyeongnam.go.kr (URLError)",
-  "경남|고성군|https://www.goseong.go.kr (HTTPError)",
-  "경남|김해시|https://www.gimhae.go.kr (URLError)",
-  "경남|남해군|https://www.namhae.go.kr (URLError)",
-  "경남|밀양시|https://www.miryang.go.kr (URLError)",
-  "경남|산청군|https://www.sancheong.go.kr (URLError)",
-  "경남|의령군|https://www.uiryeong.go.kr (URLError)",
-  "경남|진주시|https://www.jinju.go.kr (URLError)",
-  "경남|창녕군|https://www.cng.go.kr (URLError)",
-  "경남|창원시|https://www.changwon.go.kr (URLError)",
-  "경남|통영시|https://www.tongyeong.go.kr (URLError)",
-  "경남|하동군|https://www.hadong.go.kr (URLError)",
-  "경남|함안군|https://www.haman.go.kr (URLError)",
-  "경남|함양군|https://www.hygn.go.kr (URLError)",
-  "경남|합천군|https://www.hc.go.kr (URLError)",
-  "경북|경상북도|https://www.gb.go.kr (URLError)",
-  "경북|고령군|https://www.goryeong.go.kr (HTTPError)",
-  "경북|김천시|https://www.gc.go.kr (HTTPError)",
-  "경북|상주시|https://www.sangju.go.kr (URLError)",
-  "경북|영양군|https://www.yyg.go.kr (HTTPError)",
-  "경북|영천시|https://www.yc.go.kr (HTTPError)",
-  "경북|예천군|https://www.ycg.kr (HTTPError)",
-  "경북|울릉군|https://www.ulleung.go.kr (HTTPError)",
-  "경북|청송군|https://www.cs.go.kr (HTTPError)",
-  "경북|포항시|https://www.pohang.go.kr (URLError)",
-  "광주|광산구|https://www.gwangsan.go.kr (URLError)",
-  "광주|남구|https://www.namgu.gwangju.kr (URLError)",
-  "광주|서구|https://www.seogu.gwangju.kr (URLError)",
-  "대구|군위군|https://www.gunwi.go.kr (URLError)",
-  "대구|남구|https://www.nam.daegu.kr (URLError)",
-  "대구|달서구|https://www.dalseo.daegu.kr (URLError)",
-  "대구|달성군|https://www.dalseong.daegu.kr (URLError)",
-  "대구|대구광역시|https://www.daegu.go.kr (URLError)",
-  "대구|동구|https://www.dong.daegu.kr (URLError)",
-  "대구|북구|https://www.buk.daegu.kr (URLError)",
-  "대구|서구|https://www.dgs.go.kr (URLError)",
-  "대구|수성구|https://www.suseong.kr (URLError)",
-  "대구|중구|https://www.jung.daegu.kr (URLError)",
-  "대전|대덕구|https://www.daedeok.go.kr (URLError)",
-  "대전|대전광역시|https://www.daejeon.go.kr (URLError)",
-  "대전|동구|https://www.donggu.go.kr (URLError)",
-  "대전|서구|https://www.seogu.go.kr (URLError)",
-  "대전|유성구|https://www.yuseong.go.kr (URLError)",
-  "대전|중구|https://www.djjunggu.go.kr (URLError)",
-  "부산|강서구|https://www.bsgangseo.go.kr (URLError)",
-  "부산|금정구|https://www.geumjeong.go.kr (URLError)",
-  "부산|기장군|https://www.gijang.go.kr (URLError)",
-  "부산|남구|https://www.bsnamgu.go.kr (URLError)",
-  "부산|동구|https://www.bsdonggu.go.kr (URLError)",
-  "부산|동래구|https://www.dongnae.go.kr (URLError)",
-  "부산|부산광역시|https://www.busan.go.kr/index (URLError)",
-  "부산|부산진구|https://www.busanjin.go.kr (URLError)",
-  "부산|북구|https://www.bsbukgu.go.kr (URLError)",
-  "부산|사상구|https://www.sasang.go.kr (URLError)",
-  "부산|사하구|https://www.saha.go.kr (URLError)",
-  "부산|서구|https://www.bsseogu.go.kr (URLError)",
-  "부산|수영구|https://www.suyeong.go.kr (URLError)",
-  "부산|연제구|https://www.yeonje.go.kr (URLError)",
-  "부산|영도구|https://www.yeongdo.go.kr (URLError)",
-  "부산|중구|https://www.bsjunggu.go.kr (URLError)",
-  "부산|해운대구|https://www.haeundae.go.kr (URLError)",
-  "서울|강남구|https://www.gangnam.go.kr (URLError)",
-  "서울|강동구|https://www.gangdong.go.kr (URLError)",
-  "서울|강북구|https://www.gangbuk.go.kr (URLError)",
-  "서울|강서구|https://www.gangseo.seoul.kr (URLError)",
-  "서울|관악구|https://www.gwanak.go.kr (URLError)",
-  "서울|광진구|https://www.gwangjin.go.kr (URLError)",
-  "서울|구로구|https://www.guro.go.kr (URLError)",
-  "서울|금천구|https://www.geumcheon.go.kr (URLError)",
-  "서울|노원구|https://www.nowon.kr (URLError)",
-  "서울|동대문구|https://www.ddm.go.kr (URLError)",
-  "서울|동작구|https://www.dongjak.go.kr (URLError)",
-  "서울|마포구|https://www.mapo.go.kr (URLError)",
-  "서울|서대문구|https://www.sdm.go.kr (URLError)",
-  "서울|서울특별시|https://www.seoul.go.kr (URLError)",
-  "서울|서초구|https://www.seocho.go.kr (URLError)",
-  "서울|성동구|https://www.sd.go.kr (URLError)",
-  "서울|성북구|https://www.sb.go.kr (URLError)",
-  "서울|송파구|https://www.songpa.go.kr (URLError)",
-  "서울|양천구|https://www.yangcheon.go.kr (URLError)",
-  "서울|영등포구|https://www.ydp.go.kr (URLError)",
-  "서울|용산구|https://www.yongsan.go.kr (URLError)",
-  "서울|은평구|https://www.ep.go.kr (URLError)",
-  "서울|종로구|https://www.jongno.go.kr (URLError)",
-  "서울|중구|https://www.junggu.seoul.kr (URLError)",
-  "서울|중랑구|https://www.jungnang.go.kr (URLError)",
-  "세종|세종특별자치시교육청|https://www.sje.go.kr (URLError)",
-  "울산|남구|https://www.ulsannamgu.go.kr (URLError)",
-  "울산|동구|https://www.donggu.ulsan.kr (URLError)",
-  "울산|북구|https://www.bukgu.ulsan.kr (URLError)",
-  "울산|울산광역시|https://www.ulsan.go.kr (URLError)",
-  "울산|울산광역시교육청|https://www.use.go.kr (HTTPError)",
-  "울산|울주군|https://www.ulju.ulsan.kr (URLError)",
-  "울산|중구|https://www.junggu.ulsan.kr (URLError)",
-  "인천|강화군|https://www.ganghwa.go.kr (URLError)",
-  "인천|검단구|https://www.geomdan.go.kr (URLError)",
-  "인천|계양구|https://www.gyeyang.go.kr (URLError)",
-  "인천|남동구|https://www.namdong.go.kr (URLError)",
-  "인천|미추홀구|https://www.michuhol.go.kr (URLError)",
-  "인천|부평구|https://www.icbp.go.kr (URLError)",
-  "인천|서해구|https://www.seohae.go.kr (URLError)",
-  "인천|영종구|https://www.yeongjong.go.kr (URLError)",
-  "인천|옹진군|https://www.ongjin.go.kr (URLError)",
-  "인천|인천광역시|https://www.incheon.go.kr (URLError)",
-  "인천|제물포구|https://www.jemulpo.go.kr (URLError)",
-  "전국|감사원|https://www.bai.go.kr (URLError)",
-  "전국|개인정보보호위원회|https://www.pipc.go.kr (URLError)",
-  "전국|경찰청|https://www.police.go.kr (URLError)",
-  "전국|고용노동부|https://www.moel.go.kr (URLError)",
-  "전국|공정거래위원회|https://www.ftc.go.kr (URLError)",
-  "전국|과학기술정보통신부|https://www.msit.go.kr (URLError)",
-  "전국|관세청|https://www.customs.go.kr (URLError)",
-  "전국|교육부|https://www.moe.go.kr (URLError)",
-  "전국|국가교육위원회|https://www.ne.go.kr (URLError)",
-  "전국|국가기록원|https://www.archives.go.kr (URLError)",
-  "전국|국가데이터처|https://mods.go.kr (URLError)",
-  "전국|국가보훈부|https://www.mpva.go.kr (URLError)",
-  "전국|국가유산청|https://www.khs.go.kr (URLError)",
-  "전국|국가인권위원회|https://www.humanrights.go.kr (URLError)",
-  "전국|국립과천과학관|https://www.sciencecenter.go.kr (URLError)",
-  "전국|국립중앙과학관|https://www.science.go.kr (URLError)",
+  "경남|밀양시|https://www.miryang.go.kr (TimeoutError)",
+  "부산|해운대구|https://www.haeundae.go.kr (HTTPError)",
+  "울산|북구|https://www.bukgu.ulsan.kr (TimeoutError)",
+  "인천|남동구|https://www.namdong.go.kr (HTTPError)",
+  "인천|제물포구|https://www.jemulpo.go.kr (HTTPError)",
+  "전국|고용노동부|https://www.moel.go.kr (HTTPError)",
+  "전국|국립중앙과학관|https://www.science.go.kr (HTTPError)",
   "전국|국립중앙도서관|https://www.nl.go.kr (URLError)",
-  "전국|국립한글박물관|https://www.hangeul.go.kr (URLError)",
-  "전국|국립현대미술관|https://www.mmca.go.kr (URLError)",
-  "전국|국무조정실·국무총리비서실|https://www.opm.go.kr (URLError)",
   "전국|국민건강보험공단|https://www.nhis.or.kr (RemoteDisconnected)",
-  "전국|국민권익위원회|https://www.acrc.go.kr (URLError)",
-  "전국|국방부|https://www.mnd.go.kr (URLError)",
-  "전국|국세청|https://www.nts.go.kr (URLError)",
-  "전국|국토교통부|https://www.molit.go.kr (URLError)",
-  "전국|국회예산정책처|https://www.nabo.go.kr (URLError)",
-  "전국|근로복지공단|https://www.comwel.or.kr (HTTPError)",
-  "전국|금융위원회|https://www.fsc.go.kr (URLError)",
-  "전국|기획예산처|https://www.mpb.go.kr (URLError)",
-  "전국|기획재정부|https://www.moef.go.kr (URLError)",
-  "전국|기후에너지환경부|https://www.mcee.go.kr/home/web/main.do (URLError)",
-  "전국|농림축산식품부|https://www.mafra.go.kr (URLError)",
-  "전국|농촌진흥청|https://www.rda.go.kr (URLError)",
-  "전국|대한민국 법원|https://www.scourt.go.kr (URLError)",
-  "전국|대한민국역사박물관|https://www.much.go.kr (URLError)",
-  "전국|도로교통공단|https://www.koroad.or.kr (URLError)",
-  "전국|문화체육관광부|https://www.mcst.go.kr (URLError)",
-  "전국|방송미디어통신위원회|https://www.kmcc.go.kr (URLError)",
-  "전국|법무부|https://www.moj.go.kr (URLError)",
-  "전국|법제처|https://www.moleg.go.kr (URLError)",
-  "전국|병무청|https://www.mma.go.kr (URLError)",
-  "전국|보건복지부|https://www.mohw.go.kr (URLError)",
-  "전국|복지로|https://www.bokjiro.go.kr (URLError)",
-  "전국|산림청|https://www.forest.go.kr (URLError)",
-  "전국|산업통상부|https://www.motir.go.kr (URLError)",
-  "전국|새만금개발청|https://www.saemangeum.go.kr (URLError)",
-  "전국|서민금융진흥원|https://www.kinfa.or.kr (URLError)",
-  "전국|소방청|https://www.nfa.go.kr (URLError)",
-  "전국|식품안전나라|https://www.foodsafetykorea.go.kr (URLError)",
-  "전국|식품의약품안전처|https://www.mfds.go.kr (URLError)",
-  "전국|안전신문고|https://www.safetyreport.go.kr (URLError)",
-  "전국|여성가족부|https://www.mogef.go.kr (URLError)",
-  "전국|외교부|https://www.mofa.go.kr (URLError)",
-  "전국|우정사업본부|https://www.koreapost.go.kr (URLError)",
-  "전국|우주항공청|https://www.kasa.go.kr (URLError)",
-  "전국|원자력안전위원회|https://www.nssc.go.kr (URLError)",
-  "전국|인사혁신처|https://www.mpm.go.kr (URLError)",
-  "전국|재외동포청|https://www.oka.go.kr (URLError)",
-  "전국|조달청|https://www.pps.go.kr (URLError)",
-  "전국|중소벤처기업부|https://www.mss.go.kr (URLError)",
-  "전국|중소벤처기업진흥공단|https://www.kosmes.or.kr (URLError)",
-  "전국|지식재산처|https://www.moip.go.kr (URLError)",
-  "전국|질병관리청|https://www.kdca.go.kr (URLError)",
-  "전국|통일부|https://www.unikorea.go.kr (URLError)",
-  "전국|한국교통안전공단|https://main.kotsa.or.kr (URLError)",
-  "전국|한국도로공사|https://www.ex.co.kr (URLError)",
-  "전국|한국소비자원 소비자24|https://www.consumer.go.kr (URLError)",
-  "전국|한국수자원공사|https://www.kwater.or.kr (HTTPError)",
   "전국|한국전력공사|https://home.kepco.co.kr (URLError)",
-  "전국|한국지역난방공사|https://www.kdhc.co.kr (URLError)",
-  "전국|한국해양교통안전공단|https://www.komsa.or.kr (URLError)",
-  "전국|해양경찰청|https://www.kcg.go.kr (URLError)",
-  "전국|해양수산부|https://www.mof.go.kr (URLError)",
-  "전국|행정안전부|https://www.mois.go.kr (URLError)",
-  "전국|행정중심복합도시건설청|https://www.naacc.go.kr (URLError)",
-  "전국|헌법재판소|https://www.ccourt.go.kr (URLError)",
   "전남|강진군|https://www.gangjin.go.kr (URLError)",
   "전남|구례군|https://www.gurye.go.kr (URLError)",
-  "전남|목포시|https://www.mokpo.go.kr (URLError)",
   "전남|무안군|https://www.muan.go.kr (URLError)",
   "전남|보성군|https://www.boseong.go.kr (URLError)",
-  "전남|순천시|https://www.suncheon.go.kr (URLError)",
   "전남|여수시|https://www.yeosu.go.kr (URLError)",
-  "전남|영암군|https://www.yeongam.go.kr (RemoteDisconnected)",
-  "전남|완도군|https://www.wando.go.kr (RemoteDisconnected)",
-  "전남|장성군|https://www.jangseong.go.kr (HTTPError)",
-  "전남|진도군|https://www.jindo.go.kr (URLError)",
-  "전남|해남군|https://www.haenam.go.kr (RemoteDisconnected)",
-  "전남|화순군|https://www.hwasun.go.kr (HTTPError)",
-  "전남광주|전남광주통합특별시교육청|https://www.jge.go.kr (URLError)",
-  "전북|군산시|https://www.gunsan.go.kr (URLError)",
-  "전북|남원시|https://www.namwon.go.kr (URLError)",
-  "전북|전북특별자치도교육청|https://www.jbe.go.kr (RemoteDisconnected)",
-  "전북|전주시|https://www.jeonju.go.kr (URLError)",
-  "전북|진안군|https://www.jinan.go.kr (HTTPError)",
-  "충남|계룡시|https://www.gyeryong.go.kr (URLError)",
-  "충남|공주시|https://www.gongju.go.kr (URLError)",
-  "충남|금산군|https://www.geumsan.go.kr (URLError)",
-  "충남|논산시|https://www.nonsan.go.kr (URLError)",
-  "충남|당진시|https://www.dangjin.go.kr (URLError)",
-  "충남|보령시|https://www.brcn.go.kr (URLError)",
-  "충남|부여군|https://www.buyeo.go.kr (URLError)",
-  "충남|서산시|https://www.seosan.go.kr (URLError)",
-  "충남|서천군|https://www.seocheon.go.kr (URLError)",
-  "충남|아산시|https://www.asan.go.kr (URLError)",
-  "충남|예산군|https://www.yesan.go.kr (URLError)",
-  "충남|천안시|https://www.cheonan.go.kr (URLError)",
-  "충남|청양군|https://www.cheongyang.go.kr (URLError)",
-  "충남|충청남도|https://www.chungnam.go.kr (URLError)",
-  "충남|충청남도교육청|https://www.cne.go.kr (URLError)",
-  "충남|태안군|https://www.taean.go.kr (URLError)",
-  "충남|홍성군|https://www.hongseong.go.kr (URLError)",
-  "충북|보은군|https://www.boeun.go.kr (URLError)",
-  "충북|영동군|https://www.yd21.go.kr (URLError)",
-  "충북|옥천군|https://www.oc.go.kr (URLError)",
-  "충북|음성군|https://www.eumseong.go.kr (URLError)",
-  "충북|제천시|https://www.jecheon.go.kr (URLError)",
-  "충북|증평군|https://www.jp.go.kr (URLError)",
-  "충북|진천군|https://www.jincheon.go.kr (URLError)",
-  "충북|청주시|https://www.cheongju.go.kr (URLError)",
-  "충북|충주시|https://www.chungju.go.kr (URLError)",
+  "전남|완도군|https://www.wando.go.kr (HTTPError)",
+  "전남|해남군|https://www.haenam.go.kr (HTTPError)",
+  "전남광주|전남광주통합특별시교육청|https://www.jge.go.kr (HTTPError)",
   "충북|충청북도|https://www.chungbuk.go.kr (RemoteDisconnected)"
  ],
  "candidates": [
   {
+   "id": "58bf98fc3c75",
+   "org": "부산광역시",
+   "region": "부산",
+   "title": "부산시보 2027년 1월호 이벤트- 숨은그림 찾기(부산, 2027년 다시 뛴다)",
+   "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?srchIdx=1838&prgcode=EVT_00000000001&event_gubun=SITE",
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02",
+   "status": "new"
+  },
+  {
+   "id": "1ab59eab0cf0",
+   "org": "경주시",
+   "region": "경북",
+   "title": "새해맞이 경주 구독 이벤트! 새해를 맞아 경주 여행 떠날 사람들 모여라~️ 경주 여행은 혼자보다 여럿이 함께하면 더 즐겁다는 사실! 올해 경주 여행을 함께하고 싶은 친구를 댓글에 소환해 주세요! 친구와 함께 맛있는 ",
+   "url": "https://blog.naver.com/gyeongju_e/224539404837?fromRss=true&trackingCode=rss",
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02",
+   "status": "new"
+  },
+  {
    "id": "18261d03f66c",
    "org": "용인시",
    "region": "경기",
-   "title": "D-15 공개 유림동 도서관 건립 설문조사 안녕하십니까? 용인특례시 도서관정책과입니다. 우리 시는 용인시민 누구나 편리하게 이용할 수 있는 도서관 서비스를 확충하고 지역 간 문화격차를 해소하고자, 인구가 급증하고 있",
+   "title": "D-14 공개 유림동 도서관 건립 설문조사 안녕하십니까? 용인특례시 도서관정책과입니다. 우리 시는 용인시민 누구나 편리하게 이용할 수 있는 도서관 서비스를 확충하고 지역 간 문화격차를 해소하고자, 인구가 급증하고 있",
    "url": "https://www.yongin.go.kr/citizen/qestnar/BD_selectQestnar.do?q_domnCode=114&q_sn=126&q_realmCode=ctznPropse",
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -297,7 +70,7 @@
    "title": "통합교통플랫폼 「올타」구축을 위한 시민 설문조사 참여 안내",
    "url": "https://www.suncheon.go.kr/kr/news/0001/0001/?boardId=BBS_0000000000000130&mode=view&cntId=12892",
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -307,7 +80,7 @@
    "title": "설문조사 하위 메뉴 있음",
    "url": "https://www.mof.go.kr/index.do?menuSeq=360",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -317,7 +90,7 @@
    "title": "이벤트 및 공모전 하위 메뉴 있음",
    "url": "https://www.mof.go.kr/index.do?menuSeq=317",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -327,7 +100,7 @@
    "title": "2026.12.30 2027년 겨울방학 대학생 행정체험 선발자 공고 ○ 추첨인원: 64명(일반선발) ○ 추첨일시: 2026. 12. 28.(월) 10:00~10:15, 중구청(중회의실) ○ 추첨방법: 추첨프로그램(유",
    "url": "https://www.junggu.ulsan.kr/board/view.ulsan?boardId=BBS_0000060&contentsSid=1&paging=ok&startPage=1&dataSid=729403&menuCd=DOM_000000102004002000",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -347,7 +120,7 @@
    "title": "2026-12-30 민주시민교육과 2027년 제5기 전북학생의회 학생의원 모집 공고 2027년 제5기 전북학생의회 학생의원 모집 공고입니다. 첨부파일을 확인하시고 추첨형 및 추천형 의원 지원서류를 구분하시어 기한내에",
    "url": "https://www.jbe.go.kr/board/view.jbe?menuCd=DOM_000000103002000000&boardId=BBS_0000004&dataSid=1234484",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -377,7 +150,7 @@
    "title": "산림청 누리집 사용자 만족도 조사",
    "url": "https://www.forest.go.kr/kfsweb/kfi/kfs/qstnn/selectQstnnGroup.do?mn=NKFS_05_07_06&orgId=&qstnnGroupSeq=147",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -387,7 +160,7 @@
    "title": "국민이 참여하는 사전정보공개 평가 설문",
    "url": "https://www.forest.go.kr/kfsweb/kfi/kfs/qstnn/selectQstnnGroup.do?mn=NKFS_05_07_06&orgId=&qstnnGroupSeq=146",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -447,7 +220,7 @@
    "title": "[12월 23일 배포] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.hwpx 내려받기",
    "url": "https://www.moleg.go.kr/boardDownload.es?bid=0048&list_no=162033&seq=1",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -457,7 +230,7 @@
    "title": "[12월 23일 배포] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.hwpx 바로보기(새창)",
    "url": "https://www.moleg.go.kr/SynapView.es?bid=0048&list_no=162033&seq=1",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -467,7 +240,7 @@
    "title": "[12월 23일 배포] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.pdf 내려받기",
    "url": "https://www.moleg.go.kr/boardDownload.es?bid=0048&list_no=162033&seq=2",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -477,7 +250,7 @@
    "title": "[12월 23일 배포] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.pdf 바로보기(새창)",
    "url": "https://www.moleg.go.kr/SynapView.es?bid=0048&list_no=162033&seq=2",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -487,7 +260,7 @@
    "title": "[관련 사진1] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.jpeg 내려받기",
    "url": "https://www.moleg.go.kr/boardDownload.es?bid=0048&list_no=162033&seq=3",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -497,7 +270,7 @@
    "title": "[관련 사진1] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.jpeg 바로보기(새창)",
    "url": "https://www.moleg.go.kr/SynapView.es?bid=0048&list_no=162033&seq=3",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -507,7 +280,7 @@
    "title": "[관련 사진2] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.jpeg 내려받기",
    "url": "https://www.moleg.go.kr/boardDownload.es?bid=0048&list_no=162033&seq=4",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -517,7 +290,7 @@
    "title": "[관련 사진2] 법제처, 어린이법제관 ‘법령퀴즈 골든벨 대회’ 개최.jpeg 바로보기(새창)",
    "url": "https://www.moleg.go.kr/SynapView.es?bid=0048&list_no=162033&seq=4",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -527,7 +300,7 @@
    "title": "설문조사 전체 더보기",
    "url": "https://www.gunpo.go.kr/joingp/selectQestnarWebList.do?key=1009042&qestnarGroupNo=41",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -537,7 +310,7 @@
    "title": "설문조사 예정 더보기",
    "url": "https://www.gunpo.go.kr/joingp/selectQestnarWebList.do?key=1009042&qestnarGroupNo=41&searchSttus=QESST01",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -547,7 +320,7 @@
    "title": "32. 광명시 지능형교통체계(ITS) 설문조사",
    "url": "https://www.gm.go.kr/pt/user/qestnar/BD_selectQestnar.do?q_sn=44",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -557,7 +330,7 @@
    "title": "27. 광명시 교통안전 관심도 설문조사",
    "url": "https://www.gm.go.kr/pt/user/qestnar/BD_selectQestnar.do?q_sn=39",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -597,7 +370,7 @@
    "title": "고양시 통계 이용 및 사회조사 만족도 조사",
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=837",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -607,7 +380,7 @@
    "title": "고양시 대표 누리집(홈페이지) 사용자 만족도 조사",
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=817",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -617,7 +390,7 @@
    "title": "입체화 교량 명칭 지정 2차 설문조사(풍동2지구 도시개발사업 구역 밖 기반시설)",
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=783",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -627,7 +400,7 @@
    "title": "입체화 교량 명칭 지정 설문조사(풍동2지구 도시개발사업 구역 밖 기반시설)",
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=780",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -637,7 +410,7 @@
    "title": "2040 고양 도시기본계획 수립 주민 설문조사",
    "url": "https://www.goyang.go.kr/www/user/qestnar/BD_selectQestnarResult.do?q_sn=751",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -657,7 +430,7 @@
    "title": "설문조사(전체보기)",
    "url": "https://www.gangnam.go.kr/e-survey/srvy/qestnr/list.do?key=2309220001",
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -667,7 +440,7 @@
    "title": "중구소식지 만족도 조사",
    "url": "https://docs.google.com/forms/d/1yotbC66qyWS57MVKGQqmrk7IhWhxvCkG89tWCki__q4/edit",
    "firstSeen": "2026-12-30",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -727,7 +500,7 @@
    "title": "환경/경제 탄소중립 녹색생활 실천 이벤트 지급 완료 안내 탄소중립 녹색생활 실천 이벤트 4차 운영에 따른모바일 상품권 지급 대상자 명단을 붙임과 같이 알려드립니다.이벤트에 참여해주신 여러분께 깊이 감사드립니다.※ 모",
    "url": "https://www.gwanak.go.kr/site/gwanak/ex/bbs/View.do?cbIdx=239&bcIdx=219802",
    "firstSeen": "2026-12-30",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -757,7 +530,7 @@
    "title": "기타 [연수도서관] 2027년 1월 어린이 독서퀴즈 기간 : 2027/01/04 ~ 2027/01/31 장소 : 연수도서관(어린이자료실) 대상 : 유아. 초등학생",
    "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?nttSn=3394102&mi=12185",
    "firstSeen": "2026-12-29",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -817,7 +590,7 @@
    "title": "[건강보험심사평가원] 2027년 새해 운세 댓글 이벤트 등록일 2026-12-21",
    "url": "https://www.mohw.go.kr/gallery.es?mid=a10314000000&bid=0015&b_list=12&act=view&list_no=380779&nPage=1&vlist_no_npage=2&keyField=&orderby=&cg_code=",
    "firstSeen": "2026-12-29",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1087,7 +860,7 @@
    "title": "✨<카카오 채널 이벤트> 2026년 수고했어요, 2027년에도 함께해요! 부산 북구 공식 월간 소식지 「희망북구」가 연말연시 카카오톡 채널 구독 이벤트를 준비했습니다. ✅ 이벤트 참여 방법 ① 카카오톡에서 '희망북구",
    "url": "https://www.instagram.com/p/DhUmhzmnw5S/",
    "firstSeen": "2026-12-25",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -1277,7 +1050,7 @@
    "title": "이벤트 새 창 열림",
    "url": "https://tour.gb.go.kr/guide/notice.do",
    "firstSeen": "2026-12-24",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "new"
   },
   {
@@ -1387,7 +1160,7 @@
    "title": "[초대 이벤트] 연극 <투셰> : 극단 소년 10주년 기념 공연",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406848",
    "firstSeen": "2026-12-23",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "added"
   },
   {
@@ -1437,7 +1210,7 @@
    "title": "함안군 고향사랑기부제 이벤트(네이버페이 만원) 전원 증정 함안군 고향사랑기부제 11월 특별 이벤트 기부의 기쁨은 더하고, 답례품의 즐거움에 네이버페이 혜택까지! 함안에 전하는 따뜻한 마음, 특별한 혜택으로 돌려드립니",
    "url": "https://www.haman.go.kr/00099/00100/06847.web?gcode=6227&idx=17219544&amode=view&",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1467,7 +1240,7 @@
    "title": "KYWA 공공데이터 설문조사에 참여해주세요!",
    "url": "https://www.kywa.or.kr/community/research_poll.jsp?currPage=1&searchColumn=&searchTextEn=&poll_no=8705",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1477,7 +1250,7 @@
    "title": "정보공개 사전정보공표 이용만족도 설문조사",
    "url": "https://www.kdhc.co.kr/kdhc/qestnar/qustnr/view.do?qustnrSn=194&menuNo=200466&pageUnit=10&pageIndex=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1487,7 +1260,7 @@
    "title": "정보공개 수요분석을 위한 설문조사",
    "url": "https://www.kdhc.co.kr/kdhc/qestnar/qustnr/view.do?qustnrSn=166&menuNo=200466&pageUnit=10&pageIndex=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1497,7 +1270,7 @@
    "title": "건설현장 안전관리 활동수준 향상을 위한 설문조사",
    "url": "https://www.kdhc.co.kr/kdhc/qestnar/qustnr/view.do?qustnrSn=163&menuNo=200466&pageUnit=10&pageIndex=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1507,7 +1280,7 @@
    "title": "한국지역난방공사 기업가치 제고를 위한 설문조사",
    "url": "https://www.kdhc.co.kr/kdhc/qestnar/qustnr/view.do?qustnrSn=131&menuNo=200466&pageUnit=10&pageIndex=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1517,7 +1290,7 @@
    "title": "한국지역난방공사 공공데이터 설문조사",
    "url": "https://www.kdhc.co.kr/kdhc/qestnar/qustnr/view.do?qustnrSn=77&menuNo=200466&pageUnit=10&pageIndex=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1527,7 +1300,7 @@
    "title": "공공데이터 온라인 설문조사",
    "url": "https://www.komsco.com/kor/103/survey",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1537,7 +1310,7 @@
    "title": "새창이동, 한국조폐공사모바일상품권",
    "url": "https://localpay.komscochak.com/",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1547,7 +1320,7 @@
    "title": "블록체인기반 모바일상품권 자세히보기",
    "url": "https://www.komsco.com/kor/contents/64",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1557,7 +1330,7 @@
    "title": "공공데이터 설문조사",
    "url": "https://www.copyright.or.kr/open/public-data/survey/applySurvey.do?surveyno=35",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1567,7 +1340,7 @@
    "title": "공공기관 고객만족도 조사",
    "url": "https://www.kead.or.kr/pblstsrvy/cntntsPage.do?menuId=MENU0759",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1577,7 +1350,7 @@
    "title": "소비자24 홈페이지 사용자 만족도 설문 조사 안내",
    "url": "https://www.consumer.go.kr/user/bbs/consumer/1/800/bbsDataView/5189.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1587,7 +1360,7 @@
    "title": "[소비자24 초성 퀴즈 이벤트] 나는 누구일까요? 시즌2",
    "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5311.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1597,7 +1370,7 @@
    "title": "나는 누구일까요? 소비자24 초성 퀴즈",
    "url": "https://www.consumer.go.kr/user/bbs/consumer/140/726/bbsDataView/5104.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1617,7 +1390,7 @@
    "title": "설문참여 페이지 이동",
    "url": "https://www.ssis.or.kr/lay1/program/S1T72C307/poll/list.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1647,7 +1420,7 @@
    "title": "2027년 예산편성에 바란다(설문조사서 및 주민참여예산 의견신청서) 2027년도 예산편성 등 예산과정에 대하여 주민여러분의 의견을 듣고자 하오니 많은 관심과 참여바랍니다. 가. 참여대상 : 하동군민 누구나 나. 참여",
    "url": "https://www.hadong.go.kr/05194/01071.web?gcode=1146&idx=37811944&amode=view&",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1727,7 +1500,7 @@
    "title": "2027년도 주민참여예산 설문조사 및 공모 실시 2026-08-25 기획감사실 조회수 : 154",
    "url": "https://www.cs.go.kr/countyOffice/00002741/00002743.web?gcode=1036&idx=378568&amode=view&",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1767,7 +1540,7 @@
    "title": "2027년도 예산편성에 바란다 설문기간 : 2026.08.31 ~ 2026.09.30",
    "url": "https://www.cng.go.kr/00001/00082.web?amode=result&cfgCode=61&siteGubun=cng",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1807,7 +1580,7 @@
    "title": "2027년 예산편성에 바란다 설문기간 : 2026.08.12 ~ 2026.08.31",
    "url": "https://www.jinju.go.kr/00132/00382/05186.web?amode=result&cfgCode=662&siteGubun=jinju",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1837,7 +1610,7 @@
    "title": "울산광역시 중구 누리집 사용편의성 설문조사",
    "url": "https://www.junggu.ulsan.kr/survey/write.ulsan?questionSid=26&menuCd=DOM_000000102002004000&domainId=DOM_0000001&boardId=BBS_0000168",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1847,7 +1620,7 @@
    "title": "공공데이터 개방 및 활용 설문조사",
    "url": "https://www.junggu.ulsan.kr/survey/write.ulsan?questionSid=5&menuCd=DOM_000000102002004000&domainId=DOM_0000001&boardId=BBS_0000168",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1917,7 +1690,7 @@
    "title": "학생·학부모 참여 교육설문",
    "url": "https://www.eduro.go.kr/",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1927,7 +1700,7 @@
    "title": "학교컨설팅 설문조사 새창열림",
    "url": "https://www.jbe.go.kr/index.jbe?menuCd=DOM_000000106003001000",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1937,7 +1710,7 @@
    "title": "장흥-유치-금정-송정역 구간 시외버스 노선 신설 설문조사",
    "url": "https://www.jangheung.go.kr/www/civil_complaint/citizen_participation/www_survey?idx=25&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1947,7 +1720,7 @@
    "title": "장흥군 통일프로젝트 설문조사",
    "url": "https://www.jangheung.go.kr/www/civil_complaint/citizen_participation/www_survey?idx=21&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1957,7 +1730,7 @@
    "title": "토요시장과 연계한 야시장 추진을 위한 설문조사",
    "url": "https://www.jangheung.go.kr/www/civil_complaint/citizen_participation/www_survey?idx=17&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1967,7 +1740,7 @@
    "title": "공공데이터 수요자 만족도 설문조사",
    "url": "https://www.jangheung.go.kr/www/civil_complaint/citizen_participation/www_survey?idx=16&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -1997,7 +1770,7 @@
    "title": "장수군청 기획조정실 인구청년정책팀에서 제작한 \"설문조사\" 저작물은 \"공공누리 제 4유형 : 출처표시+상업적이용금지+변경금지\" 조건에 따라 이용할 수 있습니다.",
    "url": "http://www.kogl.or.kr/info/license.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2007,7 +1780,7 @@
    "title": "공공데이터 활용 및 개선사항 설문",
    "url": "https://www.icpa.or.kr/article/view.do?articleKey=28218&boardKey=140&menuKey=66¤tPageNo=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2017,7 +1790,7 @@
    "title": "영상정보처리기기(CCTV) 신규 설치·운영에 대한 설문...",
    "url": "https://www.icpa.or.kr/article/view.do?articleKey=18190&boardKey=140&menuKey=66¤tPageNo=1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2067,7 +1840,7 @@
    "title": "살기좋은 우리동네 인천 생활권계획 수립을 위한 설문조사 이벤트 기간 내 설문참여자 중 추첨을 통해 모바일 쿠폰(5천원 상당)을 드립니다. 대상 : 인천광역시 시민 누구나 기간 : 2026.8.18.(화) ~ 2027",
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "added"
   },
   {
@@ -2077,7 +1850,7 @@
    "title": "문학 K-컬처파크 조성 관련 시민 의견수렴 설문조사",
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1303&srchSttus=",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2087,7 +1860,7 @@
    "title": "시립박물관 온라인 콘텐츠 만족도 설문조사",
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1302&srchSttus=",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2097,7 +1870,7 @@
    "title": "시립박물관 시설이용 만족도 설문조사",
    "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1301&srchSttus=",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2107,7 +1880,7 @@
    "title": "시민 안전지킴이 안심in앱 가입 이벤트 [음료쿠폰 증정]",
    "url": "https://www.incheon.go.kr/cool/COOL070003/outView?eventSn=367&srchSttus=END",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2167,7 +1940,7 @@
    "title": "국민신문고 설문조사",
    "url": "https://www.eumseong.go.kr/www/contents.do?key=176",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2187,7 +1960,7 @@
    "title": "설문조사 제안 건수 103",
    "url": "https://www.yongin.go.kr/citizen/qestnar/BD_selectQestnarList.do?q_domnCode=114",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2277,7 +2050,7 @@
    "title": "연수구 설문조사란?",
    "url": "https://www.yeonsu.go.kr/survey/sub/introduce.asp",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2287,7 +2060,7 @@
    "title": "설문조사 링크가 새창으로 열립니다.",
    "url": "https://www.suncheon.go.kr/minju/0002/0002/",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2307,7 +2080,7 @@
    "title": "순창군 공공데이터 개방수요 설문조사",
    "url": "https://www.sunchang.go.kr/index.do?&menuUid=ff8080819b2a25fe019bb0a9931e7a23&surveyUid=4028a6f09e01b7ff019e052f17d06111",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2317,7 +2090,7 @@
    "title": "설문조사 은(는) 새창으로 열립니다.",
    "url": "https://www.epeople.go.kr/frm/thk/subjThinkSurveyList.npaid?frmMenuMngNo=WBF-1504-000009",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2357,7 +2130,7 @@
    "title": "2027년도 사천시 예산편성에 바란다 설문기간 : 2026.07.29 ~ 2026.08.20",
    "url": "https://www.sacheon.go.kr/minwon/00229/00232.web",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2457,7 +2230,7 @@
    "title": "홈페이지 회원정보 갱신 이벤트!",
    "url": "https://www.busan.go.kr/minwon/eventresult/EVTView?prgcode=UEV_00000000014&event_gubun=MEM",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2467,7 +2240,7 @@
    "title": "step1 주민제안 접수 1월 ~ 3월 집중공모기간 step2 사업부서 검토 4월 ~ 5월 사업분류 부서 지정·검토 step3 위원회 심의 6월~7월 예비심사 본심사 step4 시민설문 및 총회 8월 최종사업 선정 ",
    "url": "https://www.busan.go.kr/yesan/spiritOffer1",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2507,7 +2280,7 @@
    "title": "설문조사-국민신문고",
    "url": "https://www.epeople.go.kr/frm/thk/subjThinkSurveyList.npaid?frmMenuMngNo=WBF-1003-000014",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2607,7 +2380,7 @@
    "title": "설문조사 새 창 열기",
    "url": "https://www.kmcc.go.kr/user/survey.do?page=A06100000&dc=K06100000",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2627,7 +2400,7 @@
    "title": "문화초대 이벤트 더보기",
    "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2637,7 +2410,7 @@
    "title": "문화초대이벤트 연극 <늘근도둑이야기>",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=204025",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2647,7 +2420,7 @@
    "title": "응모중 그레잇코미디추리극 <히든퍼즐> 초대 이벤트 2026-12-21 ~ 2027-01-13",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=384395",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2657,7 +2430,7 @@
    "title": "[대구 동성로] 코미디 연극 <살벌한형제> 초대 이벤트!",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406013",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2667,7 +2440,7 @@
    "title": "대학로 대표 코미디 연극 <오백에 삼십> 초대 이벤트!",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=393376",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2677,7 +2450,7 @@
    "title": "문화초대이벤트 연극 <돌아온다>",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=412188",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2687,7 +2460,7 @@
    "title": "문화초대이벤트 클래식 공연 <유예린 피아노 독주회>",
    "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=409452",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2697,7 +2470,7 @@
    "title": "[회원대상 이벤트] 문화취향 및 관심정보 등록하고, 경품도 받으세요~!",
    "url": "https://www.culture.go.kr/portal/bbs/B0000101/view.do?menuNo=200031&nttId=2510",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2707,7 +2480,7 @@
    "title": "이벤트 참여하기 >",
    "url": "https://www.culture.go.kr/portal/event/eventDec2026/list.do?menuNo=200182",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2767,7 +2540,7 @@
    "title": "전통시장온누리상품권",
    "url": "https://www.donggu.go.kr/dg/kor/contents/335",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2777,7 +2550,7 @@
    "title": "금주의 퀴즈 매주 퀴즈풀고 모바일 상품권 받으세요~",
    "url": "https://www.daegu.go.kr/front/quiz/main.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "added"
   },
   {
@@ -2787,7 +2560,7 @@
    "title": "퀴즈 응모화면으로 이동하기",
    "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2797,7 +2570,7 @@
    "title": "예산편성 설문조사방",
    "url": "https://www.dalseong.daegu.kr/index.do?menu_id=00001713",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2807,7 +2580,7 @@
    "title": "충북지역 공적개발원조(ODA)인식조사 설문 실시",
    "url": "https://www.wetax.go.kr/tcp/loi/J030501M01.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2817,7 +2590,7 @@
    "title": "2027년 의료·요양 통합돌봄 지역계획 수립을 위한 주민의견 수렴 설문조사",
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=98",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2827,7 +2600,7 @@
    "title": "노원 행복버스 노선 신설(상계권역)을 위한 설문 조사",
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=84",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2837,7 +2610,7 @@
    "title": "- 평생교육원(노원·공릉·장미) 운영에 관한 - 프로그램 설문 조사",
    "url": "https://www.nowon.kr/www/user/qestnar/BD_selectQestnar.do?q_sn=83",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2857,7 +2630,7 @@
    "title": "온누리상품권 가맹점안내",
    "url": "https://frc.sbiz.or.kr/afms/afm/SMMDL0001M01/page.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2867,7 +2640,7 @@
    "title": "사랑의 오작교 프로포즈 이벤트 자세히 보기",
    "url": "https://www.nam.daegu.kr/index.do?menu_id=00204922",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2877,7 +2650,7 @@
    "title": "나주시청 누리집 만족도 조사",
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=24&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2887,7 +2660,7 @@
    "title": "나주시 공공데이터에 대한 수요자 만족도 설문조사",
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=16&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2897,7 +2670,7 @@
    "title": "나주愛배움바우처 학습자 설문지(만족도 조사)",
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=15&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2907,7 +2680,7 @@
    "title": "홈페이지 만족도 조사 설문",
    "url": "https://www.naju.go.kr/www/participation/proposal/progress?idx=5&sub_mode=all&mode=view",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2917,7 +2690,7 @@
    "title": "민원서비스 만족도조사",
    "url": "https://www.gimje.go.kr/index.gimje?menuCd=DOM_000000103012000000",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2937,7 +2710,7 @@
    "title": "유튜브 (🎁 이벤트🎁 )🍱 먹GO보GO 6화 | ‘국민의 한마디, 맛있게 먹GO 깊이 새기GO’ feat.댓글읽기 편",
    "url": "https://www.youtube.com/watch?v=p9kSzj813xM",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2947,7 +2720,7 @@
    "title": "유튜브 [댓글이벤트🎁] 소통왕 말자할매, 달리는 국민신문고 버스 타고 청와대 앞 등판한 이유! 👀",
    "url": "https://www.youtube.com/watch?v=PqHRgRCQfdo",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2957,7 +2730,7 @@
    "title": "청년DB, 프로필 등록하고 경품 받자",
    "url": "https://www.2030db.go.kr/main.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -2977,7 +2750,7 @@
    "title": "이벤트 응답 및 설문조사 입력",
    "url": "https://m.site.naver.com/2myfa",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3007,7 +2780,7 @@
    "title": "온라인 설문조사 목록",
    "url": "https://www.guri.go.kr/www/selectQestnarList.do?key=184",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3057,7 +2830,7 @@
    "title": "SNS모바일 설문조사단",
    "url": "https://www.gm.go.kr/pt/snsSurvey/selectSnsSurvey.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3077,7 +2850,7 @@
    "title": "등산로 할인이벤트 상권",
    "url": "https://www.gwanak.go.kr/site/gwanak/gis/Gis_List.do?upCategoryCode=36060000&type=gwmtfood",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3087,7 +2860,7 @@
    "title": "설문조사/주민패널 가입",
    "url": "https://www.gyeyang.go.kr/open_content/main/community/survey.jsp",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3097,7 +2870,7 @@
    "title": "주민패널 설문조사/주민패널 가입",
    "url": "https://www.gyeyang.go.kr/open_content/main/community/survey_panel.jsp",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3107,7 +2880,7 @@
    "title": "💔나 좀 지켜줘 ... 난 네 거잖아 🔐 📱공공 와이파이 , 📦택배 송장 , 🎁이벤트 참여 자세히보기 →",
    "url": "https://www.youtube.com/watch?v=0P87J8-nHfo",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   },
   {
@@ -3127,7 +2900,7 @@
    "title": "강남구 온라인 설문조사 시스템",
    "url": "https://www.gangnam.go.kr/e-survey/index.do",
    "firstSeen": "2026-12-22",
-   "lastSeen": "2027-01-01",
+   "lastSeen": "2027-01-02",
    "status": "rejected"
   }
  ]
